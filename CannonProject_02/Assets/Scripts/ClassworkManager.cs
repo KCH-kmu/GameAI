@@ -3,36 +3,51 @@ using UnityEngine;
 
 public class ClassworkManager : MonoBehaviour
 {
-    [Header("Scene References")]
-    [SerializeField] private EnemyLauncher enemyLauncher;
+    [Header("Defensive Systems")]
     [SerializeField] private ProjectileInterceptor projectileInterceptor;
     [SerializeField] private LauncherEstimator launcherEstimator;
 
     [Header("Sequence Settings")]
-    [SerializeField] private float startDelay = 0.75f;
     [SerializeField] private float observationDelay = 0.5f;
 
-    private IEnumerator Start()
+    private bool isProcessingProjectile;
+
+    private void OnEnable()
     {
-        if (enemyLauncher == null
-            || projectileInterceptor == null
-            || launcherEstimator == null)
+        EnemyLauncher.ProjectileLaunched += HandleEnemyProjectileLaunched;
+    }
+
+    private void OnDisable()
+    {
+        EnemyLauncher.ProjectileLaunched -= HandleEnemyProjectileLaunched;
+    }
+
+    private void HandleEnemyProjectileLaunched(
+        Projectile enemyProjectile)
+    {
+        if (isProcessingProjectile)
+        {
+            return;
+        }
+
+        if (projectileInterceptor == null || launcherEstimator == null)
         {
             Debug.LogError(
                 "ClassworkManager Inspector references are missing.",
                 this);
-            yield break;
+            return;
         }
 
-        yield return new WaitForSeconds(startDelay);
+        projectileInterceptor.HideMarker();
+        launcherEstimator.HideMarker();
 
-        Projectile enemyProjectile =
-            enemyLauncher.FireProjectile();
+        StartCoroutine(ObserveAndRespond(enemyProjectile));
+    }
 
-        if (enemyProjectile == null)
-        {
-            yield break;
-        }
+    private IEnumerator ObserveAndRespond(
+        Projectile enemyProjectile)
+    {
+        isProcessingProjectile = true;
 
         yield return new WaitForSeconds(observationDelay);
 
@@ -40,10 +55,13 @@ public class ClassworkManager : MonoBehaviour
         {
             Debug.LogWarning(
                 "Enemy projectile disappeared before observation.");
+            isProcessingProjectile = false;
             yield break;
         }
 
         projectileInterceptor.TryFireAt(enemyProjectile);
         launcherEstimator.TryEstimateAndFire(enemyProjectile);
+
+        isProcessingProjectile = false;
     }
 }

@@ -19,6 +19,11 @@ public class LauncherEstimator : MonoBehaviour
 
     private void Awake()
     {
+        HideMarker();
+    }
+
+    public void HideMarker()
+    {
         if (estimatedLauncherMarker != null)
         {
             estimatedLauncherMarker.SetActive(false);

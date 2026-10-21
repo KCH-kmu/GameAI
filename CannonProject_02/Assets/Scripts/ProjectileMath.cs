@@ -52,6 +52,66 @@ public static class ProjectileMath
             && IsFinite(initialVelocity.y);
     }
 
+    // 도착 시간을 지정하지 않고, 목표보다 높은 정점을 갖는 포물선의
+    // 초기 속도와 목표 통과 시간을 계산한다.
+    public static bool TryCalculateArcThroughPoint(
+        Vector2 startPosition,
+        Vector2 targetPosition,
+        float minimumArcHeight,
+        out Vector2 initialVelocity,
+        out float passTime)
+    {
+        initialVelocity = Vector2.zero;
+        passTime = 0f;
+
+        float horizontalDistance =
+            targetPosition.x - startPosition.x;
+
+        if (horizontalDistance <= 0.01f)
+        {
+            return false;
+        }
+
+        float apexHeight =
+            Mathf.Max(startPosition.y, targetPosition.y)
+            + Mathf.Max(0.01f, minimumArcHeight);
+
+        float initialVerticalVelocity = Mathf.Sqrt(
+            2f
+            * GravityMagnitude
+            * (apexHeight - startPosition.y));
+
+        float verticalDistance =
+            targetPosition.y - startPosition.y;
+
+        float discriminant =
+            initialVerticalVelocity * initialVerticalVelocity
+            - 2f * GravityMagnitude * verticalDistance;
+
+        if (discriminant < 0f)
+        {
+            return false;
+        }
+
+        // 큰 해를 선택해 발사체가 정점을 지난 뒤 클릭 지점을 통과하게 한다.
+        passTime =
+            (initialVerticalVelocity + Mathf.Sqrt(discriminant))
+            / GravityMagnitude;
+
+        if (passTime <= 0.0001f || !IsFinite(passTime))
+        {
+            passTime = 0f;
+            return false;
+        }
+
+        initialVelocity = new Vector2(
+            horizontalDistance / passTime,
+            initialVerticalVelocity);
+
+        return IsFinite(initialVelocity.x)
+            && IsFinite(initialVelocity.y);
+    }
+
     // 현재 발사체 상태를 과거 방향으로 계산하여 알려진 발사 높이의 원점을 찾는다.
     public static bool TryEstimateLaunchPosition(
         Vector2 currentPosition,
