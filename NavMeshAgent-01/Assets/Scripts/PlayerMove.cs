@@ -4,6 +4,8 @@ public class PlayerMove : MonoBehaviour
 {
     float speed = 10.0f;
     Rigidbody rb;
+    private bool isEliminated;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -21,5 +23,15 @@ public class PlayerMove : MonoBehaviour
 
         //rb.AddForce(movement);
         rb.linearVelocity = movement * speed;
+    }
+
+    public bool TryEliminate()
+    {
+        if (isEliminated)
+            return false;
+
+        isEliminated = true;
+        Destroy(gameObject);
+        return true;
     }
 }
