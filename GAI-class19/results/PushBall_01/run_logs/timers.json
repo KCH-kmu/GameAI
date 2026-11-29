@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1794537339",
+        "python_version": "3.10.12 (main, Jul 26 2023, 12:00:51) [MSC v.1929 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\green\\OneDrive\\Desktop\\KMU\\2026-2\\GameAI\\GAI_WorkSpace\\GameAI\\ml-agents-4.1.0\\.venv\\Scripts\\mlagents-learn .\\config\\pushball_config.yaml --run-id=PushBall_01",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.8.0+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1794537402"
+    },
+    "total": 62.708441899998434,
+    "count": 1,
+    "self": 0.0030451999955403153,
+    "children": {
+        "run_training.setup": {
+            "total": 0.11421090000294498,
+            "count": 1,
+            "self": 0.11421090000294498
+        },
+        "TrainerController.start_learning": {
+            "total": 62.59118579999995,
+            "count": 1,
+            "self": 0.00016259999756584875,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 62.59100220000255,
+                    "count": 1,
+                    "self": 62.59100220000255
+                },
+                "TrainerController._save_models": {
+                    "total": 2.099999983329326e-05,
+                    "count": 1,
+                    "self": 2.099999983329326e-05
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,120 @@
+behaviors:
+  PushBall:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 512
+      buffer_size: 8192
+      learning_rate: 0.0001
+      beta: 0.0005
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: constant
+    network_settings:
+      normalize: true
+      hidden_units: 128
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.995
+        strength: 1.0
+    max_steps: 3000000
+    time_horizon: 128
+    summary_freq: 5000
+    checkpoint_interval: 100000
+    keep_checkpoints: 15
+environment_parameters:
+  push_stage:
+    curriculum:
+    - name: Warmup
+      value: 0
+      completion_criteria:
+        measure: reward
+        behavior: PushBall
+        signal_smoothing: true
+        min_lesson_length: 100
+        threshold: 4.5
+        require_reset: false
+    - name: Behind15
+      value: 1
+      completion_criteria:
+        measure: reward
+        behavior: PushBall
+        signal_smoothing: true
+        min_lesson_length: 100
+        threshold: 4.5
+        require_reset: false
+    - name: Behind30
+      value: 2
+      completion_criteria:
+        measure: reward
+        behavior: PushBall
+        signal_smoothing: true
+        min_lesson_length: 100
+        threshold: 4.5
+        require_reset: false
+    - name: Behind60
+      value: 3
+      completion_criteria:
+        measure: reward
+        behavior: PushBall
+        signal_smoothing: true
+        min_lesson_length: 100
+        threshold: 4.5
+        require_reset: false
+    - name: Side90
+      value: 4
+      completion_criteria:
+        measure: reward
+        behavior: PushBall
+        signal_smoothing: true
+        min_lesson_length: 100
+        threshold: 4.5
+        require_reset: false
+    - name: Around135
+      value: 5
+      completion_criteria:
+        measure: reward
+        behavior: PushBall
+        signal_smoothing: true
+        min_lesson_length: 100
+        threshold: 4.5
+        require_reset: false
+    - name: Around180
+      value: 6
+      completion_criteria:
+        measure: reward
+        behavior: PushBall
+        signal_smoothing: true
+        min_lesson_length: 100
+        threshold: 4.5
+        require_reset: false
+    - name: Random25Percent
+      value: 7
+      completion_criteria:
+        measure: reward
+        behavior: PushBall
+        signal_smoothing: true
+        min_lesson_length: 100
+        threshold: 4.5
+        require_reset: false
+    - name: Random50Percent
+      value: 8
+      completion_criteria:
+        measure: reward
+        behavior: PushBall
+        signal_smoothing: true
+        min_lesson_length: 100
+        threshold: 4.5
+        require_reset: false
+    - name: Random75Percent
+      value: 9
+      completion_criteria:
+        measure: reward
+        behavior: PushBall
+        signal_smoothing: true
+        min_lesson_length: 100
+        threshold: 4.5
+        require_reset: false
+    - name: FullyRandom
+      value: 10

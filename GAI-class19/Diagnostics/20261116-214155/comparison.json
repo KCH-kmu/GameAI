@@ -1,0 +1,482 @@
+[
+  {
+    "model": "efficient779754",
+    "angle": -90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.3799986839294434,
+    "orbit": 203.293961108186,
+    "travel": 6.286883056543624,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.3999991416931152,
+    "orbit": 203.29402144782304,
+    "travel": 6.286884549766741,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.399998664855957,
+    "orbit": 203.2940837728873,
+    "travel": 6.286884130880711,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 2.299999237060547,
+    "orbit": 123.56439836160689,
+    "travel": 4.4247425235338325,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 2.3999991416931152,
+    "orbit": 123.56441031444257,
+    "travel": 4.424741933433236,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 2.3999991416931152,
+    "orbit": 123.56441031444257,
+    "travel": 4.424741933433236,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.059998035430908,
+    "orbit": 398.8129624742454,
+    "travel": 11.036179716709004,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.0999979972839355,
+    "orbit": 398.81225896609834,
+    "travel": 11.036165331104273,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.099996566772461,
+    "orbit": 398.814997667704,
+    "travel": 11.036207062814837,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 0.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 5.999998092651367,
+    "orbit": 395.5540607427754,
+    "travel": 11.019499966613607,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 0.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.099997520446777,
+    "orbit": 395.5540607427751,
+    "travel": 11.019498792356448,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 0.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.099997520446777,
+    "orbit": 395.554054789305,
+    "travel": 11.01950664955004,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.059998035430908,
+    "orbit": 373.33824682899575,
+    "travel": 10.895071423871423,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.0999979972839355,
+    "orbit": 373.33870518073667,
+    "travel": 10.895081074864306,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.099996566772461,
+    "orbit": 373.33870518073667,
+    "travel": 10.895081074864306,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.0399980545043945,
+    "orbit": 357.5440099537069,
+    "travel": 11.001029001223948,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.099997520446777,
+    "orbit": 357.5429962667059,
+    "travel": 11.001011318684865,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 6.099998474121094,
+    "orbit": 357.5429962667059,
+    "travel": 11.001011318684865,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 4.679998397827148,
+    "orbit": 375.3680019327885,
+    "travel": 9.646109903032963,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 4.699997901916504,
+    "orbit": 375.36799851769376,
+    "travel": 9.64610990302931,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": 90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 4.69999885559082,
+    "orbit": 375.36799851769376,
+    "travel": 9.64610990302931,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -180.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.7399985790252686,
+    "orbit": 258.79708538401303,
+    "travel": 7.823640235313315,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -180.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.7999985218048096,
+    "orbit": 258.79730065957267,
+    "travel": 7.8236419584745835,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -180.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.799999237060547,
+    "orbit": 258.7974153657293,
+    "travel": 7.823644065154268,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.339998722076416,
+    "orbit": 183.54572129440768,
+    "travel": 5.826529373701737,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.399998664855957,
+    "orbit": 183.54616211867497,
+    "travel": 5.826533339944251,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.3999991416931152,
+    "orbit": 183.54616211867497,
+    "travel": 5.826533339944251,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 2.219999313354492,
+    "orbit": 107.60734241645562,
+    "travel": 4.138417987416423,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 2.299999237060547,
+    "orbit": 107.60730896880779,
+    "travel": 4.138417341209443,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 2.299999237060547,
+    "orbit": 107.60730896880779,
+    "travel": 4.138417341209443,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 2.8799989223480225,
+    "orbit": 157.89469182934215,
+    "travel": 5.532972609359596,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 2.899998903274536,
+    "orbit": 157.8946584983202,
+    "travel": 5.5329770256159145,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": -15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 2.899998664855957,
+    "orbit": 157.8946952464898,
+    "travel": 5.532972482913343,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 0.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 5.939997673034668,
+    "orbit": 327.01199119247053,
+    "travel": 10.216233938153161,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 0.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 5.999998092651367,
+    "orbit": 327.0117484534017,
+    "travel": 10.216227654782438,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 0.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 5.999997138977051,
+    "orbit": 327.0117484534017,
+    "travel": 10.216227654782438,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 5.619997978210449,
+    "orbit": 293.18027124409275,
+    "travel": 9.815519612109043,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 5.699997901916504,
+    "orbit": 293.1753658579982,
+    "travel": 9.81546671664251,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 15.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 5.69999885559082,
+    "orbit": 293.1753658579982,
+    "travel": 9.81546671664251,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 5.259998321533203,
+    "orbit": 272.5242139956509,
+    "travel": 9.617137101971307,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 5.2999982833862305,
+    "orbit": 272.524447736348,
+    "travel": 9.617144305442288,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 30.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 5.299997329711914,
+    "orbit": 272.5244477363478,
+    "travel": 9.617143864220623,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 4.57999849319458,
+    "orbit": 345.4151850061496,
+    "travel": 9.640805193790948,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 4.5999979972839355,
+    "orbit": 345.4147341276852,
+    "travel": 9.640804007578389,
+    "direct": false
+  },
+  {
+    "model": "direct640579",
+    "angle": 90.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 4.599998474121094,
+    "orbit": 345.4147341276852,
+    "travel": 9.640804007578389,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -180.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.8799986839294434,
+    "orbit": 280.9399790507495,
+    "travel": 7.859268961112815,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -180.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.899998664855957,
+    "orbit": 280.9399808747923,
+    "travel": 7.8592692027486555,
+    "direct": false
+  },
+  {
+    "model": "efficient779754",
+    "angle": -180.0,
+    "radius": 2.0,
+    "success": true,
+    "seconds": 3.899998188018799,
+    "orbit": 280.9399808747923,
+    "travel": 7.8592692027486555,
+    "direct": false
+  }
+]

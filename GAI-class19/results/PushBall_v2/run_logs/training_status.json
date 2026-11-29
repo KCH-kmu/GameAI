@@ -1,0 +1,56 @@
+{
+    "PushBall": {
+        "checkpoints": [
+            {
+                "steps": 99979,
+                "file_path": "results\\PushBall_v2\\PushBall\\PushBall-99979.onnx",
+                "reward": 5.740631427764892,
+                "creation_time": 1794810980.8993878,
+                "auxillary_file_paths": [
+                    "results\\PushBall_v2\\PushBall\\PushBall-99979.pt"
+                ]
+            },
+            {
+                "steps": 199990,
+                "file_path": "results\\PushBall_v2\\PushBall\\PushBall-199990.onnx",
+                "reward": 5.745433501477511,
+                "creation_time": 1794811055.4537942,
+                "auxillary_file_paths": [
+                    "results\\PushBall_v2\\PushBall\\PushBall-199990.pt"
+                ]
+            },
+            {
+                "steps": 299992,
+                "file_path": "results\\PushBall_v2\\PushBall\\PushBall-299992.onnx",
+                "reward": 5.743679632500904,
+                "creation_time": 1794811138.887707,
+                "auxillary_file_paths": [
+                    "results\\PushBall_v2\\PushBall\\PushBall-299992.pt"
+                ]
+            },
+            {
+                "steps": 394216,
+                "file_path": "results\\PushBall_v2\\PushBall\\PushBall-394216.onnx",
+                "reward": 5.743633959334709,
+                "creation_time": 1794811251.3492527,
+                "auxillary_file_paths": [
+                    "results\\PushBall_v2\\PushBall\\PushBall-394216.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 394216,
+            "file_path": "results\\PushBall_v2\\PushBall.onnx",
+            "reward": 5.743633959334709,
+            "creation_time": 1794811251.3492527,
+            "auxillary_file_paths": [
+                "results\\PushBall_v2\\PushBall\\PushBall-394216.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

@@ -1,0 +1,77 @@
+{
+    "push_stage": {
+        "lesson_num": 0
+    },
+    "PushBall": {
+        "checkpoints": [
+            {
+                "steps": 49979,
+                "file_path": "results\\PushBall_holdpush01\\PushBall\\PushBall-49979.onnx",
+                "reward": 6.99271788597107,
+                "creation_time": 1794836068.3701425,
+                "auxillary_file_paths": [
+                    "results\\PushBall_holdpush01\\PushBall\\PushBall-49979.pt"
+                ]
+            },
+            {
+                "steps": 99999,
+                "file_path": "results\\PushBall_holdpush01\\PushBall\\PushBall-99999.onnx",
+                "reward": 7.379052596933701,
+                "creation_time": 1794836125.3357217,
+                "auxillary_file_paths": [
+                    "results\\PushBall_holdpush01\\PushBall\\PushBall-99999.pt"
+                ]
+            },
+            {
+                "steps": 149985,
+                "file_path": "results\\PushBall_holdpush01\\PushBall\\PushBall-149985.onnx",
+                "reward": 7.113817335764567,
+                "creation_time": 1794836170.7999938,
+                "auxillary_file_paths": [
+                    "results\\PushBall_holdpush01\\PushBall\\PushBall-149985.pt"
+                ]
+            },
+            {
+                "steps": 199997,
+                "file_path": "results\\PushBall_holdpush01\\PushBall\\PushBall-199997.onnx",
+                "reward": 7.635817592794245,
+                "creation_time": 1794836219.584849,
+                "auxillary_file_paths": [
+                    "results\\PushBall_holdpush01\\PushBall\\PushBall-199997.pt"
+                ]
+            },
+            {
+                "steps": 249996,
+                "file_path": "results\\PushBall_holdpush01\\PushBall\\PushBall-249996.onnx",
+                "reward": 7.15698614243035,
+                "creation_time": 1794836275.2553651,
+                "auxillary_file_paths": [
+                    "results\\PushBall_holdpush01\\PushBall\\PushBall-249996.pt"
+                ]
+            },
+            {
+                "steps": 250016,
+                "file_path": "results\\PushBall_holdpush01\\PushBall\\PushBall-250016.onnx",
+                "reward": 7.145087303386794,
+                "creation_time": 1794836275.2805588,
+                "auxillary_file_paths": [
+                    "results\\PushBall_holdpush01\\PushBall\\PushBall-250016.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 250016,
+            "file_path": "results\\PushBall_holdpush01\\PushBall.onnx",
+            "reward": 7.145087303386794,
+            "creation_time": 1794836275.2805588,
+            "auxillary_file_paths": [
+                "results\\PushBall_holdpush01\\PushBall\\PushBall-250016.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

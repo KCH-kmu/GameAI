@@ -106,3 +106,7 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 **/[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ML-Agents runtime profiling output
+**/Assets/ML-Agents/Timers/
+**/Assets/ML-Agents/Timers.meta

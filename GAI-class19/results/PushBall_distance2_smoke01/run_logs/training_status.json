@@ -1,0 +1,41 @@
+{
+    "push_stage": {
+        "lesson_num": 0
+    },
+    "PushBall": {
+        "checkpoints": [
+            {
+                "steps": 4084,
+                "file_path": "results\\PushBall_distance2_smoke01\\PushBall\\PushBall-4084.onnx",
+                "reward": 7.417830009013414,
+                "creation_time": 1794833172.3974683,
+                "auxillary_file_paths": [
+                    "results\\PushBall_distance2_smoke01\\PushBall\\PushBall-4084.pt"
+                ]
+            },
+            {
+                "steps": 4102,
+                "file_path": "results\\PushBall_distance2_smoke01\\PushBall\\PushBall-4102.onnx",
+                "reward": 7.421590697857761,
+                "creation_time": 1794833172.438851,
+                "auxillary_file_paths": [
+                    "results\\PushBall_distance2_smoke01\\PushBall\\PushBall-4102.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 4102,
+            "file_path": "results\\PushBall_distance2_smoke01\\PushBall.onnx",
+            "reward": 7.421590697857761,
+            "creation_time": 1794833172.438851,
+            "auxillary_file_paths": [
+                "results\\PushBall_distance2_smoke01\\PushBall\\PushBall-4102.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

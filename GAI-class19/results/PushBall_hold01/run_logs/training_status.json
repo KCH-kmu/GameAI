@@ -1,0 +1,68 @@
+{
+    "push_stage": {
+        "lesson_num": 0
+    },
+    "PushBall": {
+        "checkpoints": [
+            {
+                "steps": 99925,
+                "file_path": "results\\PushBall_hold01\\PushBall\\PushBall-99925.onnx",
+                "reward": 7.170015823273432,
+                "creation_time": 1794835339.3660798,
+                "auxillary_file_paths": [
+                    "results\\PushBall_hold01\\PushBall\\PushBall-99925.pt"
+                ]
+            },
+            {
+                "steps": 199984,
+                "file_path": "results\\PushBall_hold01\\PushBall\\PushBall-199984.onnx",
+                "reward": 7.403750007351239,
+                "creation_time": 1794835435.2809644,
+                "auxillary_file_paths": [
+                    "results\\PushBall_hold01\\PushBall\\PushBall-199984.pt"
+                ]
+            },
+            {
+                "steps": 299982,
+                "file_path": "results\\PushBall_hold01\\PushBall\\PushBall-299982.onnx",
+                "reward": 7.17775838404167,
+                "creation_time": 1794835535.5099852,
+                "auxillary_file_paths": [
+                    "results\\PushBall_hold01\\PushBall\\PushBall-299982.pt"
+                ]
+            },
+            {
+                "steps": 399996,
+                "file_path": "results\\PushBall_hold01\\PushBall\\PushBall-399996.onnx",
+                "reward": 7.160803298155467,
+                "creation_time": 1794835661.140877,
+                "auxillary_file_paths": [
+                    "results\\PushBall_hold01\\PushBall\\PushBall-399996.pt"
+                ]
+            },
+            {
+                "steps": 402463,
+                "file_path": "results\\PushBall_hold01\\PushBall\\PushBall-402463.onnx",
+                "reward": null,
+                "creation_time": 1794835664.0307722,
+                "auxillary_file_paths": [
+                    "results\\PushBall_hold01\\PushBall\\PushBall-402463.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 402463,
+            "file_path": "results\\PushBall_hold01\\PushBall.onnx",
+            "reward": null,
+            "creation_time": 1794835664.0307722,
+            "auxillary_file_paths": [
+                "results\\PushBall_hold01\\PushBall\\PushBall-402463.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

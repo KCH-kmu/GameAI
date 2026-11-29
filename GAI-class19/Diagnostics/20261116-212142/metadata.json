@@ -1,0 +1,27 @@
+{
+  "model": "PushBall_efficient01_779754.onnx",
+  "sha256": "1100cd60c353a90cc19fd23778c8b2a7624c12558b7c23f3237c3f8dfd1a4b05",
+  "layouts": 8,
+  "copies_per_layout": 2,
+  "repetitions": 3,
+  "episodes": 48,
+  "fixed_ball": [
+    0,
+    0.5,
+    0
+  ],
+  "fixed_target": [
+    2.5,
+    0.05,
+    0
+  ],
+  "agent_radius_from_ball": 2,
+  "decision_period": 5,
+  "agent_linear_damping": 2,
+  "move_force": 10,
+  "deterministic": true,
+  "timescale": 5,
+  "force_logged_before_physics": true,
+  "synchronized_first_transform": true,
+  "comparison_note": "Do not use earlier 20261116-211954 run; first Transform could be stale."
+}
