@@ -1,0 +1,3 @@
+Assets/Scenes/Class21WallJumpDemo.unity: PASS, agents=3
+Assets/Scenes/Class21WallJumpTraining.unity: PASS, agents=24
+Assets/Scenes/Class21WallJumpManual.unity: PASS, agents=1

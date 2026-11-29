@@ -1,0 +1,20 @@
+{
+  "Class19": {
+    "episodes": 64,
+    "success": 57,
+    "timeout": 3,
+    "fell": 4,
+    "mean_seconds": 7.349372506141663,
+    "mean_ball_progress": 2.5057156142230883,
+    "mean_travel": 10.034523006017174
+  },
+  "Class20GAIL": {
+    "episodes": 64,
+    "success": 1,
+    "timeout": 49,
+    "fell": 14,
+    "mean_seconds": 45.849358052015305,
+    "mean_ball_progress": 0.11926295829536418,
+    "mean_travel": 4.794674863266257
+  }
+}

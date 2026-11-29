@@ -1,0 +1,42 @@
+ShortRoute07 / ShortRoute08 experiments — 2026-11-24
+Purpose: reduce unnecessarily long approach around the ball observed in user video at ~6-9s and ~32-35s.
+Class19 and original Continue06 model retained. Backups verified by SHA256: Preserved/BeforeShortRoute07 and Preserved/BeforeShortRoute08. No demonstration changes or scripted steering.
+
+Implementation: optional TrainShortRoute flag, OFF for inference/evaluation.
+Before first alignment, penalize max(0, movement + safe-distance-after - safe-distance-before), using the previous ball position as a frozen reference for each transition. Also penalize increases in goal-relative alignment error. No blanket penalty for initial occupancy of the ball-goal corridor; left/right paths treated symmetrically.
+ShortRoute07: 1,000,032 steps initialized from Continue06, coefficients 0.3 for route waste and 0.8 for widening radians; 40% approach starts widened to +/-15..150 degrees. PPO lr5e-5, GAIL .05.
+ShortRoute08: 1,000,004 steps initialized from ShortRoute07; coefficients increased to 1.0 and 3.0; 60% broad approach, 15% behind-ball, 15% long recovery, 10% random; PPO lr1e-4, GAIL .05. No other observation/action/physics change.
+Both training runs exited normally and exported final ONNX. Compile/runtime error console empty at final check.
+
+ShortRoute07 evaluation:
+Diagnostics/20261124-165118 (512 benchmark), Diagnostics/20261124-165423 (256 additional starts).
+First attempt improved pushing alignment but barely reduced approach detours; therefore attempted stronger ShortRoute08.
+ShortRoute08 evaluation:
+Diagnostics/20261124-171222 (512 benchmark seed20261124)
+Diagnostics/20261124-171347 (256 additional starts seed20261125)
+All models evaluated with reward/training switches OFF, same starting layouts and physics, inference only. New256 set was already inspected after ShortRoute07, therefore ShortRoute08 results are exploratory comparisons, not a completely untouched holdout.
+
+Combined 768 starts per model (Diagnostics/ShortRoute08-combined.json):
+                                Continue06    ShortRoute08
+Success                         753 (98.05%)  750 (97.66%)
+Aligned before ball moves       544 (70.83%)  535 (69.66%)
+Post-contact aligned fraction   67.03%        80.65%
+Corridor new-entry episodes      333           324
+Large wrong-way episodes         273           265
+Mean approach route waste        3.8081        3.5939 (-5.62%)
+512 benchmark only: success 499->497; large wrong-way 175->169; waste 3.7308->3.5480.
+256 additional starts: success 254->253; large wrong-way 98->96; waste 3.9625->3.6857.
+Matched episodes reaching alignment: benchmark n499 route waste3.6203->3.5138; additional n251 waste3.8564->3.6337. Helps distinguish improvement from differing reached-episode populations.
+
+Definitions/limitations:
+First alignment <=15 degrees, agent-ball center distance <=1.5. Pre-movement alignment also requires it before ball displacement>0.1. Post-contact alignment is <=30 degrees among near-ball recorded samples after displacement, averaged per episode.
+Route metrics end at first alignment (or final available step for non-reachers). Safe-distance exclusion radius1.25. Large wrong-way=sum of increases in unsigned alignment angle >45 degrees. Corridor new-entry uses projection between ball/goal and lateral distance<1, excludes initial occupancy; it is NOT a proof that every entry was unnecessary. Geometry tests cover direct route, mirrored symmetry, front detour.
+Trajectory-derived proxies do not prove exact shortest routes or guaranteed collision avoidance. Existing fixed benchmark is reused; no statistical significance claim.
+
+Outcome: pushing alignment clearly improved in these samples; approach route waste reduced modestly, but the requested unnecessary-loop behavior remains common. Success and pre-movement alignment declined slightly. Do not describe this as a completed behavioral fix.
+Keep Continue06 as an available baseline; ShortRoute08 is a separately saved candidate, not a forced replacement.
+Candidate model: Assets/Models/Class20ShortRoute08.onnx
+Candidate preview: Assets/Scenes/Class20ShortRoute08Result.unity (open, stopped).
+Training config: config/pushball_gail_shortroute08.yaml
+First candidate: Assets/Models/Class20ShortRoute07.onnx
+Recommended next evidence: 20-30 human demonstrations choosing the shorter left/right route in the problem starts, followed by a separate 1M-step experiment; alternatively explicit path planning only if permitted by the assignment. No further training started.

@@ -1,0 +1,10 @@
+Class20 Split20Gate10 밀기 연속성 점검 (기존 평가 로그 재분석)
+현재 Unity 씬 및 모델 일치, timeScale1, MoveForce10, DecisionPeriod5, TakeActionsBetweenDecisions=true.
+첫0.1m 공 이동 이후의 공 수평속도 평균을 에피소드별로 계산한 뒤 평균. 일반 평가768회 중 공 이동 확인756회. 과거 사람 시연은 시작조건이 달라 통제된 속도 비교는 아님.
+FailureRecovery12: episodes=764, ball speed=1.0338, speed<0.15 fraction=0.0123, near backward force fraction=0.0349
+Split20Gate10: episodes=756, ball speed=0.7506, speed<0.15 fraction=0.1226, near backward force fraction=0.3241
+HumanAlignment: episodes=28, ball speed=1.0828, speed<0.15 fraction=0.0032, near backward force fraction=0.0987
+HumanOriginal: episodes=27, ball speed=1.1313, speed<0.15 fraction=0.0000, near backward force fraction=0.0835
+원인: SplitActor는 거리1.5미만+정렬10도미만이면 밀기, 아니면 접근 정책을 선택. 진입/이탈 기준이 같고 단계 기억이 없다. 재구성한 결정시점 기준 새 모델에서 공 이동 이후 정책전환 평균4.99회,10회이상67/756회, 최대131회. 접근 정책은 안전 위치로 돌아가거나 속도를 줄이는 행동을 낼 수 있어 밀기/제동이 교대로 발생한다.
+정렬 지표가 높아도 연속적인 밀기와 속도가 좋다는 뜻은 아님. 이전 목표 판정에는 속도/연속성 지표가 빠져 있었다.
+개선 제안: 정렬10도 이내에서 밀기 진입 후25~30도 이상 또는 명확한 거리 이탈 전까지 밀기 상태 유지(hysteresis). 이를 먼저 검증하고 필요할 때 밀기 단계의 지속 전진/목표 방향 공속도 보상이나 별도 밀기 학습을 조정. 전역 MoveForce 증가보다 전환 안정화를 우선. 이번 요청에서는 모델과 씬, 물리 설정을 수정하지 않음.

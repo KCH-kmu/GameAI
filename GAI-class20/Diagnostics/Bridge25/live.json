@@ -1,0 +1,13 @@
+{
+  "actual_optimizer_steps": 0,
+  "decisions": 20728,
+  "terminal_resets": 266,
+  "max_action_error": 4.76837158203125e-07,
+  "memory_mismatch": 0,
+  "folder": "20261125-135006",
+  "completed": {
+    "Bridge25Live": 256,
+    "PushImprove23B_28": 256
+  },
+  "weights_unchanged": true
+}

@@ -1,0 +1,39 @@
+ActionBC15 experiment — 2026-11-24
+
+Completed1,000,042 additional ML-Agents steps (target1M plus42 final batch), exit0; logged elapsed933.616sec at1M. Run results/PushBall_GAIL_ActionBC15. Config config/pushball_gail_actionbc15.yaml. Final model Assets/Models/Class20ActionBC15.onnx.
+Initialized from preserved FailureRecovery12, not degraded CCW14/Turn13. Preserved/BeforeActionBC15 includes checkpoint, model, previousCCW config and source. Backup hashes, existing FailureRecovery12 ONNX and current agent source hashes verified unchanged; Class19 untouched.
+
+Method:
+Added installed ML-Agents BehavioralCloning module to PPO+GAIL. Installed BC implementation directly minimizes MSE between policy continuous action samples and recorded expert continuous_actions. This is different from GAIL's observation-only discriminator (use_actions remainsFalse). BC strength1.0 multiplies initial policy LR5e-5, steps0 means constant BC LR throughout run, not zero training. Batch256,num_epoch3,samples_per_update0 uses available demo batches. GAIL0.05 and original human32.75%/synthetic67.25% GAIL sampling unchanged. CCW-start70% within focused side-approach subset retained. No automatic steering in learned training/evaluation.
+
+BC-only dataset: TrainingData/ActionBC15/CCWEmphasisActions.demo. From previously validated synthetic expert30 complete successful episodes,15CCW+15CW. Duplicated15CCW episodes2x and kept15CW1x:45effective,30unique,4300recordedsteps(2866CCW/1434CW),4299trainingbufferexperiences. These are scripted synthetic demonstrations, NOT human recordings. No observations or actions edited; pairs preserved, terminal completeness and2finite continuous actions within[-1,1] verified; file reloaded and behavior specification checked. Provenance: TrainingData/ActionBC15/manifest.json. Human and existing synthetic source files retained.
+Action imitation loss logged10.99488 initially ->0.16988 finally. This proves optimization occurred, NOT successful control/generalization. Last training success batches16.7..22.5%.
+
+Fair inference evaluation:512 starts seed20261124 +256 seed20261127, same starts and50sec timeout for both models, all training/reward switchesOFF, InferenceOnly, no expert component. Reused benchmarks; no claim of fresh unseen validation. Raw folders Diagnostics/20261124-204809 and20261124-204940. Diagnostics/DirectionAudit15/comparison.json and direction.json.
+
+Metric                              FailureRecovery12       ActionBC15
+Success                             753/768 98.05%          38/768 4.95%
+Timeout                             7                       27
+Boundary failures                   8                       703
+No ball displacement>0.1            4                       686
+Reached alignment at any time       761                     65
+Aligned before ball movement        595/768 77.47%          41/768 5.34%
+Post-contact aligned fraction       81.91%                  50.78%
+Eligible post-contact episodes      764                     82
+Net clockwise rotation              658/673 97.77%          240/673 35.66%
+Net counterclockwise rotation       7/673                   326/673
+Net rotation<=15deg                  8/673                   107/673
+CW despite CCW initially shorter    325/333                 45/333
+CCW despite CW initially shorter    2/340                   71/340
+Success on CCW-shorter starts        328/333                 15/333
+Success on CW-shorter starts         332/340                 17/340
+Large wrong-way episodes             258                     80
+Mean route-waste proxy               3.55562                 6.78695
+
+Definitions: prealignment<=15deg within1.5 before first ball displacement>0.1. Post-contact eligible nearby samples after movement with angle<=30deg, averaged per episode. Direction eligibility initial20..160deg; net signed rotation up to firstalignment or failure, CW net<-15deg. These trajectory proxies do not certify shortest-path execution.
+CRITICAL interpretation: fewer clockwise turns and corridor entries do NOT constitute a successful directional fix.703boundary failures truncate paths,686episodes never move ball, only65reach alignment. Post-contact fractions also have very different eligible populations. Model has severe task regression; do not deploy/promote.
+
+Outcome: training completed but experiment unsuccessful. BC changes behavior substantially, unlike prior mild shaping/start redistribution, but destroys practical performance under these settings. Broad-state generalization from only30unique synthetic trajectories and constant BC interference with RL are plausible hypotheses, not isolated causal findings. No claim that behavioral cloning generally cannot work.
+Next recommended work, not performed: inspect inference action scaling/observation pairing and off-demonstration behavior; test much weaker, time-limited or approach-only BC on a short pilot before another full run. More identical demonstrations alone is not established as a remedy. Do not launch another run automatically.
+
+Separate preview saved Assets/Scenes/Class20ActionBC15Result.unity for inspection only. Default restored to Assets/Scenes/Class20FailureRecovery12Result.unity, stopped. Error console0. No active training. Existing models preserved.

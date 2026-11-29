@@ -1,0 +1,28 @@
+BCPilot17 corrected behavioral cloning short learning test — 2026-11-24
+Completed20,025new ML-Agents steps, target20k plus25 final batch; exit0, elapsed33.085sec at20k. NO1M run started.
+Run results/PushBall_GAIL_BCPilot17; config config/pushball_gail_bcpilot17.yaml. Launched with train_corrected_bc16.py --train-corrected-bc, so project-local corrected NPZ loader and internal3x action targets were active. Raw standard.demo would be rejected by this loader. Dataset4,210weighted/2,807unique aligned pairs, CCW2x/CW1x scripted expert samples. GAIL human/synthetic mix unchanged.
+Seed preserved FailureRecovery12. BC strength0.1(initial LR5e-6), linear decay horizon10,000steps, batch256,3epochs. PPO LR5e-5 decays across20k. Side-approach starts70%CCW retained. Full checkpoints every5k. Both original model and adapter hash unchanged; backups Preserved/BeforeBCPilot17.
+Important scope: only two policy buffer updates occurred, visible BC losses at9k(10.9480),17k(10.7909). Installed BCModule applies decay LR after each update, so10k is a decay horizon, not a strict hard-stop boundary: the second batch update can still use the previously set LR before it reaches the floor. This pilot is low-dose; do not claim substantial imitation learning or long-run safety from its results.
+
+Evaluation: same512 starts seed20261124 +256 seed20261127; all shaping/start-curriculum flags OFF, same50sec limit, InferenceOnly without expert controller. Raw Diagnostics/20261124-210814 and20261124-210934. Direction/combined evidence Diagnostics/DirectionAudit17/direction.json and comparison.json. Reused benchmark seeds, not fresh unseen confirmation.
+
+Metric                             FailureRecovery12       BCPilot17
+Success                            753/768 98.05%          752/768 97.92%
+Timeout                            7                       8
+Boundary failure                   8                       8
+No ball movement>0.1               4                       5
+Aligned before ball movement       595/768 77.47%          598/768 77.86%
+Post-contact aligned fraction      81.91%                  82.14%
+Clockwise net movement             658/673 97.77%          657/673 97.62%
+WrongCW when CCW initially shorter  325/333 97.60%          324/333 97.30%
+WrongCCW when CW initially shorter  2/340                   2/340
+Large wrong-way episodes            258                     257
+Corridor-entry episodes             334                     333
+Mean route-waste proxy              3.55561                 3.53973
+
+Definitions: prealignment<=15deg within1.5before ball displacement>0.1; post-contact angle<=30deg fraction over near samples after movement, averaged per eligibleepisode. Direction analysis uses initial20..160deg, signed net movement beforealignment/end. These proxies do not prove shortest paths; all counts must be read alongside success. One/few episode differences are not statistically established improvements.
+
+Decision: short-run execution and basic stability pass. No collapse like ActionBC15, but efficacy gate does NOT pass: clockwise preference essentially unchanged. Do NOT jump directly to1M on this evidence or promote as a fix. The pilot changed both correctness and strength/duration relative to the failed run; it cannot isolate which prevented collapse.
+Recommend a separate50k..100k intermediate pilot with adequate but bounded corrected-BC exposure and checkpoint-based evaluation, adding fresh mirrored/heldout starts. Require direction improvement on BOTH side-conditioned tasks while maintaining success>=97% and no meaningful increase in stalls/boundary failures before1M. Parameters need explicit scheduling review because installed update applies LR decay after batch; do not assume simply enlarging max_steps increases useful BC exposure with fixed10k horizon. No such additional pilot launched here.
+
+Separate preview Assets/Scenes/Class20BCPilot17Result.unity saved. Default restored to FailureRecovery12Result.unity, stopped. Unity error console0. Old models preserved. No active learning.

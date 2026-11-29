@@ -1,0 +1,176 @@
+default_settings: null
+behaviors:
+  PushBall:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 512
+      buffer_size: 8192
+      learning_rate: 5.0e-05
+      beta: 0.0005
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      shared_critic: false
+      learning_rate_schedule: linear
+      beta_schedule: linear
+      epsilon_schedule: linear
+    checkpoint_interval: 50000
+    network_settings:
+      normalize: true
+      hidden_units: 128
+      num_layers: 2
+      vis_encode_type: simple
+      memory: null
+      goal_conditioning_type: hyper
+      deterministic: false
+    reward_signals:
+      extrinsic:
+        gamma: 0.995
+        strength: 1.0
+        network_settings:
+          normalize: false
+          hidden_units: 128
+          num_layers: 2
+          vis_encode_type: simple
+          memory: null
+          goal_conditioning_type: hyper
+          deterministic: false
+      gail:
+        gamma: 0.99
+        strength: 0.05
+        network_settings:
+          normalize: false
+          hidden_units: 128
+          num_layers: 2
+          vis_encode_type: simple
+          memory: null
+          goal_conditioning_type: hyper
+          deterministic: false
+        learning_rate: 0.0003
+        encoding_size: null
+        use_actions: false
+        use_vail: false
+        demo_path: TrainingData/AutoWeighted11
+    init_path: Preserved/BeforeGAIL24/checkpoint.pt
+    keep_checkpoints: 22
+    even_checkpoints: false
+    max_steps: 1000000
+    time_horizon: 128
+    summary_freq: 5000
+    threaded: false
+    self_play: null
+    behavioral_cloning: null
+env_settings:
+  env_path: null
+  env_args: null
+  base_port: 5005
+  num_envs: 1
+  num_areas: 1
+  timeout_wait: 300
+  seed: -1
+  max_lifetime_restarts: 10
+  restarts_rate_limit_n: 1
+  restarts_rate_limit_period_s: 60
+engine_settings:
+  width: 84
+  height: 84
+  quality_level: 5
+  time_scale: 20.0
+  target_frame_rate: -1
+  capture_frame_rate: 60
+  no_graphics: false
+  no_graphics_monitor: false
+environment_parameters:
+  push_stage:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 6129
+          value: 20.0
+      name: push_stage
+      completion_criteria: null
+  rf_route_cost:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 6130
+          value: 0.3
+      name: rf_route_cost
+      completion_criteria: null
+  rf_turn_cost:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 6131
+          value: 0.8
+      name: rf_turn_cost
+      completion_criteria: null
+  rf_precontact_cost:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 6132
+          value: 6.0
+      name: rf_precontact_cost
+      completion_criteria: null
+  rf_contact_cost:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 6133
+          value: 2.0
+      name: rf_contact_cost
+      completion_criteria: null
+  rf_progress_reward:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 6134
+          value: 3.0
+      name: rf_progress_reward
+      completion_criteria: null
+  rf_success_reward:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 6135
+          value: 8.0
+      name: rf_success_reward
+      completion_criteria: null
+  rf_failure_penalty:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 6136
+          value: 3.0
+      name: rf_failure_penalty
+      completion_criteria: null
+  rf_stall_seconds:
+    curriculum:
+    - value:
+        sampler_type: constant
+        sampler_parameters:
+          seed: 6137
+          value: 8.0
+      name: rf_stall_seconds
+      completion_criteria: null
+checkpoint_settings:
+  run_id: PushBall_GAIL_Continue24b
+  initialize_from: null
+  load_model: false
+  resume: false
+  force: false
+  train_model: false
+  inference: false
+  results_dir: results
+torch_settings:
+  device: null
+debug: false

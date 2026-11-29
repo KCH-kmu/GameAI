@@ -1,0 +1,37 @@
+{
+  "attempted": 80,
+  "success": 80,
+  "accepted": 80,
+  "ccw_accepted": 60,
+  "cw_accepted": 20,
+  "action_max_error": 0.0,
+  "observation_max_error": 7.152557368605983e-08,
+  "agent_ball_distance_range": [
+    3.0455596446990967,
+    4.9883599281311035
+  ],
+  "edge_starts": 56,
+  "pairs": 12034,
+  "synthetic_direction_audit": {
+    "WideBC19ScriptedExpert": {
+      "eligible": 80,
+      "net_cw": 20,
+      "net_ccw": 60,
+      "net_under15": 0,
+      "wrong_net_direction": 0,
+      "shortest_cw": {
+        "n": 20,
+        "wrong": 0,
+        "success": 20
+      },
+      "shortest_ccw": {
+        "n": 60,
+        "wrong": 0,
+        "success": 60
+      }
+    }
+  },
+  "new_episodes": 80,
+  "existing_episodes": 30,
+  "merged_unique_episodes": 110
+}

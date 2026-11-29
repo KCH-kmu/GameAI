@@ -1,0 +1,14 @@
+{
+  "format": "bc-environment-actions-v1",
+  "source": "C:\\Users\\green\\OneDrive\\Desktop\\KMU\\2026-2\\GameAI\\GAI_WorkSpace\\GameAI\\GAI-class20\\TrainingData\\CorrectedBC16\\SmokeRaw\\BC16Smoke.demo",
+  "source_sha256": "e87b662c21218153c4f8c744311abf1601191c6d351ac1846483830007c76208",
+  "source_type": "SCRIPTED_SYNTHETIC_EXPERT",
+  "complete_episodes": 6,
+  "unique_pairs": 479,
+  "weighted_pairs": 479,
+  "ccw_copies": 1,
+  "discarded_incomplete_records": 6,
+  "excluded_terminal_rows": 6,
+  "excluded_last_decision_rows": 6,
+  "npz_sha256": "e837e96a01a47799751be51c63aabcf425d4fe60a1d7a70e292e2c0860be8af3"
+}

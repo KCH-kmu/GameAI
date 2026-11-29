@@ -110,3 +110,9 @@ InitTestScene*.unity*
 # ML-Agents runtime profiling output
 **/Assets/ML-Agents/Timers/
 **/Assets/ML-Agents/Timers.meta
+
+# Python training script caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/

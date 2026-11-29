@@ -1,0 +1,30 @@
+{
+  "deadline_kst": "2026-11-25T07:00:00+09:00",
+  "authorized": "Continue autonomously after each experiment until target or deadline; suspend then. User confirmed targets.",
+  "targets": {
+    "success_rate_min": 0.98,
+    "wrong_clockwise_on_ccw_max": 0.1,
+    "prealignment_min": 0.7747395833333334,
+    "postalignment_min": 0.8191
+  },
+  "baseline": "FailureRecovery12",
+  "active_experiment": "Split20: independent symmetric approach net, frozen baseline push, geometric gates10deg1.5/20deg1.6",
+  "active_eval": "Diagnostics/20261125-042737",
+  "power_watch_pid": 2232,
+  "stop_early_trigger": "Overnight20/ready-to-sleep.flag; only create AFTER results saved and Unity stopped",
+  "cancel_sleep": "Overnight20/cancel-sleep.flag",
+  "status": "target_met_results_saved",
+  "chosen_model": "Split20Gate10",
+  "report": "CLASS20-Split20-REPORT.txt",
+  "checks": {
+    "baseline_onnx_unchanged": true,
+    "baseline_checkpoint_unchanged": true,
+    "success_target": true,
+    "wrong_direction_target": true,
+    "prealignment_target": true,
+    "postalignment_target": true,
+    "edge_success_target": true,
+    "paired_standard": true,
+    "paired_edge": true
+  }
+}

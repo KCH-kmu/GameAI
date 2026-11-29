@@ -1,0 +1,48 @@
+Failure analysis and next-run preparation — 2026-11-24
+No model training was started for this task. Existing models, datasets and prior scenes preserved. Source backup and selected seed checkpoint: Preserved/BeforeFailureRecovery12.
+
+Evidence: analyze_failures12.py reads all recorded episodes from Diagnostics/20261124-184830 and Diagnostics/20261124-185107 (768 per model). Full episode classifications: Diagnostics/FailureAudit12/analysis.json.
+Classification uses last5sec medians: aligned_gap=angle<=15deg, center distance>1.05, speed<0.1; contact_stall=distance<=1.1 and ball speed<0.1; misaligned_stall=other stationary timeouts; boundary=end.fell. Geometric thresholds are proxies, not exact collision-event labels.
+AutoWeighted11:189 failures =180 timeouts +9 boundary failures.
+180 timeouts:105 aligned-gap,46 misaligned-stall,29 contact-stall. All180 agent speeds<0.1 in last5sec.107 timeouts never displaced ball>0.1. Median timeout final distance1.4054, angle10.53deg, agent speed0.0000125, ball speed0, action magnitude0.00000313, goal progress0.
+MixedContinue10:76 timeouts,12 boundary failures.31 aligned-gap,23 misaligned-stall,20 contact-stall,2 moving-timeout;41 timeouts with no ball displacement.
+MixedDemo09:23 timeouts,15 boundary failures;15 contact-stall,6 misaligned-stall,2 moving-timeout. Only2 timeouts without ball displacement.
+Conclusion supported by traces: loss of pushing/approach progress, not only excess route length. Commands decay almost to zero in the stalled cases. Increased post-contact alignment alone concealed this regression.
+
+Code findings, distinguished from hypotheses:
+- Existing stall penalty applies only near ball and is small; waiting farther away does not receive that term.
+- Existing50sec limit calls EpisodeInterrupted (bootstrap/time-limit semantics) even though the diagnostic report calls it failure.
+- Before first alignment, ball displacement can receive both pre-contact10 and generic misalignment4 penalties, in addition to route-waste1 and widening3/radian. Movement costs may dominate exploration needed to recover contact; this is a plausible mechanism, not proved causation.
+- Installed GAIL reward code uses -log(1-D), a nonnegative reward; use_actions=False compares observed states, not demonstrated action inputs. Positive imitation rewards can encourage lingering in expert-like states. Actual discriminator returns for failed evaluation trajectories were not measured, so reward exploitation is a hypothesis.
+- Previous comparisons changed training duration and data weights; they do not isolate either causal effect.
+
+Prepared next experiment (NOT launched):
+config/pushball_gail_failurerecovery12.yaml
+Assets/Scenes/Class20FailureRecoveryTraining.unity
+Initialize from preserved ShortRoute08, a pre-regression candidate; do not keep extending the severely stalled AutoWeighted11 checkpoint.
+Retain user-requested synthetic67% / human33% sampling (TrainingData/AutoWeighted11).
+Max steps1,000,000; PPO learning rate0.0001 ->0.00005.
+Overall GAIL reward strength0.2 ->0.05 (does NOT change source sampling ratio).
+Opt-in TrainFailureRecovery switch, OFF in previous scenes and inference. Runtime YAML parameters loaded each episode:
+rf_route_cost         1.0 ->0.3
+rf_turn_cost          3.0 ->0.8 (per radian)
+rf_precontact_cost    10 ->6
+rf_contact_cost       4 ->2
+rf_progress_reward    2 ->3 (signed goal-distance progress; no reward for arbitrary motion)
+rf_success_reward     5 ->8
+rf_failure_penalty    1 ->3 (timeouts/stall)
+rf_stall_seconds      new8sec without meaningful progress
+Progress is ball improving its best goal distance by0.05 or agent improving best safe approach distance by0.05. Necessary approach counts as progress. Moving in place or revisiting the same best point does not reset the timer. Ball progress refreshes the approach baseline for subsequent recovery.
+Stall termination and hard50sec task timeout call EndEpisode only when new option enabled. Prior scenes retain EpisodeInterrupted behavior. New NoProgressEnd diagnostic statistic added.
+No automatic steering, no action/observation dimensions or physics change.
+Boundary failures remain9/768; existing boundary logic/costs retained to avoid solving a smaller problem by penalizing all movement more.
+
+Verification:
+Unity compile/error console clean; YAML parsed with installed ML-Agents RunOptions after registering trainer plugins.
+Frozen-agent test (no training): Diagnostics/20261124-190130, new option ON ends two episodes at8.02sec; option OFF ends at49.98/50.00sec.
+Progressing synthetic controller smoke test (not model evaluation/training): Diagnostics/20261124-190252,6/6 goals reached, including9.32/9.40sec episodes, no false8sec termination while progress continues. Demo recording OFF.
+Diagnostics/FailureAudit12/validation.json records checks. Success of smoke tests proves plumbing, not improved learned behavior.
+
+Next run should compare against preserved ShortRoute08 on paired layouts with TrainFailureRecovery OFF for fair50sec evaluation. Report success and timeout first; only interpret alignment together with motion/progress. Include no-ball-movement count, aligned-gap failures and route metrics. Do not judge progress by alignment percentage alone.
+Candidate thresholds remain unvalidated hypotheses and may need tuning after one controlled experiment. If possible, ablate lower GAIL strength and recovery reward changes separately to identify causal effects; the bundled candidate is a recovery experiment, not an isolated ablation.
+Editor returned to previous ShortRoute08 result scene, stopped. No new ONNX/checkpoint produced.

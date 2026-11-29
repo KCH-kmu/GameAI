@@ -1,0 +1,5162 @@
+{
+  "definition": "Before first <=15deg alignment within 1.5; route waste=sum max(0,travel+remaining_safe_distance_delta), frozen ball per transition, exclusion radius1.25; corridor new entry excludes initial occupancy. Proxy metrics, not a global optimality proof.",
+  "summary": {
+    "BCPilot17": {
+      "episodes": 256,
+      "reached": 253,
+      "corridor_entry_episodes": 122,
+      "large_wrong_way_episodes": 89,
+      "mean_travel": 6.796131986988736,
+      "mean_waste": 3.629600203912979,
+      "mean_wrong_degrees": 40.30072927336626
+    },
+    "FailureRecovery12": {
+      "episodes": 256,
+      "reached": 254,
+      "corridor_entry_episodes": 122,
+      "large_wrong_way_episodes": 89,
+      "mean_travel": 6.803177604747277,
+      "mean_waste": 3.6397369106507043,
+      "mean_wrong_degrees": 40.34382316648132
+    }
+  },
+  "matched_reached": {
+    "n": 253,
+    "BCPilot17": {
+      "travel": 6.7922316242245575,
+      "waste": 3.578666202435415,
+      "wrong_degrees": 39.63392002623991
+    },
+    "FailureRecovery12": {
+      "travel": 6.799819449428979,
+      "waste": 3.589650649357521,
+      "wrong_degrees": 39.66003794437567
+    }
+  },
+  "episodes": {
+    "BCPilot17": [
+      {
+        "layout": 0,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 10.857301760404068,
+        "waste": 7.034887812023173,
+        "wrong_degrees": 115.52201277812087,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 9.114709700290724,
+        "waste": 7.814463074525199,
+        "wrong_degrees": 132.31213743133387,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 12.376691701930188,
+        "waste": 4.945861405731121,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 9.276624078196733,
+        "waste": 10.209155822713377,
+        "wrong_degrees": 184.25621392202805,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 3.4942233808473326,
+        "waste": 0.9063662924466191,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 7.5381840328635885,
+        "waste": 3.893713084151918,
+        "wrong_degrees": 65.35332299416021,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 7.308775507881687,
+        "waste": 3.5509800783373073,
+        "wrong_degrees": 39.316891451533564,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 10.837403634932192,
+        "waste": 10.1024994275856,
+        "wrong_degrees": 167.11012758027925,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 11.922581756244487,
+        "waste": 4.681264850236054,
+        "wrong_degrees": 42.09681226413571,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 12.984073771132282,
+        "waste": 8.18996021405011,
+        "wrong_degrees": 88.78337155832683,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 10.2406089123063,
+        "waste": 4.540494868415496,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 13.695492672631172,
+        "waste": 10.139740578426311,
+        "wrong_degrees": 89.91206933748661,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 10.158840886690118,
+        "waste": 5.145312168637413,
+        "wrong_degrees": 90.79190535672078,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 7.688376975539279,
+        "waste": 4.353528945980313,
+        "wrong_degrees": 42.3195876150364,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 9.759559949345471,
+        "waste": 4.901756212118334,
+        "wrong_degrees": 86.04630433143038,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 10.02094253782301,
+        "waste": 9.284619833675677,
+        "wrong_degrees": 186.0816534931552,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 7.213295957075434,
+        "waste": 0.8589382653450786,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 11.286977564330464,
+        "waste": 6.128136413224523,
+        "wrong_degrees": 55.05903661612075,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 4.40915864653866,
+        "waste": 0.7096316074135619,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 9.522931612781466,
+        "waste": 5.036750647310918,
+        "wrong_degrees": 38.064428916161575,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 1.872452062594661,
+        "waste": 1.4880823787831858,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 1.8636860773489015,
+        "waste": 0.0381397371733338,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 3.389613850969539,
+        "waste": 0.3341685662927363,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 11.56827759089478,
+        "waste": 3.694699228999681,
+        "wrong_degrees": 35.027794057075255,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 4.749359342272792,
+        "waste": 1.0861915074170163,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 8.301873503489746,
+        "waste": 5.721978306964556,
+        "wrong_degrees": 68.22764822729818,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 4.360395708206857,
+        "waste": 0.43114577774614204,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 3.319023181430365,
+        "waste": 0.4759623549774815,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 8.376153396910443,
+        "waste": 7.796628978911794,
+        "wrong_degrees": 155.72621862747388,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 11.00780998583621,
+        "waste": 7.025946955346358,
+        "wrong_degrees": 108.32445404446608,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 2.5024307900477023,
+        "waste": 0.3222780340875207,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 8.59816464874798,
+        "waste": 5.702593162362967,
+        "wrong_degrees": 88.73294494649602,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 8.969506240811093,
+        "waste": 5.201076057203464,
+        "wrong_degrees": 50.73003455149714,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 2.7815476809074897,
+        "waste": 0.9543124260513429,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 10.95577352338111,
+        "waste": 7.997736727037343,
+        "wrong_degrees": 99.1364137977727,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 12.288302927794764,
+        "waste": 4.9080333036422426,
+        "wrong_degrees": 45.81941381566642,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 2.782344779644448,
+        "waste": 0.32372070081639515,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 9.169089978171348,
+        "waste": 3.781223653593246,
+        "wrong_degrees": 43.57631739952561,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 10.974268113620973,
+        "waste": 11.172978704188619,
+        "wrong_degrees": 123.40540784650712,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 2.8692803497925348,
+        "waste": 0.5355313170322991,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 3.113542208834575,
+        "waste": 0.40122413342247776,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 2.6168522172435718,
+        "waste": 0.1482862201362578,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 11.188495762284695,
+        "waste": 7.384943691123402,
+        "wrong_degrees": 64.14112057923067,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 6.64292524567188,
+        "waste": 6.690649956132688,
+        "wrong_degrees": 120.49204088116967,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 3.001015081637983,
+        "waste": 0.1640106153647199,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 2.4266136089863304,
+        "waste": 0.37221531023647836,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 11.573935701716033,
+        "waste": 5.917692553383438,
+        "wrong_degrees": 30.707249180908263,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 7.697920476102973,
+        "waste": 5.957529452935594,
+        "wrong_degrees": 99.63929336810584,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 7.808340504837584,
+        "waste": 2.286077293353742,
+        "wrong_degrees": 22.507373772985005,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 10.179814176166035,
+        "waste": 8.0925507327238,
+        "wrong_degrees": 126.35837217303597,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 7.069645253301502,
+        "waste": 3.1601855115829682,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 5.392644708078167,
+        "waste": 2.0295095045849094,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 10.026631537701796,
+        "waste": 4.540878178339128,
+        "wrong_degrees": 23.963132893165692,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 4.950698883974329,
+        "waste": 0.6602468260767901,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 6.508154565056948,
+        "waste": 1.0169412394369273,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 0.9602361221697594,
+        "waste": 0.07743891396520469,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 4.981677915646959,
+        "waste": 1.3426800859635522,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 9.741146657123531,
+        "waste": 5.500747673124461,
+        "wrong_degrees": 69.15403143335041,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 9.469062866398808,
+        "waste": 4.572785261419328,
+        "wrong_degrees": 31.41048616670568,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 7.7329859491707404,
+        "waste": 7.775162973857741,
+        "wrong_degrees": 131.71881655363347,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 9.102537859746906,
+        "waste": 7.208352481105079,
+        "wrong_degrees": 102.07218053845621,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 8.324993097544159,
+        "waste": 3.927683820194053,
+        "wrong_degrees": 36.846735196172915,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 8.182077187416864,
+        "waste": 2.097435102808184,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 11.69492052095259,
+        "waste": 6.323919296339792,
+        "wrong_degrees": 60.414774606378,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 5.462873325808471,
+        "waste": 1.086709874453338,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 4.738243257692764,
+        "waste": 0.825395821710444,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 1.9409518576379643,
+        "waste": 0.010720090446409647,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 12.836732316844305,
+        "waste": 7.342124825125324,
+        "wrong_degrees": 33.08976222931307,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 8.272784172488718,
+        "waste": 5.231384422770173,
+        "wrong_degrees": 60.674209260530844,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 4.900934586533024,
+        "waste": 0.7604948213945204,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 3.0229265789817505,
+        "waste": 0.5029070456771613,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 7.963993620672992,
+        "waste": 6.689259603997942,
+        "wrong_degrees": 126.78409056713225,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 0.23005685915093713,
+        "waste": 0.021708132587973772,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 8.526475549723342,
+        "waste": 5.873104601684183,
+        "wrong_degrees": 46.55636830585084,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 6.710985288551696,
+        "waste": 2.3041099264990277,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 11.387814161900684,
+        "waste": 6.13333008411821,
+        "wrong_degrees": 43.08422605293305,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 5.357350445376205,
+        "waste": 1.2604859432148832,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 9.804022404867515,
+        "waste": 8.578203279978602,
+        "wrong_degrees": 176.79305420194444,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 2.1396640807305873,
+        "waste": 0.3300480035895459,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 7.286123410286039,
+        "waste": 1.2649188564574705,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 11.879806015473902,
+        "waste": 8.404051252252318,
+        "wrong_degrees": 118.66769882140535,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 5.325907046087563,
+        "waste": 1.1813513752020608,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 0.8582216091253994,
+        "waste": 0.09619539548121708,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 1.752290586367845,
+        "waste": 0.1547015980538139,
+        "wrong_degrees": 5.339591387226993,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 7.613303172719848,
+        "waste": 3.0186790127648013,
+        "wrong_degrees": 28.69554604422609,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 6.379604724647706,
+        "waste": 2.4760902417485244,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 8.326896957343097,
+        "waste": 4.220689221708222,
+        "wrong_degrees": 55.02967158815086,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 10.92026692981848,
+        "waste": 5.065343733514325,
+        "wrong_degrees": 38.61331899446955,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 2.6819671062016535,
+        "waste": 0.5421563982500466,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 7.286775337195783,
+        "waste": 5.659957800309374,
+        "wrong_degrees": 81.51888980407915,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 8.04475128554776,
+        "waste": 1.8401960756376965,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 9.986212558112385,
+        "waste": 6.562644515441236,
+        "wrong_degrees": 52.45821816710988,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 8.340181396462324,
+        "waste": 6.321657112250404,
+        "wrong_degrees": 108.82529379429907,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 10.729926502190773,
+        "waste": 8.708325409462924,
+        "wrong_degrees": 92.34920533355476,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 5.546271070293841,
+        "waste": 1.2835708330478348,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 3.0023173231001827,
+        "waste": 0.49170115864332314,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 5.9182647623476,
+        "waste": 0.8238561104191835,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 4.961667278184338,
+        "waste": 1.5281018872830465,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 1.5471039372436348,
+        "waste": 0.15872360334790653,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 6.518775613218748,
+        "waste": 1.994369830797726,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 4.133667518801291,
+        "waste": 1.2044675974283512,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 9.335030544955167,
+        "waste": 3.8943085059434828,
+        "wrong_degrees": 16.936268912179145,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 5.303667977387436,
+        "waste": 1.1412594678097232,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 9.634957559705988,
+        "waste": 6.063273988041256,
+        "wrong_degrees": 81.22094842004012,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 10.277866139240075,
+        "waste": 10.87292038765462,
+        "wrong_degrees": 189.6970703665906,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 1.2537858179324677,
+        "waste": 0.013633910551841655,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 10.55358765731137,
+        "waste": 6.010080006477153,
+        "wrong_degrees": 67.76331410952332,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 4.9024286219604765,
+        "waste": 1.0112580298014442,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 8.817079708184519,
+        "waste": 2.5032623150204794,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 10.69848588434503,
+        "waste": 4.288812950233744,
+        "wrong_degrees": 31.190150801633223,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 9.66945708702573,
+        "waste": 10.481395125351655,
+        "wrong_degrees": 201.50054702947588,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 5.8449753288973945,
+        "waste": 2.0550505248275637,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 11.432554111979952,
+        "waste": 8.70862638080601,
+        "wrong_degrees": 100.1181263307195,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 5.742385394729128,
+        "waste": 0.663258572510037,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 5.243227307230038,
+        "waste": 1.8286830371048048,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 7.2032426080164615,
+        "waste": 4.20846989896441,
+        "wrong_degrees": 72.29596128234722,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 1.9806461123952728,
+        "waste": 0.04911028516439214,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 3.341230638275509,
+        "waste": 0.23137444159337017,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 7.408182397627543,
+        "waste": 3.282598885464643,
+        "wrong_degrees": 38.79464651947703,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 9.229888835197258,
+        "waste": 2.964978634617685,
+        "wrong_degrees": 17.09060094903313,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 2.7191526411899365,
+        "waste": 0.46891914198005713,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 7.206649700509031,
+        "waste": 7.187112919507297,
+        "wrong_degrees": 154.68672836301016,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 10.505676471266591,
+        "waste": 5.12237778856408,
+        "wrong_degrees": 22.3108421414847,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 0.6691855344350969,
+        "waste": 0.048618538847893134,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 7.717650685273887,
+        "waste": 2.5581874215684133,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 1.9019774155891964,
+        "waste": 0.40660600967804905,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 5.366387103731984,
+        "waste": 1.0943694431894957,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 5.69319201226454,
+        "waste": 1.886700365285656,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 10.37769808463248,
+        "waste": 9.656493848695858,
+        "wrong_degrees": 188.0199409173372,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 8.39959774406491,
+        "waste": 4.348570372332826,
+        "wrong_degrees": 60.59438457099314,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 6.446363774901886,
+        "waste": 1.5218273554313348,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 8.596291231965226,
+        "waste": 4.909671563887023,
+        "wrong_degrees": 47.528681608764714,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 1.4558638575788854,
+        "waste": 0.17409249013041905,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 3.786197580627919,
+        "waste": 0.7617559655389994,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 10.658477798875715,
+        "waste": 6.516402920311164,
+        "wrong_degrees": 49.19808790234046,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 2.9302278361651455,
+        "waste": 0.32374182059179435,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 10.154920527718168,
+        "waste": 7.481494764895157,
+        "wrong_degrees": 73.64320020908639,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 10.994032426978002,
+        "waste": 10.767409653558813,
+        "wrong_degrees": 189.47710034677672,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 9.126514538322064,
+        "waste": 9.388207509909245,
+        "wrong_degrees": 127.44523843617799,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 6.884211257766816,
+        "waste": 1.255659744118238,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 8.048601487810606,
+        "waste": 3.234054277474096,
+        "wrong_degrees": 23.301639504846264,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 8.191405962588776,
+        "waste": 3.3432835881733056,
+        "wrong_degrees": 5.730277304879451,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 7.5223445548042855,
+        "waste": 2.0698853486463493,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 0.9977697640117041,
+        "waste": 0.6820753636930124,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 2.545657357086375,
+        "waste": 0.0825747615516968,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 4.9297185610316685,
+        "waste": 1.5083075027758754,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 18,
+        "success": false,
+        "reached": false,
+        "travel": 8.174821102369517,
+        "waste": 12.756971231742007,
+        "wrong_degrees": 202.51576476561294,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 5.730124931701887,
+        "waste": 1.4917517577426194,
+        "wrong_degrees": 7.576549739868069,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 7.051975686395014,
+        "waste": 5.16161847540517,
+        "wrong_degrees": 71.04521736016393,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 5.551578919791598,
+        "waste": 0.6298908600176284,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 0.1688237865859225,
+        "waste": 3.224756048386679e-05,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 11.242881915793511,
+        "waste": 7.243402354722549,
+        "wrong_degrees": 80.27379980497088,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 3.19102058453422,
+        "waste": 0.06008608727034226,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 1.8333877141969088,
+        "waste": 1.956431525649109,
+        "wrong_degrees": 3.3923676987991183,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 2.843449308345991,
+        "waste": 0.7492231418418376,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 6.506379663781805,
+        "waste": 2.0607641140026822,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 5.352296072519573,
+        "waste": 1.8016842271657776,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 4.7331924185630125,
+        "waste": 1.031650063923386,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 5.632203416445015,
+        "waste": 0.04743965745275597,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 10.615896799800064,
+        "waste": 6.764858898285458,
+        "wrong_degrees": 93.64663166009102,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 7.967198740178578,
+        "waste": 4.220785045954793,
+        "wrong_degrees": 35.58040251863116,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 8.103174180523654,
+        "waste": 3.3172347109752574,
+        "wrong_degrees": 34.95727569856672,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 4.211516038889983,
+        "waste": 0.6714370718571339,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 8.293730567817605,
+        "waste": 2.1389068284884023,
+        "wrong_degrees": 18.876171838319436,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 6.135987153038282,
+        "waste": 3.026148911459458,
+        "wrong_degrees": 34.392035778433524,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 2.7674985619974484,
+        "waste": 0.3572469965836249,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 8.673347186061823,
+        "waste": 2.212756927061423,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 7.27554448030279,
+        "waste": 2.7883688297751625,
+        "wrong_degrees": 37.815417607255796,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 2.329542306290956,
+        "waste": 0.32484943604672034,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 4.423283000006724,
+        "waste": 0.7094536304181259,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 8.403109221892919,
+        "waste": 9.640670996300056,
+        "wrong_degrees": 167.67554277637205,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 9.230019422399636,
+        "waste": 6.695138151604137,
+        "wrong_degrees": 97.45922270675564,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 1.0406211536703682,
+        "waste": 0.3424225884536173,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 3.822625816060695,
+        "waste": 0.8555501594381807,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 13.339866389028012,
+        "waste": 8.68516913622595,
+        "wrong_degrees": 84.31972715292228,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 10.827172597008715,
+        "waste": 9.06976364534755,
+        "wrong_degrees": 116.00400948602609,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 2.99710139332055,
+        "waste": 0.1658441390748872,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 10.314335081464483,
+        "waste": 5.868812122794561,
+        "wrong_degrees": 60.18257335272246,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 11.452241442319858,
+        "waste": 5.265499245418329,
+        "wrong_degrees": 45.41616927354869,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 1.260493671469133,
+        "waste": 0.023200681369308862,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 6.94698128430147,
+        "waste": 1.7439755345017112,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 2.9273814620185035,
+        "waste": 0.7156062998416362,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 7.662061788361742,
+        "waste": 5.294901695344713,
+        "wrong_degrees": 68.24135671525754,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 8.55945505054078,
+        "waste": 5.4336829606870145,
+        "wrong_degrees": 65.55730125557528,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 3.326192157203188,
+        "waste": 0.4081950892006875,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 1.4835788522222835,
+        "waste": 0.006537260407819601,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 1.5957993355769702,
+        "waste": 0.13313490501074182,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 5.868174678207873,
+        "waste": 2.34739020632239,
+        "wrong_degrees": 0.74612976456214,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 2.204017317324248,
+        "waste": 0.37801674713891653,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 8.012816247903693,
+        "waste": 2.16271906530368,
+        "wrong_degrees": 22.098422118971,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 7.75124552770852,
+        "waste": 5.067354423334361,
+        "wrong_degrees": 39.510876868336425,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 3.0251288032602304,
+        "waste": 0.5790948233652857,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 5.648360133502736,
+        "waste": 2.27066398232858,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 3.335816535049183,
+        "waste": 0.6515761142536385,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 3.6017732882507705,
+        "waste": 0.11480249423860012,
+        "wrong_degrees": 0.756938338676802,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 9.556202357477973,
+        "waste": 5.666246291187647,
+        "wrong_degrees": 85.37302489906452,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 6.0522766302035365,
+        "waste": 1.0868567590950409,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 8.266822534097793,
+        "waste": 7.790576419819409,
+        "wrong_degrees": 146.40301643283166,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 6.055068754714425,
+        "waste": 2.303684985136623,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 6.575433082374656,
+        "waste": 2.2832468862518773,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 7.3036390508361455,
+        "waste": 2.787299891775638,
+        "wrong_degrees": 39.996776101682116,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 12.20535814757889,
+        "waste": 9.190456194912064,
+        "wrong_degrees": 169.53717165887372,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 9.106357710698422,
+        "waste": 8.827026192085418,
+        "wrong_degrees": 122.41579699914068,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 2.5600181325198275,
+        "waste": 0.44364275936601527,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 11.355832808648124,
+        "waste": 6.3063385502899845,
+        "wrong_degrees": 64.75444166990785,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 0.7422154779529578,
+        "waste": 0.003997565015818438,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 11.633537895025205,
+        "waste": 8.272184252514963,
+        "wrong_degrees": 61.86004014943386,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 5.520182615456949,
+        "waste": 3.9454846072564536,
+        "wrong_degrees": 64.551958650105,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 8.3462092221171,
+        "waste": 8.295421117479188,
+        "wrong_degrees": 103.8196359175977,
+        "corridor_entries": 2
+      },
+      {
+        "layout": 6,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 7.343906032161936,
+        "waste": 6.285372940884547,
+        "wrong_degrees": 92.83083693282039,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 8.659517236414175,
+        "waste": 8.15675332167253,
+        "wrong_degrees": 170.99091567981137,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 6.807928166052706,
+        "waste": 4.91104394921431,
+        "wrong_degrees": 66.71413907114868,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 20,
+        "success": false,
+        "reached": false,
+        "travel": 4.654557401607012,
+        "waste": 2.914168848156959,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 7.15850632527188,
+        "waste": 4.0928845852561615,
+        "wrong_degrees": 32.17218684015185,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 7.444552408979174,
+        "waste": 3.5590055288115283,
+        "wrong_degrees": 15.94623470583116,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 3.352587495569621,
+        "waste": 1.5239807626487347,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 3.76451605993416,
+        "waste": 1.0357719039997286,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 8.17710052489318,
+        "waste": 2.7147953245862055,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 8.067832015255336,
+        "waste": 7.973587225518232,
+        "wrong_degrees": 131.23235391076255,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 8.609372294830173,
+        "waste": 11.570992220169693,
+        "wrong_degrees": 184.25427635789356,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 9.059245600905408,
+        "waste": 6.141096399447165,
+        "wrong_degrees": 92.2910742785742,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 6.868688082242713,
+        "waste": 4.553131237336018,
+        "wrong_degrees": 70.02200405327478,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 3.034691743706037,
+        "waste": 0.36502039405305264,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 1.0910812720748464,
+        "waste": 0.04017366955788715,
+        "wrong_degrees": 0.8388683729908353,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 8.01887610805479,
+        "waste": 4.815354294815842,
+        "wrong_degrees": 66.49467945676436,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 8.246113190874253,
+        "waste": 5.107896432928068,
+        "wrong_degrees": 57.824569029293286,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 8.671963607651278,
+        "waste": 4.824781736017284,
+        "wrong_degrees": 56.64686226487092,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 10.290735608560004,
+        "waste": 5.004982722147715,
+        "wrong_degrees": 23.05186138648557,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 8.530941791201627,
+        "waste": 1.9264683073688207,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 3.209194081525752,
+        "waste": 0.7663510195345191,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 9.315730586766609,
+        "waste": 3.535675596395901,
+        "wrong_degrees": 28.282089064460422,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 7,
+        "success": false,
+        "reached": false,
+        "travel": 8.545809236326724,
+        "waste": 8.10396290566379,
+        "wrong_degrees": 87.08916257745274,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 9.000505497005593,
+        "waste": 11.013002709674232,
+        "wrong_degrees": 181.89623372653296,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 6.75876024093807,
+        "waste": 0.8836967348583356,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 2.9280518112459117,
+        "waste": 0.7149328428530861,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 4.399760230252405,
+        "waste": 1.1549591378399313,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 2.3106108127101552,
+        "waste": 0.5324700832944301,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 8.313425175391078,
+        "waste": 6.865283175071537,
+        "wrong_degrees": 113.96599505920074,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 9.006514328631452,
+        "waste": 5.4959347714241185,
+        "wrong_degrees": 32.868546739537464,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 1.0895008999091043,
+        "waste": 1.1733534503249816,
+        "wrong_degrees": 0.3031974811156015,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 3.353188279672746,
+        "waste": 0.5105636486159896,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 8.811737371013784,
+        "waste": 3.316324092863881,
+        "wrong_degrees": 25.86905120226936,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 4.783671714149507,
+        "waste": 0.5417417006062977,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 8.267837437924944,
+        "waste": 7.556698046879404,
+        "wrong_degrees": 131.5320621716113,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 13.57278248527107,
+        "waste": 8.069244035313561,
+        "wrong_degrees": 35.779970502328126,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 3.1023073702778974,
+        "waste": 0.35965224449040134,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 5.3252760358438955,
+        "waste": 2.7039224118407916,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 10.89950339126739,
+        "waste": 8.792031002858462,
+        "wrong_degrees": 131.61889941005643,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 3.169056706558606,
+        "waste": 0.38777530480154165,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 9.323283603709205,
+        "waste": 5.020563858414655,
+        "wrong_degrees": 54.93545279080341,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 8.839357769567224,
+        "waste": 2.5221097999646007,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 2.8396346292513215,
+        "waste": 0.6556677495590231,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 8.29069640879559,
+        "waste": 6.516650038890268,
+        "wrong_degrees": 77.9566152102246,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 10.684980065986782,
+        "waste": 4.856197085742888,
+        "wrong_degrees": 39.78587983991889,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 11.384188165928451,
+        "waste": 3.9118670133678264,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 10.879800589512339,
+        "waste": 6.962454331482758,
+        "wrong_degrees": 78.85987822445239,
+        "corridor_entries": 1
+      }
+    ],
+    "FailureRecovery12": [
+      {
+        "layout": 0,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 10.868833942585004,
+        "waste": 7.052619950877471,
+        "wrong_degrees": 115.7024061157703,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 9.130110460735395,
+        "waste": 7.838337096563639,
+        "wrong_degrees": 132.62948512673458,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 12.301545714149666,
+        "waste": 4.861386356151679,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 9.327850901995289,
+        "waste": 10.253264141102509,
+        "wrong_degrees": 183.98948734955354,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 3.5081984273754063,
+        "waste": 0.920175823736828,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 7.551541098166908,
+        "waste": 3.9242401042218544,
+        "wrong_degrees": 65.36570571850294,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 7.26346805234614,
+        "waste": 3.5174958886629493,
+        "wrong_degrees": 39.28372309482046,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 10.85975028536406,
+        "waste": 10.096161363527218,
+        "wrong_degrees": 166.4154011001493,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 11.93700816148799,
+        "waste": 4.671686915432112,
+        "wrong_degrees": 42.10121315538629,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 12.948317539094804,
+        "waste": 8.183823368861594,
+        "wrong_degrees": 88.7146471468961,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 10.30164789112955,
+        "waste": 4.539434047394918,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 13.7594467351004,
+        "waste": 10.18611627834767,
+        "wrong_degrees": 89.94343228314108,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 10.147027270611161,
+        "waste": 5.1316556791139405,
+        "wrong_degrees": 90.69737113384035,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 7.702841544306364,
+        "waste": 4.365728273538409,
+        "wrong_degrees": 42.31811391392313,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 9.72847895716044,
+        "waste": 4.855350833053717,
+        "wrong_degrees": 85.96314211147501,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 10.027383742807427,
+        "waste": 9.314713444487456,
+        "wrong_degrees": 187.2772240467553,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 7.20811902817026,
+        "waste": 0.828899974076187,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 11.354368398213758,
+        "waste": 6.171041958760209,
+        "wrong_degrees": 55.0743155563825,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 4.414711394151621,
+        "waste": 0.7133712232397611,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 9.598580862529657,
+        "waste": 5.079483517167464,
+        "wrong_degrees": 38.05176395084624,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 1.9583817073251477,
+        "waste": 1.5988576989124665,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 1.867906002658197,
+        "waste": 0.04087002897777381,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 3.3924120355750986,
+        "waste": 0.33620537578444876,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 11.472923021297099,
+        "waste": 3.6416643583870782,
+        "wrong_degrees": 34.96478840603689,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 4.752622140758355,
+        "waste": 1.0788637522687043,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 8.348749524324045,
+        "waste": 5.7331866003057925,
+        "wrong_degrees": 68.26581781091704,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 4.364984322999925,
+        "waste": 0.4296431105835265,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 3.3205586846118016,
+        "waste": 0.4884007868914694,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 8.430457574090932,
+        "waste": 7.849575968480433,
+        "wrong_degrees": 155.9537184938116,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 10.961382402122887,
+        "waste": 7.01421521669185,
+        "wrong_degrees": 107.53229849607966,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 0,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 2.504115621697262,
+        "waste": 0.31310650752222524,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 9.396862970940973,
+        "waste": 6.505352559513446,
+        "wrong_degrees": 88.75862526019203,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 8.974655155397306,
+        "waste": 5.213404897420035,
+        "wrong_degrees": 50.73034817577553,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 2.7335754341102954,
+        "waste": 0.8820643051999347,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 10.954321669355643,
+        "waste": 7.9797613678214185,
+        "wrong_degrees": 99.31262081966705,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 12.23384547658956,
+        "waste": 4.8566170925500165,
+        "wrong_degrees": 45.85233133036192,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 2.7843098703336784,
+        "waste": 0.32416179808056067,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 9.160599105440602,
+        "waste": 3.795870932225797,
+        "wrong_degrees": 43.568944651524504,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 10.963507279788539,
+        "waste": 11.186281788400189,
+        "wrong_degrees": 123.82171946140672,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 2.8095961179921414,
+        "waste": 0.4582390707387316,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 3.1174868949484034,
+        "waste": 0.3992234539818643,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 2.617324333919623,
+        "waste": 0.14484138789195333,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 11.19826078792257,
+        "waste": 7.388601288656465,
+        "wrong_degrees": 64.11566057124647,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 6.630553812796689,
+        "waste": 6.725416853826241,
+        "wrong_degrees": 120.28955636581398,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 3.0009376704061315,
+        "waste": 0.16070832695812143,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 2.4450822954618157,
+        "waste": 0.42167726242168047,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 11.57699257439246,
+        "waste": 5.897191929494756,
+        "wrong_degrees": 30.76263032587923,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 7.678474510990005,
+        "waste": 5.946119974277313,
+        "wrong_degrees": 99.93887305623385,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 7.847155717156805,
+        "waste": 2.3572936795745982,
+        "wrong_degrees": 22.50829022932419,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 10.22435055772969,
+        "waste": 8.156796410153438,
+        "wrong_degrees": 126.40418931804852,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 7.070403546790723,
+        "waste": 3.1581500663290143,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 5.396131995309745,
+        "waste": 2.024691853115202,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 9.968450627818628,
+        "waste": 4.496420127164675,
+        "wrong_degrees": 23.962858985292826,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 4.903005160472118,
+        "waste": 0.618347152689213,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 6.464413339422616,
+        "waste": 0.9903371385381181,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 0.9647003030370247,
+        "waste": 0.08044807922770963,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 5.045259779104434,
+        "waste": 1.375348963283795,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 9.751888629745162,
+        "waste": 5.509540320530121,
+        "wrong_degrees": 69.0852573947883,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 9.47404053349875,
+        "waste": 4.582366246399895,
+        "wrong_degrees": 31.410623347142092,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 7.814040531686003,
+        "waste": 7.853204285106949,
+        "wrong_degrees": 131.32850681032784,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 9.181242187678352,
+        "waste": 7.267812674932769,
+        "wrong_degrees": 102.11085341145562,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 8.272226273765261,
+        "waste": 3.8878743334145294,
+        "wrong_degrees": 36.80429101681659,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 1,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 8.130149229177059,
+        "waste": 2.041774238976363,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 1,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 11.64415491106484,
+        "waste": 6.2808885435094535,
+        "wrong_degrees": 60.41838447836972,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 5.461476983692254,
+        "waste": 1.1253509870587157,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 4.73830725768561,
+        "waste": 0.8322056552782764,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 1.9464933769937471,
+        "waste": 0.010619896943151963,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 12.84131395103378,
+        "waste": 7.318135068290858,
+        "wrong_degrees": 33.094571736330295,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 8.277329387814241,
+        "waste": 5.237939420933866,
+        "wrong_degrees": 60.65641064541016,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 4.905745815689546,
+        "waste": 0.7557758974419504,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 3.025841684784217,
+        "waste": 0.5083022249217429,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 8.106676410234902,
+        "waste": 6.77120383696767,
+        "wrong_degrees": 126.21103506484984,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 0.23089776609088733,
+        "waste": 0.02254622089569469,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 8.527063348567983,
+        "waste": 5.878395860868162,
+        "wrong_degrees": 46.5572909366594,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 6.661507062018254,
+        "waste": 2.2571893803186187,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 11.292275960351043,
+        "waste": 6.077466152893197,
+        "wrong_degrees": 43.09381552159175,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 5.357605120240408,
+        "waste": 1.2455632243681403,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 9.829437734510329,
+        "waste": 8.568844014204014,
+        "wrong_degrees": 174.96424133690874,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 2.133857680902822,
+        "waste": 0.3321501490106473,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 7.2774690913352,
+        "waste": 1.24605888199167,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 11.896890770509541,
+        "waste": 8.42817989113949,
+        "wrong_degrees": 118.63910510561364,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 5.228794726150521,
+        "waste": 1.1460401068477426,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 0.8582096394190761,
+        "waste": 0.09619350844129743,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 1.758236002861993,
+        "waste": 0.14836043394362325,
+        "wrong_degrees": 5.0583841078357565,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 7.625741505582255,
+        "waste": 3.02785444989473,
+        "wrong_degrees": 28.730220815927964,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 6.398706069652653,
+        "waste": 2.5085141699340108,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 8.275433437671436,
+        "waste": 4.195228376274976,
+        "wrong_degrees": 55.026589990090244,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 10.91315422239926,
+        "waste": 5.0309666157247115,
+        "wrong_degrees": 38.69580022096815,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 2.7361220711472987,
+        "waste": 0.5619890107527494,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 7.363381604430953,
+        "waste": 5.703360978900792,
+        "wrong_degrees": 81.56248550743335,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 8.045713676009038,
+        "waste": 1.8673390960512435,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 9.99612583042549,
+        "waste": 6.598672544736922,
+        "wrong_degrees": 52.41791997361527,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 8.318422433654678,
+        "waste": 6.303927364559755,
+        "wrong_degrees": 109.08761656032028,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 10.742957640888187,
+        "waste": 8.722936858367053,
+        "wrong_degrees": 92.63599029762297,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 2,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 5.484188549172391,
+        "waste": 1.2338252797023836,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 2,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 3.0102905851078368,
+        "waste": 0.5084390193809709,
+        "wrong_degrees": 0.4882257205086898,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 5.911189167668077,
+        "waste": 0.7968658948694124,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 4.908700093790169,
+        "waste": 1.4476745714739037,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 1.5496303415711388,
+        "waste": 0.1623461528652319,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 6.538344441498921,
+        "waste": 2.0253674399707715,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 4.1266995859994084,
+        "waste": 1.193719089854858,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 9.337602384396991,
+        "waste": 3.8948517612913545,
+        "wrong_degrees": 16.93660410349017,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 5.308241211080408,
+        "waste": 1.1531679786126614,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 9.646768431868235,
+        "waste": 6.0907570720929,
+        "wrong_degrees": 81.2394492745756,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 10.366310489464,
+        "waste": 10.939532778683024,
+        "wrong_degrees": 189.4672138806349,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 1.2522386385459847,
+        "waste": 0.013685871443094633,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 10.503497956975929,
+        "waste": 5.972329445932468,
+        "wrong_degrees": 67.75888662732405,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 4.904966603839351,
+        "waste": 1.0150401808135563,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 8.808722983668153,
+        "waste": 2.4769313289975416,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 10.718497478883313,
+        "waste": 4.32186269934977,
+        "wrong_degrees": 31.190098860705262,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 9.689188017132992,
+        "waste": 10.485264771890566,
+        "wrong_degrees": 201.61383283629604,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 5.860944239141181,
+        "waste": 2.087218970855613,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 11.497723721586805,
+        "waste": 8.780424786682415,
+        "wrong_degrees": 100.46151865289838,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 5.746474212205487,
+        "waste": 0.6592414651449672,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 5.249232046584107,
+        "waste": 1.8398263781551822,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 7.282152264368969,
+        "waste": 4.240548393666715,
+        "wrong_degrees": 72.33517401749663,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 1.9819133206164397,
+        "waste": 0.04775285602238999,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 3.349270904730491,
+        "waste": 0.2389882293253191,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 7.4190509918333065,
+        "waste": 3.2884601745120268,
+        "wrong_degrees": 38.76784396868206,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 9.176214734642583,
+        "waste": 2.9046465621860227,
+        "wrong_degrees": 17.04032599116104,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 2.72243427249808,
+        "waste": 0.47612521458420753,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 7.24172513361273,
+        "waste": 7.198097510214458,
+        "wrong_degrees": 154.24663648816988,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 10.567483081756937,
+        "waste": 5.152831634560693,
+        "wrong_degrees": 22.218536774118547,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 3,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 0.6694015661840409,
+        "waste": 0.048527382571282196,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 7.741025968930279,
+        "waste": 2.596891035733624,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 1.919168964689007,
+        "waste": 0.4199966087757707,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 5.356508869788746,
+        "waste": 1.0727764859762834,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 3,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 5.625659421302085,
+        "waste": 1.814259477131247,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 10.350586221525564,
+        "waste": 9.648120591986475,
+        "wrong_degrees": 188.9677512505946,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 8.348495778884692,
+        "waste": 4.324252989441721,
+        "wrong_degrees": 60.59383335424745,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 6.462108008756557,
+        "waste": 1.54893980544702,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 8.60274458125537,
+        "waste": 4.908354491206294,
+        "wrong_degrees": 47.5099455694899,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 1.46079920080533,
+        "waste": 0.17584642099809056,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 3.721494152932446,
+        "waste": 0.7259980948017595,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 10.669529227583569,
+        "waste": 6.556727287176893,
+        "wrong_degrees": 49.21406629681695,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 2.938287761522298,
+        "waste": 0.3174430161824961,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 10.219282422704318,
+        "waste": 7.505228806247824,
+        "wrong_degrees": 73.811035691834,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 10.941352104600169,
+        "waste": 10.739437564384573,
+        "wrong_degrees": 190.6217472656024,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 9.164905326909691,
+        "waste": 9.462824187142042,
+        "wrong_degrees": 127.91416869962669,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 6.877612242479699,
+        "waste": 1.223557419101442,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 7.996165710964641,
+        "waste": 3.216384168496143,
+        "wrong_degrees": 23.300821827860574,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 8.212961091366799,
+        "waste": 3.3833760847672316,
+        "wrong_degrees": 5.7383524269474435,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 7.519779796780615,
+        "waste": 2.0541156873750275,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 1.0051208656451522,
+        "waste": 0.6974992035842319,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 2.4842948260744233,
+        "waste": 0.06363402926869594,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 4.999965515467703,
+        "waste": 1.5408004680988614,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 18,
+        "success": false,
+        "reached": true,
+        "travel": 8.134802962301059,
+        "waste": 12.604020518500057,
+        "wrong_degrees": 207.39364792884194,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 5.732058013766426,
+        "waste": 1.5012125891599657,
+        "wrong_degrees": 7.980356941439104,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 7.105594178386905,
+        "waste": 5.234514956623528,
+        "wrong_degrees": 70.73783174369558,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 5.558980627297063,
+        "waste": 0.6377534239107832,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 0.16925763065623595,
+        "waste": 1.838601868281442e-05,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 11.198751084780628,
+        "waste": 7.240083851330118,
+        "wrong_degrees": 80.3971224818676,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 4,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 3.1940076685887147,
+        "waste": 0.0634669183047723,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 1.9211829740353314,
+        "waste": 2.0893824727402537,
+        "wrong_degrees": 3.772128136951622,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 2.8565056757765777,
+        "waste": 0.7633923543775427,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 6.509472192310324,
+        "waste": 2.053009809588014,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 5.376625520793753,
+        "waste": 1.8361674045678429,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 4.768223080719832,
+        "waste": 1.1191920441025123,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 5.629387553492494,
+        "waste": 0.059078331463777944,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 4,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 10.616820941940373,
+        "waste": 6.756600814025917,
+        "wrong_degrees": 93.49638397891054,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 7.972466884962637,
+        "waste": 4.2195438827806155,
+        "wrong_degrees": 35.6213676367922,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 8.114916211553163,
+        "waste": 3.3264760445828454,
+        "wrong_degrees": 34.99276464203231,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 4.215902338276257,
+        "waste": 0.6682842060548704,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 8.283521366803178,
+        "waste": 2.123576109983723,
+        "wrong_degrees": 18.92216314921035,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 6.1525148508577745,
+        "waste": 3.0578881911144187,
+        "wrong_degrees": 34.47793490713178,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 2.753842768787167,
+        "waste": 0.35248394389355,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 8.61987912775177,
+        "waste": 2.1639384041511276,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 7.30910185628127,
+        "waste": 2.7985165527206344,
+        "wrong_degrees": 37.75664941629006,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 2.33681973700484,
+        "waste": 0.347158575981544,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 4.415367703325262,
+        "waste": 0.7399786254008465,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 8.452431899459668,
+        "waste": 9.66946518015592,
+        "wrong_degrees": 167.4224780266406,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 9.251097724967732,
+        "waste": 6.719366209832368,
+        "wrong_degrees": 97.6071376930671,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 1.0803034696131995,
+        "waste": 0.42501284744837375,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 3.814130249211651,
+        "waste": 0.8469280523765856,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 13.40341133645409,
+        "waste": 8.729301216637882,
+        "wrong_degrees": 84.11118349810054,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 10.835476934047428,
+        "waste": 9.11051909087494,
+        "wrong_degrees": 115.62534784218515,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 3.0578562972244963,
+        "waste": 0.26590909717874517,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 10.31822985696531,
+        "waste": 5.863695745609082,
+        "wrong_degrees": 60.18013994375245,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 11.397085752878693,
+        "waste": 5.2298393827905585,
+        "wrong_degrees": 45.41511781160284,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 1.2611920335423192,
+        "waste": 0.02261304775748213,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 6.886803334050021,
+        "waste": 1.6943850589956968,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 2.9273350895166983,
+        "waste": 0.7171384867400208,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 7.734282059109404,
+        "waste": 5.368525158621682,
+        "wrong_degrees": 68.26334035659572,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 8.579350067688525,
+        "waste": 5.463640624091775,
+        "wrong_degrees": 65.74009563472862,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 3.383532064628767,
+        "waste": 0.5165126992939657,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 1.4835135958821286,
+        "waste": 0.0065726721237704955,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 1.5721932966820276,
+        "waste": 0.13083321094170036,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 5.8787852359492625,
+        "waste": 2.350659116516268,
+        "wrong_degrees": 1.1595396063874843,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 2.2094423630994426,
+        "waste": 0.4039778231576379,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 5,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 8.003948708014583,
+        "waste": 2.1558719736217,
+        "wrong_degrees": 22.110562414322658,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 7.811440785002763,
+        "waste": 5.0971220799505526,
+        "wrong_degrees": 39.49958952828072,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 5,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 3.0123867815842513,
+        "waste": 0.6006194017168048,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 5.645731135385283,
+        "waste": 2.257622738922923,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 3.297227128547776,
+        "waste": 0.6454127194105382,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 3.5995478661940457,
+        "waste": 0.10842405883301909,
+        "wrong_degrees": 0.5285266249458811,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 9.572992678365829,
+        "waste": 5.682601658052645,
+        "wrong_degrees": 85.32862760818489,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 6.058268267808927,
+        "waste": 1.1017622053200515,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 8.332445253877234,
+        "waste": 7.826804891073433,
+        "wrong_degrees": 145.33057672873386,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 6.040072307391469,
+        "waste": 2.2570233637935297,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 6.597932635613401,
+        "waste": 2.322253856235328,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 7.347777121455279,
+        "waste": 2.8323277138607503,
+        "wrong_degrees": 40.09779275757475,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 12.188659023254486,
+        "waste": 9.20648147495207,
+        "wrong_degrees": 171.53567367889906,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 9.182424215569382,
+        "waste": 8.897976877241419,
+        "wrong_degrees": 122.26395492283861,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 2.56800524483398,
+        "waste": 0.4536965846973806,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 11.313086891127861,
+        "waste": 6.2876936879237775,
+        "wrong_degrees": 64.8152478272056,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 0.7411284270138527,
+        "waste": 0.0038313257004050083,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 11.69749909146422,
+        "waste": 8.314404477818893,
+        "wrong_degrees": 61.72641338887142,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 5.497362344026649,
+        "waste": 3.934306622754681,
+        "wrong_degrees": 64.79914070638755,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 8.352991679469115,
+        "waste": 8.29443240424137,
+        "wrong_degrees": 103.8656481110446,
+        "corridor_entries": 2
+      },
+      {
+        "layout": 6,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 7.306371468174963,
+        "waste": 6.215102787579301,
+        "wrong_degrees": 92.7034001504001,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 8.638288348613854,
+        "waste": 8.16100596880906,
+        "wrong_degrees": 171.9452058369359,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 6.867587275222016,
+        "waste": 5.0094195593300155,
+        "wrong_degrees": 66.66488445090073,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 20,
+        "success": false,
+        "reached": false,
+        "travel": 4.533010877727685,
+        "waste": 2.8376639392148486,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 7.229580225316,
+        "waste": 4.134281575012569,
+        "wrong_degrees": 32.2883825403741,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 7.461879924435201,
+        "waste": 3.59725454996546,
+        "wrong_degrees": 15.903534122976026,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 3.597155939695758,
+        "waste": 1.9700804784466972,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 3.7047305037459957,
+        "waste": 0.9873371301276239,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 8.119858262314487,
+        "waste": 2.6628921300241872,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 8.106804457013139,
+        "waste": 7.9980848940037435,
+        "wrong_degrees": 131.69558563998703,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 8.605827137223972,
+        "waste": 11.512195561029435,
+        "wrong_degrees": 185.22929477631558,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 9.062119152905533,
+        "waste": 6.146565059138683,
+        "wrong_degrees": 92.36105182084195,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 6.898411166367366,
+        "waste": 4.58227728525735,
+        "wrong_degrees": 70.15088323594773,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 6,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 3.039365730297651,
+        "waste": 0.36767020400162553,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 6,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 1.0924024929937175,
+        "waste": 0.041450982267818015,
+        "wrong_degrees": 0.8965169808771689,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 8.091667408070856,
+        "waste": 4.845664166052883,
+        "wrong_degrees": 66.49465190429724,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 8.256612271434754,
+        "waste": 5.13974263327215,
+        "wrong_degrees": 57.83295208119981,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 8.69280259604496,
+        "waste": 4.853579344242104,
+        "wrong_degrees": 56.84674518128169,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 10.29394350075952,
+        "waste": 5.019854317622824,
+        "wrong_degrees": 23.052272349430496,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 8.532202411164914,
+        "waste": 1.9524692647257622,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 3.2176636312929325,
+        "waste": 0.7807851870262799,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 9.26011582183789,
+        "waste": 3.4861819919302484,
+        "wrong_degrees": 28.383575659971342,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 7,
+        "success": false,
+        "reached": false,
+        "travel": 8.591332269742425,
+        "waste": 8.149350381412658,
+        "wrong_degrees": 86.63548276333267,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 9.042320105435762,
+        "waste": 11.086727998447444,
+        "wrong_degrees": 181.5442917348797,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 6.817880250572959,
+        "waste": 0.9008614917347604,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 2.891277338705372,
+        "waste": 0.687955511889956,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 4.3472098990825865,
+        "waste": 1.1365058340233478,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 2.312829612781508,
+        "waste": 0.5440699386374896,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 8.336127261077708,
+        "waste": 6.9031028695279915,
+        "wrong_degrees": 113.79685814556966,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 8.959510879859769,
+        "waste": 5.451746333297568,
+        "wrong_degrees": 32.844914403720594,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 1.0884034904280584,
+        "waste": 1.165952849843217,
+        "wrong_degrees": 0.32161695568227167,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 3.358338828068058,
+        "waste": 0.4962366933380066,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 8.764640788262271,
+        "waste": 3.2964347153678504,
+        "wrong_degrees": 25.93443507547164,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 4.774131902207924,
+        "waste": 0.559861980384992,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 8.169663145711239,
+        "waste": 7.482432813550606,
+        "wrong_degrees": 132.81888289032875,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 13.523698261416058,
+        "waste": 8.042582983545278,
+        "wrong_degrees": 35.779287388547345,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 3.1009189575673552,
+        "waste": 0.35413841366482357,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 5.26729059950447,
+        "waste": 2.680474347806175,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 10.919481669512665,
+        "waste": 8.852819174354327,
+        "wrong_degrees": 131.99293173739287,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 3.16693360994758,
+        "waste": 0.3802824418249382,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 9.32131076400523,
+        "waste": 4.991709971560607,
+        "wrong_degrees": 54.92927166046465,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 8.852028628173906,
+        "waste": 2.5523266628111494,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 2.8617598293922444,
+        "waste": 0.68176855209151,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 8.28876831546844,
+        "waste": 6.49678718826727,
+        "wrong_degrees": 78.06674921336713,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 10.688174412722748,
+        "waste": 4.860453372621632,
+        "wrong_degrees": 39.787559383650546,
+        "corridor_entries": 1
+      },
+      {
+        "layout": 7,
+        "episode": 30,
+        "success": true,
+        "reached": true,
+        "travel": 11.38149506312184,
+        "waste": 3.9359566079718027,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 7,
+        "episode": 31,
+        "success": true,
+        "reached": true,
+        "travel": 10.886300629134366,
+        "waste": 6.994718598367875,
+        "wrong_degrees": 78.84685944061259,
+        "corridor_entries": 1
+      }
+    ]
+  }
+}

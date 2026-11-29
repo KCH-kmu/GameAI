@@ -1,0 +1,33 @@
+{
+    "source": "Bundled Unity ML-Agents pretrained models, not newly trained",
+    "seconds": 1.3959541320800781,
+    "agents": [
+        {
+            "configuration": 0,
+            "behavior": "SmallWallJump",
+            "episodes": 26,
+            "successes": 26,
+            "falls": 0,
+            "timeouts": 0,
+            "lastReward": 0.8250000476837158
+        },
+        {
+            "configuration": 1,
+            "behavior": "SmallWallJump",
+            "episodes": 15,
+            "successes": 15,
+            "falls": 0,
+            "timeouts": 0,
+            "lastReward": 0.7250001430511475
+        },
+        {
+            "configuration": 2,
+            "behavior": "BigWallJump",
+            "episodes": 8,
+            "successes": 8,
+            "falls": 0,
+            "timeouts": 0,
+            "lastReward": 0.370000422000885
+        }
+    ]
+}

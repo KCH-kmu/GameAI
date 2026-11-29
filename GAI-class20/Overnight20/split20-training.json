@@ -1,0 +1,131 @@
+{
+  "train_pairs": 4317,
+  "holdout_pairs": 707,
+  "approach_pairs": 5024,
+  "history": [
+    {
+      "epoch": 0,
+      "train_mse": 0.04926600679755211,
+      "holdout_mse": 0.06657437980175018
+    },
+    {
+      "epoch": 20,
+      "train_mse": 0.0026410215068608522,
+      "holdout_mse": 0.004657004959881306
+    },
+    {
+      "epoch": 40,
+      "train_mse": 0.001938701723702252,
+      "holdout_mse": 0.0030430632177740335
+    },
+    {
+      "epoch": 60,
+      "train_mse": 0.0012525789206847548,
+      "holdout_mse": 0.0019224333809688687
+    },
+    {
+      "epoch": 80,
+      "train_mse": 0.0009852653602138162,
+      "holdout_mse": 0.0013283129082992673
+    },
+    {
+      "epoch": 100,
+      "train_mse": 0.0008515270310454071,
+      "holdout_mse": 0.0011223662877455354
+    },
+    {
+      "epoch": 120,
+      "train_mse": 0.0007834086427465081,
+      "holdout_mse": 0.0010286470642313361
+    },
+    {
+      "epoch": 140,
+      "train_mse": 0.0006741800461895764,
+      "holdout_mse": 0.0009033851674757898
+    },
+    {
+      "epoch": 160,
+      "train_mse": 0.0006493745604529977,
+      "holdout_mse": 0.0007979619549587369
+    },
+    {
+      "epoch": 180,
+      "train_mse": 0.0005403038230724633,
+      "holdout_mse": 0.0006865344475954771
+    },
+    {
+      "epoch": 200,
+      "train_mse": 0.0004950937000103295,
+      "holdout_mse": 0.0005956918466836214
+    },
+    {
+      "epoch": 220,
+      "train_mse": 0.00046987595851533115,
+      "holdout_mse": 0.0005853933398611844
+    },
+    {
+      "epoch": 240,
+      "train_mse": 0.00041989050805568695,
+      "holdout_mse": 0.0005135738756507635
+    },
+    {
+      "epoch": 260,
+      "train_mse": 0.00042792479507625103,
+      "holdout_mse": 0.0005186566268093884
+    },
+    {
+      "epoch": 280,
+      "train_mse": 0.0003753076307475567,
+      "holdout_mse": 0.00047927931882441044
+    },
+    {
+      "epoch": 300,
+      "train_mse": 0.00036224134964868426,
+      "holdout_mse": 0.00041737689753063023
+    },
+    {
+      "epoch": 320,
+      "train_mse": 0.00033118147985078394,
+      "holdout_mse": 0.0004369050730019808
+    },
+    {
+      "epoch": 340,
+      "train_mse": 0.00033123668981716037,
+      "holdout_mse": 0.0004386882355902344
+    },
+    {
+      "epoch": 360,
+      "train_mse": 0.000292553857434541,
+      "holdout_mse": 0.00037100876215845346
+    },
+    {
+      "epoch": 380,
+      "train_mse": 0.00025842562899924815,
+      "holdout_mse": 0.0003292113833595067
+    },
+    {
+      "epoch": 400,
+      "train_mse": 0.00024984730407595634,
+      "holdout_mse": 0.0003108059463556856
+    }
+  ],
+  "best_holdout_mse": 0.0003108059463556856,
+  "symmetry_max_error": 0.0,
+  "exports": [
+    {
+      "model": "Split20Gate10",
+      "angle": 10,
+      "radius": 1.5,
+      "onnx_max_error": 2.682209014892578e-07
+    },
+    {
+      "model": "Split20Gate20",
+      "angle": 20,
+      "radius": 1.6,
+      "onnx_max_error": 2.682209014892578e-07
+    }
+  ],
+  "push_branch": "frozen FailureRecovery12; no optimizer applied",
+  "approach": "separate supervised mean regression, mirrored goal-relative learned MLP; no hand-coded force controller",
+  "gate": "stateless geometric alignment/distance gate; not an end-to-end PPO/GAIL-only policy"
+}

@@ -1,0 +1,29 @@
+{
+  "recording_pair_alignment": {
+    "n": 2837,
+    "nearest_trace_obs_l2_quantiles": [
+      2.333887673814579e-09,
+      1.5377825075908705e-08,
+      2.8528913288300993e-08,
+      5.1071269960343527e-08,
+      0.0036743953276398267
+    ],
+    "nearest_trace_action_max_abs_error_quantiles": [
+      0.0,
+      0.0042328909039497375,
+      0.07845994830131535,
+      0.6381792950630185,
+      0.7617851495742798
+    ],
+    "near_exact_action_fraction": 0.0017624250969333803
+  },
+  "coverage": {
+    "n": 768,
+    "beyond_demo_agentball_max": 572,
+    "beyond_demo_goal_max": 478,
+    "beyond_either": 690,
+    "within_both": 78,
+    "success_within_both": 19,
+    "success_beyond_either": 19
+  }
+}

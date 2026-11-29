@@ -1,0 +1,6 @@
+{
+  "Assets/Models/Class20FailureRecovery12.onnx": true,
+  "results/PushBall_GAIL_FailureRecovery12/PushBall/checkpoint.pt": true,
+  "Assets/Scripts/Class20AutoDemo.cs": false,
+  "bc_corrected16/pipeline.py": true
+}

@@ -1,0 +1,34 @@
+{
+  "recorded_action_vs_trace_offset": {
+    "-5": {
+      "n": 2808,
+      "exact_fraction": 0.9982193732193733,
+      "median_max_abs_error": 0.0
+    },
+    "-1": {
+      "n": 2831,
+      "exact_fraction": 0.9918756623101378,
+      "median_max_abs_error": 0.0
+    },
+    "0": {
+      "n": 2837,
+      "exact_fraction": 0.0017624250969333803,
+      "median_max_abs_error": 0.0042328909039497375
+    },
+    "1": {
+      "n": 2825,
+      "exact_fraction": 0.0,
+      "median_max_abs_error": 0.004236964508891106
+    },
+    "5": {
+      "n": 2802,
+      "exact_fraction": 0.0,
+      "median_max_abs_error": 0.008552178740501404
+    }
+  },
+  "next_demo_action_vs_current_trace": {
+    "n": 2807,
+    "exact_fraction": 1.0,
+    "median_max_abs_error": 0.0
+  }
+}

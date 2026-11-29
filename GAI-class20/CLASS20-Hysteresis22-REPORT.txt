@@ -1,0 +1,25 @@
+Class20 밀기 상태 유지(히스테리시스)25/30도 비교 / 2026-11-25
+
+변경: 현재 Split20Gate10 모델/씬/학습자료를 Preserved/BeforeHysteresis22에 복사하고 SHA256 검증. 기존 파일 수정 없음. 신경망과 MoveForce10, 물리설정, timeout은 동일. 진입 조건 정렬10도미만+거리1.5미만은 유지. 밀기 시작 뒤에는 정렬오차가25도(또는30도)이상일 때만 재정렬. ONNX recurrent_in/out의 1개 상태값으로 밀기 상태를 보존하며 Unity 에피소드 종료 시 초기화한다. 추가 학습은 실행하지 않았다.
+
+검증: ONNX checker 및 PyTorch/reference 수치오차<2.4e-7. 5→20→26→31→20→5도 시퀀스 및 상태 초기화 검증. Unity 실행 오류없음. 실행로그의 결정시점 행동 재계산도 초기 reset샘플 제외 1e-4이내 일치(모델별3개 에피소드). 초기 reset샘플 일부는 관측/행동이 직접 대응하지 않아 별도 제외. 동일 출력이 연속되는 결정은 로그만으로 검출되지 않으므로 전환 횟수는 재구성 지표.
+
+일반 평가768회: 동일 시작조건512+256, seed20261124/20261127; current model도 이번 실행에서 다시 측정. 기존 모델은 이전754회와 이번753회로1회 차이: 부동소수점/물리 실행의 작은 차이가 경계 사례에 영향을 줄 수 있음.
+모델 | 성공 | 공이동전정렬 | 밀기정렬유지 | 반시계유리한데시계선택 | 공속도 | 저속시간비율 | 평균전환횟수
+Split20Gate10 | 753/768 (98.05%) | 96.88% | 98.67% | 0/333 | 0.749 | 12.40% | 5.01
+  timeout=15, fall=0, large_wrong_way=0, corridor_entry=6; ball never moved=12; episodes with10+switches=62; no slow samples after movement=514/756
+Hysteresis22_25 | 751/768 (97.79%) | 96.88% | 94.34% | 0/333 | 0.917 | 8.14% | 1.07
+  timeout=15, fall=2, large_wrong_way=0, corridor_entry=6; ball never moved=7; episodes with10+switches=0; no slow samples after movement=609/761
+Hysteresis22_30 | 750/768 (97.66%) | 96.88% | 88.97% | 0/333 | 0.958 | 6.13% | 0.77
+  timeout=16, fall=2, large_wrong_way=0, corridor_entry=6; ball never moved=6; episodes with10+switches=0; no slow samples after movement=654/762
+
+먼거리·가장자리128회: 세 모델 모두128/128성공, 공이동전정렬128/128, 반시계유리96회 중 시계선택0회. 밀기정렬은 기존100%,25도95.94%,30도88.87%.
+
+해석: 25도는 속도 약22.4%상승, 전환 약78.7%감소.30도는 더 부드럽지만 방향정렬 손실이 더 크다. 25도를 먼저 직접 확인할 후보로 권장하되 성공751/768=97.79%로 이전 목표98%에는 조금 못 미치고 현재 모델보다2회 적다.30도750/768=97.66%. 작은 성공횟수 차이만으로 통계적 우열을 단정하지 않는다. 전 지표가 개선된 완전한 대체모델로 승격하지 않고 원본/후보를 별도 보존한다.
+
+측정: 공0.1m이동 후 전체 물리샘플에서 수평속도,0.15미만 저속시간비율을 에피소드 평균. 공을 전혀 움직이지 못한 에피소드는 속도지표에 제외하되 별도 건수 표시. 밀기정렬은 가까운 거리1.5내 각도30도이하 비율. 공이동전정렬은15도이내+거리1.5내. 느린 구간/속도저하는 실제 충돌 접촉 횟수와 동일하지 않으므로 연속성 대리지표로 해석. 기존의 과거 인간시연은 시작조건이 달라 이번 통제 비교에서는 제외.
+
+직접 확인: Assets/Scenes/Class20Hysteresis22_25Result.unity (현재 열린 씬, Play중지);30도는 Class20Hysteresis22_30Result.unity. 원본 Class20Split20Gate10Result.unity 보존. Python 없이 ONNX 단독 실행 가능.
+파일: export_hysteresis22.py; Assets/Models/Class20Hysteresis22_25.onnx, Class20Hysteresis22_30.onnx. 모델 메모리는 정책 선택 상태1개이며 학습된 LSTM이 아님.
+증거: Diagnostics/Hysteresis22Comparison/combined.json, Hysteresis22EdgeComparison/combined.json, Hysteresis22Continuity/audit.json. 원시로그20261125-114344,114510,114638.
+보존 검사: {"Assets/Models/Class20Split20Gate10.onnx": true, "Assets/Scenes/Class20Split20Gate10Result.unity": true, "Overnight20/approach20.pt": true, "split20_train.py": true}

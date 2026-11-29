@@ -1,0 +1,106 @@
+{
+  "folders": [
+    "20261125-125737",
+    "20261125-125842"
+  ],
+  "initial_positions_paired": true,
+  "summary": {
+    "FailureRecovery12": {
+      "episodes": 768,
+      "success": 753,
+      "timeout": 7,
+      "fell": 8,
+      "aligned_before_moving": 595,
+      "post_alignment": 0.8190848132471594,
+      "direction": {
+        "eligible": 673,
+        "net_cw": 658,
+        "net_ccw": 7,
+        "net_under15": 8,
+        "wrong_net_direction": 327,
+        "shortest_cw": {
+          "n": 340,
+          "wrong": 2,
+          "success": 332
+        },
+        "shortest_ccw": {
+          "n": 333,
+          "wrong": 325,
+          "success": 328
+        }
+      },
+      "continuity": {
+        "moved_episodes": 764,
+        "no_slow_episodes": 726,
+        "mean_ball_speed": 1.0338097132557016,
+        "slow_fraction": 0.012393891523717384,
+        "speed_drop_events": 0.04581151832460733
+      }
+    },
+    "GAIL24": {
+      "episodes": 768,
+      "success": 749,
+      "timeout": 11,
+      "fell": 8,
+      "aligned_before_moving": 608,
+      "post_alignment": 0.8478401276737514,
+      "direction": {
+        "eligible": 673,
+        "net_cw": 657,
+        "net_ccw": 8,
+        "net_under15": 8,
+        "wrong_net_direction": 326,
+        "shortest_cw": {
+          "n": 340,
+          "wrong": 2,
+          "success": 332
+        },
+        "shortest_ccw": {
+          "n": 333,
+          "wrong": 324,
+          "success": 323
+        }
+      },
+      "continuity": {
+        "moved_episodes": 763,
+        "no_slow_episodes": 726,
+        "mean_ball_speed": 1.0187608188781647,
+        "slow_fraction": 0.014438194150162157,
+        "speed_drop_events": 0.04980340760157274
+      }
+    },
+    "PushImprove23B_28": {
+      "episodes": 768,
+      "success": 768,
+      "timeout": 0,
+      "fell": 0,
+      "aligned_before_moving": 744,
+      "post_alignment": 0.9831584306486505,
+      "direction": {
+        "eligible": 673,
+        "net_cw": 339,
+        "net_ccw": 332,
+        "net_under15": 2,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 340,
+          "wrong": 0,
+          "success": 340
+        },
+        "shortest_ccw": {
+          "n": 333,
+          "wrong": 0,
+          "success": 333
+        }
+      },
+      "continuity": {
+        "moved_episodes": 768,
+        "no_slow_episodes": 743,
+        "mean_ball_speed": 1.0548302161582745,
+        "slow_fraction": 0.015194614424480151,
+        "speed_drop_events": 0.029947916666666668
+      }
+    }
+  },
+  "continuity_definition": "Episode means of physics samples after first displacement >0.1; slow speed <0.15; no-movement episodes excluded from speed means and explicitly counted. GAIL has no approach/push memory gate, so gate-switch count is not comparable."
+}

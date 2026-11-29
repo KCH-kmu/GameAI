@@ -1,0 +1,107 @@
+{
+  "alignment_lost": 13,
+  "alignment_gained": 0,
+  "cases": [
+    {
+      "folder": "20261125-135949",
+      "layout": 0,
+      "episode": 12,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-135949",
+      "layout": 1,
+      "episode": 7,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-135949",
+      "layout": 1,
+      "episode": 47,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-135949",
+      "layout": 3,
+      "episode": 9,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-135949",
+      "layout": 3,
+      "episode": 34,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-135949",
+      "layout": 3,
+      "episode": 54,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-135949",
+      "layout": 5,
+      "episode": 15,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-135949",
+      "layout": 7,
+      "episode": 1,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-140107",
+      "layout": 1,
+      "episode": 19,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-140107",
+      "layout": 4,
+      "episode": 28,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-140107",
+      "layout": 5,
+      "episode": 0,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-140107",
+      "layout": 5,
+      "episode": 27,
+      "before": true,
+      "after": false
+    },
+    {
+      "folder": "20261125-140107",
+      "layout": 7,
+      "episode": 14,
+      "before": true,
+      "after": false
+    }
+  ],
+  "original_hash_checks": {
+    "Assets/Models/Class20PushImprove23B_28.onnx": true,
+    "Diagnostics/Bridge25/initial_checkpoint.pt": true,
+    "Assets/Scripts/PushBallAgent.cs": true,
+    "bridge25.py": true,
+    "config/bridge25_pilot.yaml": true,
+    "Assets/Models/Class20Bridge25.onnx": true
+  },
+  "recommend_unchanged_1M": false,
+  "reason": "Success/direction retained, but prealignment and pushing continuity regressed in both reused and fresh general starts. Preserve original and add retention constraints before scaling."
+}

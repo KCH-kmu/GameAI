@@ -1,0 +1,111 @@
+{
+  "criteria": {
+    "alignment_degrees": 15,
+    "near_distance": 1.5,
+    "movement_threshold": 0.1,
+    "post_contact_alignment_degrees": 30
+  },
+  "summary": {
+    "CorrectedBC16ExpertSmoke": {
+      "episodes": 6,
+      "success": 6,
+      "timeout": 0,
+      "fell": 0,
+      "ball_moved": 6,
+      "aligned_before_moving": 6,
+      "mean_seconds": 8.083330154418945,
+      "mean_success_seconds": 8.083330154418945,
+      "mean_success_travel": 4.232238305431159,
+      "mean_first_movement_angle": 0.500728241561639,
+      "mean_post_contact_aligned_fraction": 1.0
+    }
+  },
+  "episodes": {
+    "CorrectedBC16ExpertSmoke": [
+      {
+        "layout": 0,
+        "episode": 0,
+        "initial_angle": 30.000000215475154,
+        "success": true,
+        "timeout": false,
+        "fell": false,
+        "seconds": 7.359997272491455,
+        "travel": 3.6485904709240096,
+        "ball_moved": true,
+        "aligned_before_moving": true,
+        "first_movement_angle": 0.7588562332933297,
+        "post_contact_aligned_fraction": 1.0
+      },
+      {
+        "layout": 0,
+        "episode": 1,
+        "initial_angle": 29.999991378403955,
+        "success": true,
+        "timeout": false,
+        "fell": false,
+        "seconds": 7.399997234344482,
+        "travel": 3.6541700189984696,
+        "ball_moved": true,
+        "aligned_before_moving": true,
+        "first_movement_angle": 0.7720542639368341,
+        "post_contact_aligned_fraction": 1.0
+      },
+      {
+        "layout": 0,
+        "episode": 2,
+        "initial_angle": 60.000000101397646,
+        "success": true,
+        "timeout": false,
+        "fell": false,
+        "seconds": 7.499998092651367,
+        "travel": 4.011041752178315,
+        "ball_moved": true,
+        "aligned_before_moving": true,
+        "first_movement_angle": 0.3601590996189708,
+        "post_contact_aligned_fraction": 1.0
+      },
+      {
+        "layout": 0,
+        "episode": 3,
+        "initial_angle": 60.00000212868251,
+        "success": true,
+        "timeout": false,
+        "fell": false,
+        "seconds": 7.519996643066406,
+        "travel": 4.016859191799367,
+        "ball_moved": true,
+        "aligned_before_moving": true,
+        "first_movement_angle": 0.35974309142182087,
+        "post_contact_aligned_fraction": 1.0
+      },
+      {
+        "layout": 0,
+        "episode": 4,
+        "initial_angle": 89.99999569891591,
+        "success": true,
+        "timeout": false,
+        "fell": false,
+        "seconds": 9.319997787475586,
+        "travel": 5.028976440040656,
+        "ball_moved": true,
+        "aligned_before_moving": true,
+        "first_movement_angle": 0.42362143888488435,
+        "post_contact_aligned_fraction": 1.0
+      },
+      {
+        "layout": 0,
+        "episode": 5,
+        "initial_angle": 89.99999817150038,
+        "success": true,
+        "timeout": false,
+        "fell": false,
+        "seconds": 9.399993896484375,
+        "travel": 5.033791958646137,
+        "ball_moved": true,
+        "aligned_before_moving": true,
+        "first_movement_angle": 0.32993532221399424,
+        "post_contact_aligned_fraction": 1.0
+      }
+    ]
+  }
+}

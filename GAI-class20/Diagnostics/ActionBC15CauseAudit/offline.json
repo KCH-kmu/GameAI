@@ -1,0 +1,117 @@
+{
+  "demo_actions": {
+    "n": 4255,
+    "norm_quantiles": [
+      0.0,
+      0.26331913471221924,
+      0.3372214138507843,
+      0.6953681206703188,
+      0.7660661935806274
+    ],
+    "zero_fraction": 0.010105757931844888
+  },
+  "demo_all_coverage": {
+    "n": 4255,
+    "agent_ball_distance_quantiles": [
+      0.9994044899940491,
+      1.0000014305114746,
+      1.5868682861328125,
+      2.3246469497680664
+    ],
+    "ball_goal_distance_quantiles": [
+      0.7421974539756775,
+      2.621246099472046,
+      3.0685060024261475,
+      3.0904288291931152
+    ],
+    "agent_speed_quantiles": [
+      6.691463832757079e-21,
+      0.4668986201286316,
+      0.8841739296913147,
+      0.960093080997467
+    ],
+    "max_abs_agent_coordinate": 2.4337897300720215
+  },
+  "demo_initial_coverage": {
+    "n": 45,
+    "agent_ball_distance_quantiles": [
+      1.8180859899571988,
+      2.0732322877577727,
+      2.29057442687412,
+      2.3246469780161165
+    ],
+    "ball_goal_distance_quantiles": [
+      2.5013904374533475,
+      2.7959094542865794,
+      3.0794672211499217,
+      3.090428848661691
+    ],
+    "agent_speed_quantiles": [
+      6.691477666221913e-21,
+      0.07155661073715298,
+      0.13716931403633215,
+      0.45064196469301226
+    ],
+    "max_abs_agent_coordinate": 2.4337896704673767
+  },
+  "eval_initial_coverage": {
+    "n": 768,
+    "agent_ball_distance_quantiles": [
+      1.5038079023361206,
+      3.215510845184326,
+      4.845967102050782,
+      6.859193325042725
+    ],
+    "ball_goal_distance_quantiles": [
+      2.003751039505005,
+      3.453682780265808,
+      5.039461994171143,
+      6.899356842041016
+    ],
+    "agent_speed_quantiles": [
+      0.0,
+      6.691463832757079e-21,
+      6.691463832757079e-21,
+      4.648093454306945e-05
+    ],
+    "max_abs_agent_coordinate": 3.499021053314209
+  },
+  "predictions": {
+    "baseline": {
+      "demo_raw_mean_MSE": 12.118988037109375,
+      "demo_env_mean_MSE": 0.4908830225467682,
+      "demo_env_mean_projection_on_expert": 2.999181032180786,
+      "demo_raw_mean_projection_on_expert": 11.021245002746582,
+      "eval_initial_mean_env_action": [
+        -0.04084298387169838,
+        0.022285455837845802
+      ],
+      "eval_initial_action_norm_quantiles": [
+        0.6539280414581299,
+        1.4142135381698608,
+        1.4142135381698608,
+        1.4142135381698608
+      ],
+      "clip_action": true
+    },
+    "bc": {
+      "demo_raw_mean_MSE": 0.011612217873334885,
+      "demo_env_mean_MSE": 0.018944045528769493,
+      "demo_env_mean_projection_on_expert": 0.28472134470939636,
+      "demo_raw_mean_projection_on_expert": 0.854164183139801,
+      "eval_initial_mean_env_action": [
+        0.13378730416297913,
+        0.05612078681588173
+      ],
+      "eval_initial_action_norm_quantiles": [
+        0.009999198839068413,
+        0.2755623906850815,
+        0.532627296447754,
+        1.1208199262619019
+      ],
+      "clip_action": true
+    }
+  },
+  "terminal_rows": 45,
+  "terminal_rows_not_last": 44
+}

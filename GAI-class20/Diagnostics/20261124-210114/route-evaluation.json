@@ -1,0 +1,86 @@
+{
+  "definition": "Before first <=15deg alignment within 1.5; route waste=sum max(0,travel+remaining_safe_distance_delta), frozen ball per transition, exclusion radius1.25; corridor new entry excludes initial occupancy. Proxy metrics, not a global optimality proof.",
+  "summary": {
+    "CorrectedBC16ExpertSmoke": {
+      "episodes": 6,
+      "reached": 6,
+      "corridor_entry_episodes": 0,
+      "large_wrong_way_episodes": 0,
+      "mean_travel": 1.5323974724221667,
+      "mean_waste": 0.029414382528267558,
+      "mean_wrong_degrees": 0.04177227128889882
+    }
+  },
+  "matched_reached": {
+    "n": 6,
+    "CorrectedBC16ExpertSmoke": {
+      "travel": 1.5323974724221667,
+      "waste": 0.029414382528267558,
+      "wrong_degrees": 0.04177227128889882
+    }
+  },
+  "episodes": {
+    "CorrectedBC16ExpertSmoke": [
+      {
+        "layout": 0,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 0.6972651344540712,
+        "waste": 0.007863117956635579,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 0.6821913979861083,
+        "waste": 0.007380384227189785,
+        "wrong_degrees": 0.008693001753819374,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 1.520604935623961,
+        "waste": 0.016890910553789662,
+        "wrong_degrees": 0.01932523492441618,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 1.5225272971398283,
+        "waste": 0.016760182892745057,
+        "wrong_degrees": 0.017870014950219115,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 2.3821904458748473,
+        "waste": 0.057157197818374805,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 2.3896056234541843,
+        "waste": 0.07043450172087046,
+        "wrong_degrees": 0.20474537610493826,
+        "corridor_entries": 0
+      }
+    ]
+  }
+}

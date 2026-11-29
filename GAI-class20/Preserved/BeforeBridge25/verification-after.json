@@ -1,0 +1,6 @@
+{
+  "Assets/Scripts/PushBallAgent.cs": true,
+  "TrainingData/PushImprove23B/PushImprove23B_28.pt": true,
+  "Assets/Models/Class20PushImprove23B_28.onnx": true,
+  "Overnight20/approach20.pt": true
+}

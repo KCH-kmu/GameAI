@@ -1,0 +1,77 @@
+{
+    "push_stage": {
+        "lesson_num": 0
+    },
+    "approach_ccw_fraction": {
+        "lesson_num": 0
+    },
+    "rf_route_cost": {
+        "lesson_num": 0
+    },
+    "rf_turn_cost": {
+        "lesson_num": 0
+    },
+    "rf_precontact_cost": {
+        "lesson_num": 0
+    },
+    "rf_contact_cost": {
+        "lesson_num": 0
+    },
+    "rf_progress_reward": {
+        "lesson_num": 0
+    },
+    "rf_success_reward": {
+        "lesson_num": 0
+    },
+    "rf_failure_penalty": {
+        "lesson_num": 0
+    },
+    "rf_stall_seconds": {
+        "lesson_num": 0
+    },
+    "PushBall": {
+        "checkpoints": [
+            {
+                "steps": 24989,
+                "file_path": "results\\PushBall_GAIL_WideBC19Medium\\PushBall\\PushBall-24989.onnx",
+                "reward": 14.921849632263184,
+                "creation_time": 1795547736.456634,
+                "auxillary_file_paths": [
+                    "results\\PushBall_GAIL_WideBC19Medium\\PushBall\\PushBall-24989.pt"
+                ]
+            },
+            {
+                "steps": 49932,
+                "file_path": "results\\PushBall_GAIL_WideBC19Medium\\PushBall\\PushBall-49932.onnx",
+                "reward": 6.499022364616394,
+                "creation_time": 1795547753.4580603,
+                "auxillary_file_paths": [
+                    "results\\PushBall_GAIL_WideBC19Medium\\PushBall\\PushBall-49932.pt"
+                ]
+            },
+            {
+                "steps": 50010,
+                "file_path": "results\\PushBall_GAIL_WideBC19Medium\\PushBall\\PushBall-50010.onnx",
+                "reward": 4.152693782533918,
+                "creation_time": 1795547753.4788983,
+                "auxillary_file_paths": [
+                    "results\\PushBall_GAIL_WideBC19Medium\\PushBall\\PushBall-50010.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 50010,
+            "file_path": "results\\PushBall_GAIL_WideBC19Medium\\PushBall.onnx",
+            "reward": 4.152693782533918,
+            "creation_time": 1795547753.4788983,
+            "auxillary_file_paths": [
+                "results\\PushBall_GAIL_WideBC19Medium\\PushBall\\PushBall-50010.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

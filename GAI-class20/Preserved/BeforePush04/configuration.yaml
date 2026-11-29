@@ -1,0 +1,34 @@
+behaviors:
+  PushBall:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 512
+      buffer_size: 8192
+      learning_rate: 0.0001
+      beta: 0.0005
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: true
+      hidden_units: 128
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.995
+        strength: 1.0
+      gail:
+        gamma: 0.99
+        strength: 0.05
+        demo_path: TrainingData/Alignment02
+    max_steps: 600000
+    time_horizon: 128
+    summary_freq: 5000
+    checkpoint_interval: 50000
+    keep_checkpoints: 14
+    init_path: Preserved/BeforeSide03/checkpoint.pt
+environment_parameters:
+  push_stage: 20.0
+engine_settings:
+  time_scale: 20

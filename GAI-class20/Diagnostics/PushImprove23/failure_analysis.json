@@ -1,0 +1,189 @@
+[
+  {
+    "folder": "20261125-114344",
+    "layout": 0,
+    "episode": 17,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.0849711779762772,
+    "angle": 21.734070852987063,
+    "goal_distance": 5.8858583553982555,
+    "speed": 0.0
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 0,
+    "episode": 47,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.343983178968287,
+    "angle": 9.192755247833588,
+    "goal_distance": 6.899357238473545,
+    "speed": 0.0
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 0,
+    "episode": 56,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.0309345453436263,
+    "angle": 20.174571626720425,
+    "goal_distance": 4.824270898709424,
+    "speed": 0.0
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 1,
+    "episode": 0,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.3143910281793736,
+    "angle": 27.48110147800959,
+    "goal_distance": 5.577946090336845,
+    "speed": 0.0
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 1,
+    "episode": 36,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.0036597927583946,
+    "angle": 18.454763030398063,
+    "goal_distance": 5.579226743544416,
+    "speed": 6.911017277491789e-21
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 1,
+    "episode": 49,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.0563659380300314,
+    "angle": 18.495992454203606,
+    "goal_distance": 4.832627690230387,
+    "speed": 6.914855912521841e-21
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 1,
+    "episode": 55,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.346764985440393,
+    "angle": 9.813016688982117,
+    "goal_distance": 6.492844266244477,
+    "speed": 0.0
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 3,
+    "episode": 26,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.3114653416120126,
+    "angle": 19.632211074659363,
+    "goal_distance": 5.99711516572849,
+    "speed": 0.0
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 3,
+    "episode": 44,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.1161696807347308,
+    "angle": 19.77910229192399,
+    "goal_distance": 5.179755281501127,
+    "speed": 0.0
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 3,
+    "episode": 61,
+    "timeout": false,
+    "fell": true,
+    "distance": 1.011018769012149,
+    "angle": 8.14465774539562,
+    "goal_distance": 1.0060101625015005,
+    "speed": 0.7313835816694813
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 4,
+    "episode": 24,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.0040403388152004,
+    "angle": 19.444900306918598,
+    "goal_distance": 4.823106483849437,
+    "speed": 0.01657774185054553
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 5,
+    "episode": 60,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.0037805061268472,
+    "angle": 19.65430014822638,
+    "goal_distance": 5.32602799621495,
+    "speed": 0.009853775803611608
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 6,
+    "episode": 3,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.0541082760739315,
+    "angle": 17.706179972561426,
+    "goal_distance": 5.098727099614346,
+    "speed": 6.916853586012899e-21
+  },
+  {
+    "folder": "20261125-114344",
+    "layout": 7,
+    "episode": 24,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.1640561658845836,
+    "angle": 18.433475052180242,
+    "goal_distance": 6.080137085851933,
+    "speed": 0.0
+  },
+  {
+    "folder": "20261125-114510",
+    "layout": 2,
+    "episode": 21,
+    "timeout": false,
+    "fell": true,
+    "distance": 1.558640231784136,
+    "angle": 82.09365800736816,
+    "goal_distance": 1.8691095917138991,
+    "speed": 0.16390286774406926
+  },
+  {
+    "folder": "20261125-114510",
+    "layout": 3,
+    "episode": 26,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.1944346518954734,
+    "angle": 24.478547460941847,
+    "goal_distance": 5.069023015719835,
+    "speed": 0.0
+  },
+  {
+    "folder": "20261125-114510",
+    "layout": 7,
+    "episode": 22,
+    "timeout": true,
+    "fell": false,
+    "distance": 1.0256149457655865,
+    "angle": 20.243468298001204,
+    "goal_distance": 5.115948478359921,
+    "speed": 0.0
+  }
+]

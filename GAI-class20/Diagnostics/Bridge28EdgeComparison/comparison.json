@@ -1,0 +1,105 @@
+{
+  "folders": [
+    "20261125-144231"
+  ],
+  "initial_positions_paired": true,
+  "summary": {
+    "Bridge27": {
+      "episodes": 128,
+      "success": 128,
+      "timeout": 0,
+      "fell": 0,
+      "aligned_before_moving": 128,
+      "post_alignment": 0.9989336235289508,
+      "direction": {
+        "eligible": 128,
+        "net_cw": 32,
+        "net_ccw": 96,
+        "net_under15": 0,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 32,
+          "wrong": 0,
+          "success": 32
+        },
+        "shortest_ccw": {
+          "n": 96,
+          "wrong": 0,
+          "success": 96
+        }
+      },
+      "continuity": {
+        "moved_episodes": 128,
+        "no_slow_episodes": 128,
+        "mean_ball_speed": 1.074971191085216,
+        "slow_fraction": 0.0,
+        "speed_drop_events": 0
+      }
+    },
+    "Bridge28": {
+      "episodes": 128,
+      "success": 128,
+      "timeout": 0,
+      "fell": 0,
+      "aligned_before_moving": 128,
+      "post_alignment": 0.9997917647751354,
+      "direction": {
+        "eligible": 128,
+        "net_cw": 32,
+        "net_ccw": 96,
+        "net_under15": 0,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 32,
+          "wrong": 0,
+          "success": 32
+        },
+        "shortest_ccw": {
+          "n": 96,
+          "wrong": 0,
+          "success": 96
+        }
+      },
+      "continuity": {
+        "moved_episodes": 128,
+        "no_slow_episodes": 128,
+        "mean_ball_speed": 1.074878723761029,
+        "slow_fraction": 0.0,
+        "speed_drop_events": 0
+      }
+    },
+    "PushImprove23B_28": {
+      "episodes": 128,
+      "success": 128,
+      "timeout": 0,
+      "fell": 0,
+      "aligned_before_moving": 128,
+      "post_alignment": 0.9994766931925787,
+      "direction": {
+        "eligible": 128,
+        "net_cw": 32,
+        "net_ccw": 96,
+        "net_under15": 0,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 32,
+          "wrong": 0,
+          "success": 32
+        },
+        "shortest_ccw": {
+          "n": 96,
+          "wrong": 0,
+          "success": 96
+        }
+      },
+      "continuity": {
+        "moved_episodes": 128,
+        "no_slow_episodes": 128,
+        "mean_ball_speed": 1.0748008142598795,
+        "slow_fraction": 0.0,
+        "speed_drop_events": 0
+      }
+    }
+  },
+  "continuity_definition": "Episode means of physics samples after first displacement >0.1; slow speed <0.15; no-movement episodes excluded from speed means and explicitly counted. Gate-switch count is not reconstructed here; speed and slowdown are directly measured in both models."
+}

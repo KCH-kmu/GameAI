@@ -1,0 +1,53 @@
+{
+  "AlignmentBaseline": {
+    "side": {
+      "n": 105,
+      "success": 99,
+      "aligned_first": 40,
+      "post_alignment": 0.7039487796607086
+    },
+    "front": {
+      "n": 64,
+      "success": 62,
+      "aligned_first": 48,
+      "post_alignment": 0.8341202191971552
+    },
+    "new128": {
+      "n": 128,
+      "success": 124,
+      "aligned_first": 61,
+      "post_alignment": 0.7583816177181639
+    }
+  },
+  "Side03": {
+    "side": {
+      "n": 105,
+      "success": 104,
+      "aligned_first": 61,
+      "post_alignment": 0.6363275257197544
+    },
+    "front": {
+      "n": 64,
+      "success": 63,
+      "aligned_first": 56,
+      "post_alignment": 0.6794345892376206
+    },
+    "new128": {
+      "n": 128,
+      "success": 128,
+      "aligned_first": 90,
+      "post_alignment": 0.6448986440123434
+    }
+  },
+  "paired_successes": {
+    "n": 246,
+    "baseline": {
+      "seconds": 5.52243708013519,
+      "travel": 10.49531733784101
+    },
+    "new": {
+      "seconds": 5.535282449024479,
+      "travel": 11.106482027462334
+    }
+  }
+}

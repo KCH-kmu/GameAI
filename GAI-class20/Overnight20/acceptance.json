@@ -1,0 +1,11 @@
+{
+  "baseline_onnx_unchanged": true,
+  "baseline_checkpoint_unchanged": true,
+  "success_target": true,
+  "wrong_direction_target": true,
+  "prealignment_target": true,
+  "postalignment_target": true,
+  "edge_success_target": true,
+  "paired_standard": true,
+  "paired_edge": true
+}

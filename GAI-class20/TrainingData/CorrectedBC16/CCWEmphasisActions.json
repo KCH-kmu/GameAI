@@ -1,0 +1,14 @@
+{
+  "format": "bc-environment-actions-v1",
+  "source": "C:\\Users\\green\\OneDrive\\Desktop\\KMU\\2026-2\\GameAI\\GAI_WorkSpace\\GameAI\\GAI-class20\\TrainingData\\SyntheticRoute09\\SyntheticRoute09Validated.demo",
+  "source_sha256": "ef4b14d73d467ffd86c375a2a0d0890ad23dd3557287e22e422d82684b04651d",
+  "source_type": "SCRIPTED_SYNTHETIC_EXPERT",
+  "complete_episodes": 30,
+  "unique_pairs": 2807,
+  "weighted_pairs": 4210,
+  "ccw_copies": 2,
+  "discarded_incomplete_records": 0,
+  "excluded_terminal_rows": 30,
+  "excluded_last_decision_rows": 30,
+  "npz_sha256": "c2ae5fc5b8d6d62ea84c6a5aa2012bdb89e7e55c1bf858ec77980ace86088e58"
+}

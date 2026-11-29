@@ -1,0 +1,6 @@
+{
+  "checkpoint.pt": "cca17c1b4d71605d6040a5ab5b100f1c70dc8298b840fcb473eeebe0fe5f72e9",
+  "configuration.yaml": "f82f0b64c0d7149c40b508bff5a7955b315b2b442f83aca51776acca204ef560",
+  "PushBall.onnx": "068e84d78c71053b9a400bcf078bfec16f7e35315bc155262d23e1c004d9290c",
+  "PushBallAgent.cs": "785d056b2455acd9105c53523723bd0efc4237a6ea0682cff550bca64df9d41c"
+}

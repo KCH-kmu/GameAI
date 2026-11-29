@@ -1,0 +1,14 @@
+Class20 BCIntermediate18 test report - 2026-11-25
+Hub: GAI-class20 registered via Add project from disk, Unity6000.6.0f1. Class20 opens and executes successfully. Earlier missing MLAgents errors belonged to MazeTemplate.
+Training: 100032 steps, corrected BC strength0.1 steps50000, PPO5e-5, GAIL0.05, baseline FailureRecovery12. No 1M run.
+Evaluation: paired 512 cases(seed20261124) plus256(seed20261127), 8 layouts each; 4 models.
+Model | success /768 | prealignment /768 | postalignment | CW /673 | wrong CW on CCW-shortest /333
+BCIntermediate18 | 744 (96.88%) | 599 (77.99%) | 83.93% | 658 | 324
+BCIntermediate18_25k | 750 (97.66%) | 607 (79.04%) | 81.22% | 657 | 324
+BCIntermediate18_50k | 742 (96.61%) | 597 (77.73%) | 83.91% | 657 | 324
+FailureRecovery12 | 753 (98.05%) | 595 (77.47%) | 81.91% | 658 | 325
+Criteria: prealignment<=15deg within1.5 before ball displacement>0.1; postalignment<=30deg among nearby pushing samples, episode mean. CW signed net orbit before alignment; ambiguous initial angles excluded. Proxy measurements, not proof of globally shortest path.
+Conclusion: no meaningful correction of clockwise bias. Final success744 vs753 baseline, postalignment improved but route behavior unchanged. Keep baseline; do not scale same settings directly to1M. Next proposed experiment: broader CCW demonstrations covering distant starts and arena edges, then bounded stronger BC or supervised warmup with holdout checks. Requires separate training task.
+Preservation checks: {"checkpoint.pt": true, "pipeline.py": true, "PushBall.onnx": true, "active_baseline": true}
+Default scene restored stopped: Assets/Scenes/Class20FailureRecovery12Result.unity
+Evidence: Diagnostics/20261125-040657 and Diagnostics/20261125-040832, Diagnostics/DirectionAudit18/combined.json

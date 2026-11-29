@@ -1,0 +1,40 @@
+{
+  "method": "intentional 2x oversampling of the same validated synthetic episodes; not 60 distinct demonstrations",
+  "unique_human_episodes": 55,
+  "unique_synthetic_episodes": 30,
+  "effective_human_steps": 2792,
+  "effective_synthetic_steps": 5734,
+  "approx_human_fraction": 0.3274689186019235,
+  "approx_synthetic_fraction": 0.6725310813980765,
+  "files": [
+    {
+      "source": "TrainingData/Alignment02/PushBallDemoSuccess.demo",
+      "file": "HumanOriginal.demo",
+      "source_type": "human",
+      "steps": 1380,
+      "sha256": "f2098bd68c9d3f255a684114fcddd296129d523fffef6b081251e8b52e07b0cd"
+    },
+    {
+      "source": "TrainingData/Alignment02/PushBallAlignSuccess.demo",
+      "file": "HumanAlignment.demo",
+      "source_type": "human",
+      "steps": 1412,
+      "sha256": "8e49c717cf2442b90acb24468cc1aaac3ae999015c56fd251ea13d279e67e96c"
+    },
+    {
+      "source": "TrainingData/SyntheticRoute09/SyntheticRoute09Validated.demo",
+      "file": "SyntheticPass1.demo",
+      "source_type": "synthetic",
+      "steps": 2867,
+      "sha256": "ef4b14d73d467ffd86c375a2a0d0890ad23dd3557287e22e422d82684b04651d"
+    },
+    {
+      "source": "TrainingData/SyntheticRoute09/SyntheticRoute09Validated.demo",
+      "file": "SyntheticPass2.demo",
+      "source_type": "synthetic",
+      "steps": 2867,
+      "sha256": "ef4b14d73d467ffd86c375a2a0d0890ad23dd3557287e22e422d82684b04651d"
+    }
+  ],
+  "training_started": false
+}

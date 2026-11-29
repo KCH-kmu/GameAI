@@ -1,0 +1,20 @@
+{
+  "Continue06": {
+    "n": 768,
+    "success": 753,
+    "aligned": 544,
+    "post": 0.6702885350345028,
+    "corridor_entries": 333,
+    "large_wrongway": 273,
+    "mean_waste": 3.808050802142941
+  },
+  "ShortRoute08": {
+    "n": 768,
+    "success": 750,
+    "aligned": 535,
+    "post": 0.8065110337993262,
+    "corridor_entries": 324,
+    "large_wrongway": 265,
+    "mean_waste": 3.593869083577145
+  }
+}

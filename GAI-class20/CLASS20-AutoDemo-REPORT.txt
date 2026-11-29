@@ -1,0 +1,23 @@
+Synthetic Route09 demonstration preparation — 2026-11-24
+This is a SCRIPTED SYNTHETIC EXPERT, not human keyboard input and not a trained policy.
+Class20 PDF pages18-19 describe WASD/manual recording. Existing human recordings are retained. Synthetic data is labeled as supplemental and has not replaced those recordings or been submitted as human work.
+
+Files:
+Assets/Scripts/Class20AutoDemo.cs — only attached to pilot/auto demo scenes.
+Assets/Scenes/Class20AutoDemoPilot.unity — 6-episode pilot, recorder off.
+Assets/Scenes/Class20AutoRouteDemo.unity — 30-episode recording/preview, HeuristicOnly, Record OFF after successful recording, stopped.
+TrainingData/SyntheticRoute09/raw/SyntheticRoute09.demo — original recorder output, retained.
+TrainingData/SyntheticRoute09/SyntheticRoute09Validated.demo — 30 complete successful episodes, 2867 recorded steps, 14 trailing incomplete steps removed.
+TrainingData/SyntheticRoute09/manifest.json — provenance, hashes, environment specification, metrics.
+Diagnostics/20261124-172546 — pilot traces and evaluations.
+Diagnostics/20261124-172728 — full30 traces, rules/route evaluations and synthetic-trajectories.png.
+validate_auto_demo.py — reload, validate and filter raw recorder output.
+Preserved/BeforeAutoDemo — original agent script and SHA256 manifest of existing human demonstration and model files. All hashes verified unchanged.
+
+Behavior: safe tangent/arc around ball, choose shorter signed angle with symmetric left/right behavior, behind-ball staging, then low-speed force control with goal-relative correction. Uses same force actions as human heuristic. No velocity/position overrides during episodes; only normal episode-start resets. Agent observation10/action2 specification unchanged.
+PushBallAgent additions are guarded by an enabled Class20AutoDemo component; existing training and model-evaluation scenes have no such component, so their heuristic/actions remain unchanged.
+Pilot6 all successful and pre-aligned. Full30 uses offsets +/-30,60,90,120,150 degrees, three rotated/translated variants per offset (seed73019). No blocked-front starting configuration or boundary cases claimed.
+Full30 results: success30/30; pre-movement alignment30/30; post-contact angle<=30 fraction100%; large wrong-way episodes0; new corridor entry episodes0; mean route-waste proxy0.0803 units; mean episode9.46sec. These are expert demo quality metrics on selected layouts, not learned model performance or a guarantee of exact minimum path length/generalization.
+Post-contact alignment is geometric proxy, pre-movement threshold0.1 units. Full raw action/trajectory evidence retained for further checks.
+No new model training started. Existing GAIL YAMLs/datasets unchanged. Next training experiment, if requested, should use an isolated directory of validated demos and explicitly disclose synthetic source; do not point GAIL at the parent containing both raw and filtered copies (would duplicate data).
+Future additional-training run budget remains1,000,000 steps. A trained model must be evaluated without this expert component.

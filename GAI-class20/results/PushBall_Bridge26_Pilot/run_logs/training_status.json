@@ -1,0 +1,65 @@
+{
+    "PushBall": {
+        "checkpoints": [
+            {
+                "steps": 4952,
+                "file_path": "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-4952.onnx",
+                "reward": 10.659529549734932,
+                "creation_time": 1795582723.9373038,
+                "auxillary_file_paths": [
+                    "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-4952.pt"
+                ]
+            },
+            {
+                "steps": 9970,
+                "file_path": "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-9970.onnx",
+                "reward": 11.336521784464518,
+                "creation_time": 1795582732.4467835,
+                "auxillary_file_paths": [
+                    "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-9970.pt"
+                ]
+            },
+            {
+                "steps": 14954,
+                "file_path": "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-14954.onnx",
+                "reward": 9.712561051050821,
+                "creation_time": 1795582740.7048235,
+                "auxillary_file_paths": [
+                    "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-14954.pt"
+                ]
+            },
+            {
+                "steps": 19917,
+                "file_path": "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-19917.onnx",
+                "reward": 11.20778751373291,
+                "creation_time": 1795582749.2395287,
+                "auxillary_file_paths": [
+                    "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-19917.pt"
+                ]
+            },
+            {
+                "steps": 20045,
+                "file_path": "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-20045.onnx",
+                "reward": 11.20778751373291,
+                "creation_time": 1795582749.394274,
+                "auxillary_file_paths": [
+                    "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-20045.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 20045,
+            "file_path": "results\\PushBall_Bridge26_Pilot\\PushBall.onnx",
+            "reward": 11.20778751373291,
+            "creation_time": 1795582749.394274,
+            "auxillary_file_paths": [
+                "results\\PushBall_Bridge26_Pilot\\PushBall\\PushBall-20045.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

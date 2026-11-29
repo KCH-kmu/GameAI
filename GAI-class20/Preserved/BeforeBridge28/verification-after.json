@@ -1,0 +1,8 @@
+{
+  "Assets/Models/Class20Bridge27.onnx": true,
+  "results/PushBall_Bridge27_Pilot/PushBall/checkpoint.pt": true,
+  "bridge27.py": true,
+  "Assets/Models/Class20PushImprove23B_28.onnx": true,
+  "config/bridge27_pilot.yaml": true,
+  "bridge25.py": true
+}

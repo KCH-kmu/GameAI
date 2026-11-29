@@ -1,0 +1,73 @@
+최신 개선 모델 기반 PPO/GAIL 짧은 학습 — 2026-11-25
+
+결론: 학습 연결은 실제 업데이트까지 정상 작동했다. 성공률과 방향 선택은 유지했지만 공 이동 전 정렬과 밀기 연속성이 소폭 후퇴했다. 현재 설정 그대로100만 스텝 확대는 권장하지 않는다. 기존23B_28을 기본으로 유지하고 후보는 별도 보존했다.
+
+학습
+- 출발점: Bridge25에 연결한 최신23B_28의 접근/밀기 가중치. 예전FailureRecovery12 또는GAIL24에서 시작하지 않음.
+- train_bridge25.py --train-bridge25 config/bridge26_pilot.yaml --run-id=PushBall_Bridge26_Pilot --timeout-wait=300
+- actor 생성 시 Preserved/BeforeBridge25의 최신 접근/밀기 PT를 직접 로드하므로 YAML init_path=None은 무작위 정책 시작을 의미하지 않는다. Critic 및GAIL 판별기는 새로 초기화했다.
+- 결과20,045스텝(최종 배치45스텝 초과), 정상 종료코드0. 학습로그 약45.3초 후 최종export.
+- 결과 results/PushBall_Bridge26_Pilot. 정책/critic/GAIL 모듈을 포함하는 checkpoint.pt 및ONNX 생성.
+- PPO Adam 파라미터별 step=288. 접근 가중치 최대변화0.000313472, 밀기0.000183757, log_std0.0000703335.
+- GAIL0.05, extrinsic1.0, 학습률1e-5 선형감쇠, buffer1024/batch128,2epochs. 별도 BC나 원본 행동 유지 손실은 이번 시험에 추가하지 않음.
+- TrainingData/AutoWeighted11의 실제.demo 사용. 사람 약32.75%/자동 약67.25% 유효 시연 스텝 혼합이며 자동 시연 일부 중복 샘플링 포함.
+- Class20Bridge26Training.unity의16개환경, stage20, 기본 환경 보상 사용. 과거 실험용 EnableRuleRewards/TrainSideAlignment/TrainPushCorrection/TrainRecovery/TrainShortRoute/TrainFailureRecovery 및Focus 플래그 모두OFF. Demo Recorder Record=false로 기존 시연을 읽어 학습.
+- 학습 중 Gaussian 탐색 사용, 평가에서 deterministic mean 사용.10도 진입/25도 유지 규칙과 물리는 변경하지 않음.
+- 최종 학습 구간 성공률1.0, GAIL loss1.5089. 학습 구간 수치를 아래 평가와 혼동하지 않는다.
+- 증거 Diagnostics/Bridge26/training-evidence.json, Logs/Bridge26-training.log.
+
+보존
+Preserved/BeforeBridge26에 원본23B_28/Bridge25 ONNX, 연결 초기checkpoint, 연결 코드, YAML, Unity 소스와 해시 보관.
+모든 원본 해시 재검증 통과. Class19/기존 제출물/ML-Agents 설치파일 변경 없음. Bridge25 연결 소스도 그대로 사용.
+이번 새 모델 Assets/Models/Class20Bridge26.onnx, 시연 씬 Assets/Scenes/Class20Bridge26Result.unity.
+
+일반 평가: 기존과 동일한512개(seed20261124)+256개(seed20261127), 각768개
+원시 Diagnostics/20261125-135949 및20261125-140107.
+집계 Diagnostics/Bridge26Comparison/comparison.json (initial_positions_paired=true).
+지표                         기존23B_28          PPO/GAIL Bridge26
+성공                         768/768(100%)       768/768(100%)
+시간초과/경계이탈             0/0                 0/0
+공 이동 전 정렬              744/768(96.88%)     731/768(95.18%)
+밀기 중 정렬 유지            98.34%              98.04%
+잘못된 시계방향 선택          0/333               0/333
+반대방향 잘못 선택 전체       0/673               0/673
+평균 공 속도                 1.05474             1.04603 (-0.83%)
+저속 샘플 비율               1.52%               2.18%
+평균 속도 하락 횟수          0.02995             0.03646
+저속 샘플 없는 에피소드       743/768             728/768
+평균 접근/밀기 전환 횟수      0.2331              0.2539
+10회 이상 전환 에피소드       0                   0
+같은 시작 위치에서 정렬을 잃은13개, 새로 정렬에 성공한0개. 목록 Diagnostics/Bridge26/decision.json.
+
+새로운 일반 시작 위치256개(seed20261206)
+원시 Diagnostics/20261125-140208; 집계 Diagnostics/Bridge26FreshComparison/comparison.json. 시작 위치 일치 true.
+성공 양쪽256/256, 잘못된 시계선택 양쪽0/113, 전체 잘못된 방향 양쪽0/216.
+사전 정렬247/256 ->244/256, 밀기 정렬97.99% ->97.90%.
+속도1.05295 ->1.04670, 저속 비율1.72% ->2.18%, 저속 없는 에피소드247 ->244.
+기존 벤치마크에만 국한되지 않고 같은 후퇴 방향이 관측됐다. 이 자체로 모든 미지 분포에서 악화함을 보증하는 것은 아니다.
+
+먼 거리/가장자리128개(seed20261206, 별도 생성분포)
+원시 Diagnostics/20261125-140317; 집계 Diagnostics/Bridge26EdgeComparison/comparison.json. 시작 위치 일치 true.
+성공 양쪽128/128, 사전 정렬 양쪽128/128, 잘못된 시계선택 양쪽0/96.
+밀기 정렬99.91% ->99.97%, 속도1.06841 ->1.06691, 저속 비율양쪽0%.
+전체 검사1,152/1,152 성공은 시험한 시작 위치에서의 결과이며 보편적인100% 성공 보증은 아니다.
+
+연속성 검증
+audit_continuity26.py -> Diagnostics/Bridge26Continuity/audit.json.
+실제 checkpoint로 정책을 재구성해 각 모델3에피소드의 조작값과 상태 전환을 재검사. 최대오차4.18e-7 미만, 불일치 인덱스 없음.
+전환 횟수는 조작값 변화로 결정 시점을 추정하므로 연속된 동일 조작 결정은 검출하지 못하는 한계가 있다. 직접 기록한 공 속도/저속비율도 함께 비교했다.
+
+판단 및 다음 단계
+이번 모델은 최신 개선 정책을 출발점으로 실제PPO+GAIL 업데이트한 결과다. 단순 연결 또는 판별기만 학습한 결과가 아니다.
+목표는 성공만이 아니라 기존 움직임 보존이다. 성공/방향은 유지했으나 사전 정렬1.69%p 감소, 저속 구간 증가가 관측되어 현재 설정 그대로100만 스텝 확대는 보류한다.
+후속 권장: 접근 신경망을 우선 고정하고, 밀기 신경망에는 고정된 원본 정책의 행동과 지나치게 달라지지 않도록 하는 손실/제약을 추가한 짧은 시험. 이는 가설이며 아직 구현/실행하지 않았다. 변경해도 동일 평가로 보존 여부를 확인해야 한다.
+GAIL 시연 분포는 최신 정책과 다를 수 있고, 새critic/판별기의 초기 과도기나 기본 환경 보상도 영향을 줄 수 있다. 이번 단일 시험으로 후퇴 원인을 특정하거나 추가 시연이 반드시 필요하다고 단정하지 않는다.
+현재 모델만으로도 GAIL 실제 적용 증거는 확보했으며, 과제 충족을 위해 반드시100만 스텝까지 진행해야 한다는 뜻은 아니다.
+
+평가 정의/상태
+같은 물리/50초 제한, 훈련용 보상 플래그OFF, InferenceOnly, 자동/수동 시연 조작 없음.
+사전 정렬: 공 변위0.1 이전15도/거리1.5 이내. 밀기 정렬: 공 이동 후 근거리 샘플에서30도 이내 비율의 에피소드 평균.
+공 속도/저속: 공 변위0.1 이후 물리 샘플, 저속<0.15. 평균 속도 하락은>0.15에서<=0.15 전이. 이번 평가에서는 공 미이동0개.
+방향: 첫 정렬까지 순회전 부호 대리지표, 초기각20~160도만 대상. 전역 최단 경로를 증명하지 않는다.
+Unity 오류콘솔0개. 종료 시 기존 Class20PushImprove23B_28Result.unity를 복구하고 재생 중지.
+100만 스텝 학습 및 제출파일 생성은 하지 않음.

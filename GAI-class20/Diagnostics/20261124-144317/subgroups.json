@@ -1,0 +1,53 @@
+{
+  "Alignment02": {
+    "side": {
+      "n": 105,
+      "success": 99,
+      "aligned_first": 40,
+      "post_alignment": 0.703779785115929
+    },
+    "front": {
+      "n": 64,
+      "success": 62,
+      "aligned_first": 48,
+      "post_alignment": 0.8343683159381523
+    },
+    "new128": {
+      "n": 128,
+      "success": 124,
+      "aligned_first": 61,
+      "post_alignment": 0.7545386568189344
+    }
+  },
+  "RulesBaseline": {
+    "side": {
+      "n": 105,
+      "success": 97,
+      "aligned_first": 41,
+      "post_alignment": 0.6803814987353974
+    },
+    "front": {
+      "n": 64,
+      "success": 62,
+      "aligned_first": 44,
+      "post_alignment": 0.8179659453423896
+    },
+    "new128": {
+      "n": 128,
+      "success": 120,
+      "aligned_first": 59,
+      "post_alignment": 0.7398241483402604
+    }
+  },
+  "paired_successes": {
+    "n": 242,
+    "baseline": {
+      "seconds": 5.374460953326265,
+      "travel": 10.378253034909232
+    },
+    "new": {
+      "seconds": 5.456609718070543,
+      "travel": 10.376720821047368
+    }
+  }
+}

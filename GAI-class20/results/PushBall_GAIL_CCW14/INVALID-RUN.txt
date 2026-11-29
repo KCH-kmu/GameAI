@@ -1,0 +1,1 @@
+Stopped intentionally near85k steps: Unity had not recompiled new sampling code. YAML0.7 was sent but executable still used50/50. Do not use this model for CCW experiment or initialize corrected run from it. Restart from preserved FailureRecovery12 as PushBall_GAIL_CCW14b after assembly verification.

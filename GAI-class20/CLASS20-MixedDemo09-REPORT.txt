@@ -1,0 +1,33 @@
+MixedDemo09 GAIL experiment — 2026-11-24
+Completed1,000,037 additional ML-Agents steps, process exit0, final ONNX exported.
+Initialization: ShortRoute08, preserved checkpoint in Preserved/BeforeMixedDemo09.
+Training YAML: config/pushball_gail_mixeddemo09.yaml
+Training scene: Assets/Scenes/Class20MixedDemoTraining.unity
+16 agents, BehaviorDefault, no Class20AutoDemo or Class20ManualDemo components (including inactive objects), recording OFF. Training reward code unchanged from ShortRoute08.
+Dataset: TrainingData/MixedDemo09. Human55 episodes2792 steps + synthetic scripted expert30 episodes2867 steps =85 episodes5659 steps. Only validated complete demonstrations, no raw duplicates. Each source labeled and SHA256 recorded in dataset manifest.
+GAIL strength raised0.05->0.2; PPO learning rate1e-4 retained. This changes both data and GAIL weight, so causal effects of each cannot be isolated.
+No behavioral cloning; GAIL use_actions=False, as inherited. No automatic expert steering in training, evaluation or result scenes.
+Original models, source human/synthetic demos and backup hashes verified unchanged. Class19 untouched.
+
+Evaluation:
+Diagnostics/20261124-175828 —512 paired starts, reused benchmark seed20261124.
+Diagnostics/20261124-175950 —256 paired starts, new evaluation seed20261126 (not previous benchmark or demonstration layout seed).
+All special training reward flags OFF, InferenceOnly, no expert components. Same layouts for old/new. New-seed set not used for checkpoint selection; final checkpoint evaluated once. No claim of guaranteed generalization/statistical significance.
+Combined summary: Diagnostics/MixedDemo09-combined.json
+                           ShortRoute08   MixedDemo09
+Success                    744/768 96.9%  725/768 94.4%
+Aligned before ball moves  521/768 67.8%  577/768 75.1%
+Post-contact alignment     80.5%          85.6%
+Large wrong-way episodes   263            263
+New corridor entries       326            325
+Mean approach waste        3.6736         3.7197
+Timeout / fell             17 / 7         25 / 18
+Benchmark success498->483; new256 success246->242. Both sets show success regression despite improved alignment.
+
+Metric definitions: pre-movement alignment <=15deg and distance<=1.5 before ball displacement>0.1; post-contact <=30deg among near-ball trajectory samples, averaged per episode. Large wrong-way=sum of angular widening before first alignment>45deg, not necessarily a full loop. New corridor entry excludes initial occupancy; not every entry is unnecessary. Route-waste proxy uses exclusion radius1.25. Metrics are proxies, not exact shortest-path guarantees.
+Outcome: requested training completed, but unwanted approach-loop behavior NOT solved. Better alignment, worse success and slightly worse route waste. Do not replace the baseline as an overall improvement. Expert demo success30/30 must not be presented as trained model performance.
+
+Candidate ONNX: Assets/Models/Class20MixedDemo09.onnx
+Candidate preview scene: Assets/Scenes/Class20MixedDemoResult.unity
+Baseline remains available unchanged; editor reopened Assets/Scenes/Class20ShortRoute08Result.unity, stopped.
+No submission video or final ZIP created. No second training run initiated.

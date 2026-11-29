@@ -1,0 +1,77 @@
+{
+  "steps": 20025,
+  "exit_code": 0,
+  "summary": {
+    "BCPilot17": {
+      "n": 768,
+      "success": 752,
+      "timeout": 8,
+      "fell": 8,
+      "unmoved": 5,
+      "prealigned": 598,
+      "post_aligned": 0.8214491958242247,
+      "large_wrong": 257,
+      "corridor": 333,
+      "waste": 3.539732742515605
+    },
+    "FailureRecovery12": {
+      "n": 768,
+      "success": 753,
+      "timeout": 7,
+      "fell": 8,
+      "unmoved": 4,
+      "prealigned": 595,
+      "post_aligned": 0.8190848132471594,
+      "large_wrong": 258,
+      "corridor": 334,
+      "waste": 3.5556138392468855
+    }
+  },
+  "direction": {
+    "BCPilot17": {
+      "eligible": 673,
+      "net_cw": 657,
+      "net_ccw": 8,
+      "net_under15": 8,
+      "wrong_net_direction": 326,
+      "shortest_cw": {
+        "n": 340,
+        "wrong": 2,
+        "success": 332
+      },
+      "shortest_ccw": {
+        "n": 333,
+        "wrong": 324,
+        "success": 327
+      }
+    },
+    "FailureRecovery12": {
+      "eligible": 673,
+      "net_cw": 658,
+      "net_ccw": 7,
+      "net_under15": 8,
+      "wrong_net_direction": 327,
+      "shortest_cw": {
+        "n": 340,
+        "wrong": 2,
+        "success": 332
+      },
+      "shortest_ccw": {
+        "n": 333,
+        "wrong": 325,
+        "success": 328
+      }
+    }
+  },
+  "bc_loss": [
+    {
+      "step": 9000,
+      "value": 10.94796085357666
+    },
+    {
+      "step": 17000,
+      "value": 10.79094123840332
+    }
+  ],
+  "preservation_verified": true
+}

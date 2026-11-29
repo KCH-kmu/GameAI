@@ -1,0 +1,13 @@
+{
+  "success_improved": true,
+  "push_alignment_improved": true,
+  "speed_maintained": true,
+  "slow_fraction_improved": true,
+  "switches_improved": true,
+  "direction_preserved": true,
+  "prealignment_preserved": true,
+  "edge_success": true,
+  "fresh_success": true,
+  "preservation": true,
+  "paired": true
+}

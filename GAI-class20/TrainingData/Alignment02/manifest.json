@@ -1,0 +1,22 @@
+{
+  "PushBallDemo": {
+    "source": "C:\\Users\\green\\OneDrive\\Desktop\\KMU\\2026-2\\GameAI\\GAI_WorkSpace\\GameAI\\GAI-class20\\Assets\\Demonstrations\\PushBallDemo.demo",
+    "source_sha256": "44691cfaabab124a57e5fdfc68d03218cfeeb4479faac8515de105252e65f104",
+    "source_steps": 1481,
+    "success_episodes": 27,
+    "rejected_completed": 1,
+    "incomplete_steps_excluded": 30,
+    "training_steps": 1380,
+    "destination": "C:\\Users\\green\\OneDrive\\Desktop\\KMU\\2026-2\\GameAI\\GAI_WorkSpace\\GameAI\\GAI-class20\\TrainingData\\Alignment02\\PushBallDemoSuccess.demo"
+  },
+  "PushBallAlign": {
+    "source": "C:\\Users\\green\\OneDrive\\Desktop\\KMU\\2026-2\\GameAI\\GAI_WorkSpace\\GameAI\\GAI-class20\\Assets\\Demonstrations\\PushBallAlign.demo",
+    "source_sha256": "2599de3a5810800086543b19e9ea8bee3a34a5d91663467c7e7ec185ae3c3787",
+    "source_steps": 1490,
+    "success_episodes": 28,
+    "rejected_completed": 1,
+    "incomplete_steps_excluded": 14,
+    "training_steps": 1412,
+    "destination": "C:\\Users\\green\\OneDrive\\Desktop\\KMU\\2026-2\\GameAI\\GAI_WorkSpace\\GameAI\\GAI-class20\\TrainingData\\Alignment02\\PushBallAlignSuccess.demo"
+  }
+}

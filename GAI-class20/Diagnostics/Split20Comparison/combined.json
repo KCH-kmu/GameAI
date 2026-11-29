@@ -1,0 +1,96 @@
+{
+  "folders": [
+    "20261125-042737",
+    "20261125-042856"
+  ],
+  "initial_positions_paired": true,
+  "summary": {
+    "FailureRecovery12": {
+      "n": 768,
+      "success": 753,
+      "fell": 8,
+      "timeout": 7,
+      "aligned_before_moving": 595,
+      "post_alignment": 0.8191010264547816,
+      "post_eligible": 764,
+      "large_wrong_way": 258,
+      "corridor_entries": 334,
+      "waste": 3.555626593491968,
+      "direction": {
+        "eligible": 673,
+        "net_cw": 658,
+        "net_ccw": 7,
+        "net_under15": 8,
+        "wrong_net_direction": 327,
+        "shortest_cw": {
+          "n": 340,
+          "wrong": 2,
+          "success": 332
+        },
+        "shortest_ccw": {
+          "n": 333,
+          "wrong": 325,
+          "success": 328
+        }
+      }
+    },
+    "Split20Gate10": {
+      "n": 768,
+      "success": 754,
+      "fell": 0,
+      "timeout": 14,
+      "aligned_before_moving": 744,
+      "post_alignment": 0.986798050285818,
+      "post_eligible": 756,
+      "large_wrong_way": 0,
+      "corridor_entries": 6,
+      "waste": 0.12658750136354924,
+      "direction": {
+        "eligible": 673,
+        "net_cw": 339,
+        "net_ccw": 332,
+        "net_under15": 2,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 340,
+          "wrong": 0,
+          "success": 333
+        },
+        "shortest_ccw": {
+          "n": 333,
+          "wrong": 0,
+          "success": 330
+        }
+      }
+    },
+    "Split20Gate20": {
+      "n": 768,
+      "success": 742,
+      "fell": 5,
+      "timeout": 21,
+      "aligned_before_moving": 603,
+      "post_alignment": 0.9730526345803503,
+      "post_eligible": 759,
+      "large_wrong_way": 8,
+      "corridor_entries": 6,
+      "waste": 0.9499489326508314,
+      "direction": {
+        "eligible": 673,
+        "net_cw": 338,
+        "net_ccw": 329,
+        "net_under15": 6,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 340,
+          "wrong": 0,
+          "success": 328
+        },
+        "shortest_ccw": {
+          "n": 333,
+          "wrong": 0,
+          "success": 325
+        }
+      }
+    }
+  }
+}

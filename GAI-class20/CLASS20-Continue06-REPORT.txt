@@ -1,0 +1,33 @@
+Continue06 additional training — 2026-11-24
+User preference: all future additional training runs target 1,000,000 ML-Agents steps per run, not 1,000,000 episodes.
+Run: PushBall_GAIL_Continue06
+Initialization: Preserved/BeforeContinue06/checkpoint.pt (Recovery05).
+Completed: 1,000,039 additional steps, exit code 0; final ONNX exported.
+Configuration: config/pushball_gail_continue06.yaml
+Unchanged Recovery05 reward code, training layout distribution, PPO/GAIL settings. Only step budget/checkpoint retention and source checkpoint changed.
+No additional human demonstrations recorded or required for this run.
+Class19 untouched. Recovery05 checkpoint, ONNX, script and configuration preserved; hashes verified.
+
+Evaluation: Diagnostics/20261124-161900/rules-evaluation.json and subgroups.json
+512 paired deterministic starts per model, seed 20261124, inference only; all special training switches disabled. Same fixed benchmark used in prior experiments, so these are comparative benchmark results, not an unseen test or a statistical guarantee.
+Metric                         Recovery05       Continue06
+Success                        499/512          499/512
+Pre-movement alignment         349/512          370/512
+Post-contact alignment         66.129%          67.171%
+Timeout                        11               9
+Boundary fall                  2                4
+Side-start subgroup n=193:
+Success                        189              189
+Pre-movement alignment         123              136
+Post-contact alignment         67.347%          68.228%
+Matched successful episodes n=497:
+Mean time (seconds)             5.8246           5.6916
+Mean agent travel              11.3675          11.2810
+Prior Push04 benchmark (Diagnostics/20261124-155239): success 494/512; pre-alignment 344/512; post-contact alignment 68.043%. Thus Continue06 exceeds Push04 success and pre-alignment in this benchmark but remains below its post-contact alignment.
+Definitions: pre-alignment <=15 degrees at agent-ball distance <=1.5 before ball displacement >0.1. Post-contact: fraction of near-ball trajectory samples <=30 degrees after displacement, averaged over episodes. These proxies do not guarantee collision-free optimal routes or perfect continuous correction.
+Outcome: longer training improved rule adherence versus immediate predecessor while maintaining success. Success did not increase versus Recovery05; boundary failures increased. Preserve all candidates.
+
+Model: Assets/Models/Class20Continue06.onnx
+Result preview: Assets/Scenes/Class20ContinueResult.unity (open, stopped, inference only).
+Previous result scenes and models retained unchanged.
+No submission video or ZIP produced in this run.

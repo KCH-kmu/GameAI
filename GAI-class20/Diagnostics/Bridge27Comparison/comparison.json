@@ -1,0 +1,74 @@
+{
+  "folders": [
+    "20261125-141126",
+    "20261125-141237"
+  ],
+  "initial_positions_paired": true,
+  "summary": {
+    "Bridge27": {
+      "episodes": 768,
+      "success": 768,
+      "timeout": 0,
+      "fell": 0,
+      "aligned_before_moving": 744,
+      "post_alignment": 0.9829054317350677,
+      "direction": {
+        "eligible": 673,
+        "net_cw": 339,
+        "net_ccw": 332,
+        "net_under15": 2,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 340,
+          "wrong": 0,
+          "success": 340
+        },
+        "shortest_ccw": {
+          "n": 333,
+          "wrong": 0,
+          "success": 333
+        }
+      },
+      "continuity": {
+        "moved_episodes": 768,
+        "no_slow_episodes": 743,
+        "mean_ball_speed": 1.0553123418825596,
+        "slow_fraction": 0.0152088982411377,
+        "speed_drop_events": 0.029947916666666668
+      }
+    },
+    "PushImprove23B_28": {
+      "episodes": 768,
+      "success": 768,
+      "timeout": 0,
+      "fell": 0,
+      "aligned_before_moving": 744,
+      "post_alignment": 0.9831950382621835,
+      "direction": {
+        "eligible": 673,
+        "net_cw": 339,
+        "net_ccw": 332,
+        "net_under15": 2,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 340,
+          "wrong": 0,
+          "success": 340
+        },
+        "shortest_ccw": {
+          "n": 333,
+          "wrong": 0,
+          "success": 333
+        }
+      },
+      "continuity": {
+        "moved_episodes": 768,
+        "no_slow_episodes": 743,
+        "mean_ball_speed": 1.0547491529457915,
+        "slow_fraction": 0.015196112709469507,
+        "speed_drop_events": 0.029947916666666668
+      }
+    }
+  },
+  "continuity_definition": "Episode means of physics samples after first displacement >0.1; slow speed <0.15; no-movement episodes excluded from speed means and explicitly counted. Gate-switch count is not reconstructed here; speed and slowdown are directly measured in both models."
+}

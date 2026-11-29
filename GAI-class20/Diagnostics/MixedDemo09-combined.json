@@ -1,0 +1,24 @@
+{
+  "MixedDemo09": {
+    "n": 768,
+    "success": 725,
+    "aligned": 577,
+    "post": 0.8557404455635108,
+    "timeout": 25,
+    "fell": 18,
+    "large_wrongway": 263,
+    "corridor_entries": 325,
+    "waste": 3.719678051292331
+  },
+  "ShortRoute08": {
+    "n": 768,
+    "success": 744,
+    "aligned": 521,
+    "post": 0.8054767055032587,
+    "timeout": 17,
+    "fell": 7,
+    "large_wrongway": 263,
+    "corridor_entries": 326,
+    "waste": 3.6736385198335086
+  }
+}

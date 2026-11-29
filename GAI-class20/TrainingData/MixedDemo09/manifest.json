@@ -1,0 +1,26 @@
+[
+  {
+    "source": "TrainingData\\Alignment02\\PushBallDemoSuccess.demo",
+    "file": "PushBallDemoSuccess.demo",
+    "source_type": "human",
+    "steps": 1380,
+    "episodes": 27,
+    "sha256": "f2098bd68c9d3f255a684114fcddd296129d523fffef6b081251e8b52e07b0cd"
+  },
+  {
+    "source": "TrainingData\\Alignment02\\PushBallAlignSuccess.demo",
+    "file": "PushBallAlignSuccess.demo",
+    "source_type": "human",
+    "steps": 1412,
+    "episodes": 28,
+    "sha256": "8e49c717cf2442b90acb24468cc1aaac3ae999015c56fd251ea13d279e67e96c"
+  },
+  {
+    "source": "TrainingData\\SyntheticRoute09\\SyntheticRoute09Validated.demo",
+    "file": "SyntheticRoute09Validated.demo",
+    "source_type": "synthetic_scripted_expert",
+    "steps": 2867,
+    "episodes": 30,
+    "sha256": "ef4b14d73d467ffd86c375a2a0d0890ad23dd3557287e22e422d82684b04651d"
+  }
+]

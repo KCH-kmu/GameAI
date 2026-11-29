@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "exit_code": 0,
+  "purpose": "Trainer connection, PPO update and two-model ONNX export only; not performance training.",
+  "run_id": "ConnectionSmoke_20261127_112515",
+  "models": [
+    "Diagnostics\\TrainingSmoke\\ConnectionSmoke_20261127_112515\\SmallWallJump.onnx",
+    "Diagnostics\\TrainingSmoke\\ConnectionSmoke_20261127_112515\\BigWallJump.onnx"
+  ]
+}

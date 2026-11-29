@@ -1,0 +1,58 @@
+{
+  "reconstruction": [
+    {
+      "input_memory": 0,
+      "samples": 1024,
+      "python_vs_original_max_error": 3.5762786865234375e-07,
+      "export_vs_original_max_error": 0.0,
+      "memory_equal": true
+    },
+    {
+      "input_memory": 1,
+      "samples": 1024,
+      "python_vs_original_max_error": 3.5762786865234375e-07,
+      "export_vs_original_max_error": 0.0,
+      "memory_equal": true
+    }
+  ],
+  "state_sequence": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ]
+  ],
+  "episode_memory_reset": true,
+  "trainer_class": "BridgeTrainer",
+  "optimizer_class": "TorchPPOOptimizer",
+  "reward_streams": [
+    "extrinsic",
+    "gail"
+  ],
+  "demo_buffer_steps": 8525,
+  "ppo_loss": {
+    "Losses/Policy Loss": 1.475214958190918e-06,
+    "Losses/Value Loss": 0.0006006509647704661,
+    "Policy/Learning Rate": 1e-05,
+    "Policy/Epsilon": 0.2,
+    "Policy/Beta": 0.005
+  },
+  "gail_loss": {
+    "Policy/GAIL Policy Estimate": 0.4999862611293793,
+    "Policy/GAIL Expert Estimate": 0.5006290674209595,
+    "Losses/GAIL Loss": 1.385070562362671,
+    "Policy/GAIL Grad Mag Loss": 9.563613891601562
+  },
+  "gail_derived_advantage_branch_gradient_l1": {
+    "approach": 276.0701675415039,
+    "push": 247.68674182891846
+  },
+  "actual_optimizer_steps": 0,
+  "all_policy_critic_discriminator_weights_unchanged": true,
+  "checkpoint_round_trip": true,
+  "originals_unchanged": true,
+  "note": "Synthetic minibatch plumbing test, not on-policy training or proof of learning quality. Deterministic mean is used for equivalence; future stochastic exploration is not behavior-identical."
+}

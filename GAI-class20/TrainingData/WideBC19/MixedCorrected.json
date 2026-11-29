@@ -1,0 +1,21 @@
+{
+  "format": "bc-environment-actions-v1",
+  "source": "C:\\Users\\green\\OneDrive\\Desktop\\KMU\\2026-2\\GameAI\\GAI_WorkSpace\\GameAI\\GAI-class20\\TrainingData\\WideBC19\\Raw\\WideBC19.demo",
+  "source_sha256": "cad7932a61415e9f8b8e14815740bb58b72157d309a02189df5beb81aafaf6a3",
+  "source_type": "SCRIPTED_SYNTHETIC_EXPERT",
+  "weighted_pairs": 12034,
+  "ccw_copies": 1,
+  "discarded_incomplete_records": 30,
+  "excluded_terminal_rows": 80,
+  "excluded_last_decision_rows": 80,
+  "npz_sha256": "f57cd3b8a3bf35bab9e3dfbd200f466709b02681ac39672ec90697e36886edd7",
+  "supplemental_source": "C:\\Users\\green\\OneDrive\\Desktop\\KMU\\2026-2\\GameAI\\GAI_WorkSpace\\GameAI\\GAI-class20\\TrainingData\\CorrectedBC16\\CCWEmphasisActions.npz",
+  "supplemental_sha256": "c2ae5fc5b8d6d62ea84c6a5aa2012bdb89e7e55c1bf858ec77980ace86088e58",
+  "new_successful_prealigned_episodes": 80,
+  "old_unique_episodes": 30,
+  "description": "Unique pairs only; 80 attempted wide/edge scripted episodes, filtered success and prealignment; plus30 existing central scripted episodes. No human data added.",
+  "raw_source_complete_episodes": 80,
+  "raw_source_unique_pairs": 9227,
+  "complete_episodes": 110,
+  "unique_pairs": 12034
+}

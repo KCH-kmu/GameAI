@@ -1,0 +1,74 @@
+{
+  "folders": [
+    "20261125-135949",
+    "20261125-140107"
+  ],
+  "initial_positions_paired": true,
+  "summary": {
+    "Bridge26": {
+      "episodes": 768,
+      "success": 768,
+      "timeout": 0,
+      "fell": 0,
+      "aligned_before_moving": 731,
+      "post_alignment": 0.980379749177931,
+      "direction": {
+        "eligible": 673,
+        "net_cw": 339,
+        "net_ccw": 333,
+        "net_under15": 1,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 340,
+          "wrong": 0,
+          "success": 340
+        },
+        "shortest_ccw": {
+          "n": 333,
+          "wrong": 0,
+          "success": 333
+        }
+      },
+      "continuity": {
+        "moved_episodes": 768,
+        "no_slow_episodes": 728,
+        "mean_ball_speed": 1.0460333544720861,
+        "slow_fraction": 0.021819039978322328,
+        "speed_drop_events": 0.036458333333333336
+      }
+    },
+    "PushImprove23B_28": {
+      "episodes": 768,
+      "success": 768,
+      "timeout": 0,
+      "fell": 0,
+      "aligned_before_moving": 744,
+      "post_alignment": 0.9833901267778974,
+      "direction": {
+        "eligible": 673,
+        "net_cw": 339,
+        "net_ccw": 332,
+        "net_under15": 2,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 340,
+          "wrong": 0,
+          "success": 340
+        },
+        "shortest_ccw": {
+          "n": 333,
+          "wrong": 0,
+          "success": 333
+        }
+      },
+      "continuity": {
+        "moved_episodes": 768,
+        "no_slow_episodes": 743,
+        "mean_ball_speed": 1.0547391906793846,
+        "slow_fraction": 0.015197144551088346,
+        "speed_drop_events": 0.029947916666666668
+      }
+    }
+  },
+  "continuity_definition": "Episode means of physics samples after first displacement >0.1; slow speed <0.15; no-movement episodes excluded from speed means and explicitly counted. Gate-switch count is not reconstructed here; speed and slowdown are directly measured in both models."
+}

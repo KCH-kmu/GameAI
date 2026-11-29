@@ -1,0 +1,50 @@
+{
+  "folders": [
+    "20261124-192652",
+    "20261124-192849"
+  ],
+  "summary": {
+    "AutoWeighted11": {
+      "n": 768,
+      "success": 579,
+      "timeout": 180,
+      "fell": 9,
+      "unmoved": 113,
+      "prealigned": 565,
+      "post_aligned": 0.9036912772144234,
+      "large_wrong": 254,
+      "corridor": 321,
+      "waste": 4.022061943435532,
+      "success_seconds": 7.63194853489469,
+      "success_travel": 10.78921454266816
+    },
+    "FailureRecovery12": {
+      "n": 768,
+      "success": 753,
+      "timeout": 7,
+      "fell": 8,
+      "unmoved": 4,
+      "prealigned": 595,
+      "post_aligned": 0.819101174503704,
+      "large_wrong": 258,
+      "corridor": 334,
+      "waste": 3.555617786525032,
+      "success_seconds": 5.611472110824281,
+      "success_travel": 10.812418623367813
+    },
+    "ShortRoute08": {
+      "n": 768,
+      "success": 749,
+      "timeout": 13,
+      "fell": 6,
+      "unmoved": 4,
+      "prealigned": 536,
+      "post_aligned": 0.8186342290129203,
+      "large_wrong": 258,
+      "corridor": 334,
+      "waste": 3.5872002296963488,
+      "success_seconds": 5.656099610717019,
+      "success_travel": 10.784588021581513
+    }
+  }
+}

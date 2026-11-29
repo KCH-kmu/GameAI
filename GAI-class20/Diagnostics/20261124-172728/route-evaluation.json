@@ -1,0 +1,326 @@
+{
+  "definition": "Before first <=15deg alignment within 1.5; route waste=sum max(0,travel+remaining_safe_distance_delta), frozen ball per transition, exclusion radius1.25; corridor new entry excludes initial occupancy. Proxy metrics, not a global optimality proof.",
+  "summary": {
+    "SyntheticRoute09": {
+      "episodes": 30,
+      "reached": 30,
+      "corridor_entry_episodes": 0,
+      "large_wrong_way_episodes": 0,
+      "mean_travel": 2.1979247389015266,
+      "mean_waste": 0.08027760395494875,
+      "mean_wrong_degrees": 0.05646871988653371
+    }
+  },
+  "matched_reached": {
+    "n": 30,
+    "SyntheticRoute09": {
+      "travel": 2.1979247389015266,
+      "waste": 0.08027760395494875,
+      "wrong_degrees": 0.05646871988653371
+    }
+  },
+  "episodes": {
+    "SyntheticRoute09": [
+      {
+        "layout": 0,
+        "episode": 0,
+        "success": true,
+        "reached": true,
+        "travel": 0.6972651344540712,
+        "waste": 0.007863117956635579,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 1,
+        "success": true,
+        "reached": true,
+        "travel": 0.6821913979861083,
+        "waste": 0.007380384227189785,
+        "wrong_degrees": 0.008693001753819374,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 2,
+        "success": true,
+        "reached": true,
+        "travel": 1.520604935623961,
+        "waste": 0.016890910553789662,
+        "wrong_degrees": 0.01932523492441618,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 3,
+        "success": true,
+        "reached": true,
+        "travel": 1.5225272971398283,
+        "waste": 0.016760182892745057,
+        "wrong_degrees": 0.017870014950219115,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 4,
+        "success": true,
+        "reached": true,
+        "travel": 2.3821904458748473,
+        "waste": 0.057157197818374805,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 5,
+        "success": true,
+        "reached": true,
+        "travel": 2.3896056234541843,
+        "waste": 0.07043450172087046,
+        "wrong_degrees": 0.20474537610493826,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 6,
+        "success": true,
+        "reached": true,
+        "travel": 2.7795675201516716,
+        "waste": 0.1371270881546598,
+        "wrong_degrees": 0.09331372201124566,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 7,
+        "success": true,
+        "reached": true,
+        "travel": 2.7789161664479765,
+        "waste": 0.1310176948727375,
+        "wrong_degrees": 0.12232670665022738,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 8,
+        "success": true,
+        "reached": true,
+        "travel": 3.6184693361786464,
+        "waste": 0.1732475933664674,
+        "wrong_degrees": 0.0027602014594094726,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 9,
+        "success": true,
+        "reached": true,
+        "travel": 3.618995753676715,
+        "waste": 0.1691059923986281,
+        "wrong_degrees": 0.03354474824834597,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 10,
+        "success": true,
+        "reached": true,
+        "travel": 1.0402548092227177,
+        "waste": 0.010817989461914312,
+        "wrong_degrees": 0.045165656479571936,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 11,
+        "success": true,
+        "reached": true,
+        "travel": 1.047502662538304,
+        "waste": 0.011760940870691072,
+        "wrong_degrees": 0.06611816506814705,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 12,
+        "success": true,
+        "reached": true,
+        "travel": 1.3474244945928617,
+        "waste": 0.032170090722038414,
+        "wrong_degrees": 0.1443967687044747,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 13,
+        "success": true,
+        "reached": true,
+        "travel": 1.338467433992897,
+        "waste": 0.02995753392195527,
+        "wrong_degrees": 0.11736675055875168,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 14,
+        "success": true,
+        "reached": true,
+        "travel": 2.1854816206168257,
+        "waste": 0.07373190700635762,
+        "wrong_degrees": 0.11584574367356026,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 15,
+        "success": true,
+        "reached": true,
+        "travel": 2.1859591452963336,
+        "waste": 0.0694190266657227,
+        "wrong_degrees": 0.05890030223272902,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 16,
+        "success": true,
+        "reached": true,
+        "travel": 3.0391811960520694,
+        "waste": 0.113698918221592,
+        "wrong_degrees": 0.030170475042993417,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 17,
+        "success": true,
+        "reached": true,
+        "travel": 3.0378795126253797,
+        "waste": 0.11096934392887686,
+        "wrong_degrees": 0.01614511995072121,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 18,
+        "success": true,
+        "reached": true,
+        "travel": 3.423983231225776,
+        "waste": 0.1751366190455283,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 19,
+        "success": true,
+        "reached": true,
+        "travel": 3.4431532033713332,
+        "waste": 0.1907216528123996,
+        "wrong_degrees": 0.09063744030473231,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 20,
+        "success": true,
+        "reached": true,
+        "travel": 0.7780675728011474,
+        "waste": 0.01255694052257672,
+        "wrong_degrees": 0.11576816136336987,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 21,
+        "success": true,
+        "reached": true,
+        "travel": 0.7920757083749129,
+        "waste": 0.008380788785441962,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 22,
+        "success": true,
+        "reached": true,
+        "travel": 1.6032954227646903,
+        "waste": 0.014742725141053459,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 23,
+        "success": true,
+        "reached": true,
+        "travel": 1.6031598118937465,
+        "waste": 0.014780509350506288,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 24,
+        "success": true,
+        "reached": true,
+        "travel": 1.9983256255860449,
+        "waste": 0.07661713775044982,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 25,
+        "success": true,
+        "reached": true,
+        "travel": 2.011014666310718,
+        "waste": 0.09133193208427198,
+        "wrong_degrees": 0.250871227489867,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 26,
+        "success": true,
+        "reached": true,
+        "travel": 2.848767925139429,
+        "waste": 0.1329437245599308,
+        "wrong_degrees": 0.07955949848957289,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 27,
+        "success": true,
+        "reached": true,
+        "travel": 2.8400318766066834,
+        "waste": 0.12229473322301598,
+        "wrong_degrees": 0.05045179613209427,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 28,
+        "success": true,
+        "reached": true,
+        "travel": 3.6946410553511493,
+        "waste": 0.16621896789389012,
+        "wrong_degrees": 0.0,
+        "corridor_entries": 0
+      },
+      {
+        "layout": 0,
+        "episode": 29,
+        "success": true,
+        "reached": true,
+        "travel": 3.688741581694763,
+        "waste": 0.1630919727181508,
+        "wrong_degrees": 0.010085485002804262,
+        "corridor_entries": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+Class20 밀기 방향 보정·연속성 개선 결과 (2026-11-25)
+
+선택 모델: PushImprove23B_28. 25도 모델의 속도/연속성을 유지하며 성공률과 밀기 정렬을 개선했다. 비교 기준 및 모든 수치는 이전과 동일하며 기존 모델을 이번에도 함께 재실행했다. 원본과25도 모델/씬은 SHA256일치로 보존 확인.
+
+개선: 기존 접근용 신경망과 밀기 시작10도/거리1.5 및 재정렬25도 히스테리시스는 유지. 밀기 정책을 별도 신경망으로 학습하여 틀어진 위치와 횡방향 속도에서도 계속 전진하며 보정하도록 구성했다. 힘10, 마찰/감쇠/질량, timeout, 목표 크기는 바꾸지 않았다.
+학습 출처: 기존 scripted expert의 안정적인 밀기 제어식을 바탕으로 생성한 독립 합성 상태24000개(학습20000/검증4000)와 교사 힘 레이블. Unity에서 새로 녹화한 .demo나 사람이 플레이한 영상 데이터로 표시하지 않음. 실행시에는 학습된 두 신경망이 힘을 출력하며 교사 제어식을 호출하지 않는다. 이번 밀기 정책은 지도학습이며 기존 GAIL/PPO 밀기 가중치를 그대로 유지한 모델은 아니다. 접근 정책은 기존 Demo Recorder 시연 학습본을 유지.
+훈련: 목표방향 기준6입력, 대칭출력 64-64-2 MLP, Adam1e-3,180epoch, 검증오차 최소 모델. recurrent memory1개는 동작 단계 기억이며 학습 LSTM이 아님. .onnx만으로 Unity 추론 가능. 원래 MLAgents trainer의 checkpoint resume로 직접 재개하는 구조는 아니며 전용학습/내보내기 스크립트를 사용한다.
+첫 후보23_16/18은512회 모두 성공했지만 공속도부족으로 탈락. 23B_24는 속도0.9168로25도0.9172와 사실상동일하며 정렬98.60%,전환0.033으로 가장안정적이었다. 선택한23B_28은 속도를확실히높이면서정렬98.32%,전환0.223을 달성해 사용자가 지적한 느린밀기에도 대응한다. 두 후보 모두 별도 저장.
+
+일반 평가768회 (seed20261124+20261127):
+모델 | 성공 | 공이동전정렬 | 밀기정렬 | 잘못된시계선택 | 공속도 | 저속비율 | 전환횟수
+Split20Gate10 | 753/768 (98.05%) | 96.88% | 98.67% | 0/333 | 0.7490 | 12.40% | 5.021
+ timeout/fall=15/0;공미이동=12;큰역방향우회=0;공목표통로진입=6;공이동후저속샘플없음=514/756
+Hysteresis22_25 | 751/768 (97.79%) | 96.88% | 94.34% | 0/333 | 0.9172 | 8.14% | 1.067
+ timeout/fall=15/2;공미이동=7;큰역방향우회=0;공목표통로진입=6;공이동후저속샘플없음=609/761
+PushImprove23B_24 | 768/768 (100.00%) | 96.88% | 98.60% | 0/333 | 0.9168 | 1.46% | 0.033
+ timeout/fall=0/0;공미이동=0;큰역방향우회=0;공목표통로진입=6;공이동후저속샘플없음=743/768
+PushImprove23B_28 | 768/768 (100.00%) | 96.88% | 98.32% | 0/333 | 1.0547 | 1.52% | 0.223
+ timeout/fall=0/0;공미이동=0;큰역방향우회=0;공목표통로진입=6;공이동후저속샘플없음=743/768
+
+먼거리·가장자리128회 seed83129
+Split20Gate10:성공128/128,사전정렬100.00%,밀기정렬100.00%,잘못된시계선택0/96
+Hysteresis22_25:성공128/128,사전정렬100.00%,밀기정렬95.94%,잘못된시계선택0/96
+PushImprove23B_24:성공128/128,사전정렬100.00%,밀기정렬100.00%,잘못된시계선택0/96
+PushImprove23B_28:성공128/128,사전정렬100.00%,밀기정렬99.98%,잘못된시계선택0/96
+
+최종독립확인256회 seed20261203
+Split20Gate10:성공250/256,사전정렬96.09%,밀기정렬98.12%,잘못된시계선택0/114
+Hysteresis22_25:성공253/256,사전정렬96.09%,밀기정렬94.45%,잘못된시계선택0/114
+PushImprove23B_24:성공256/256,사전정렬96.09%,밀기정렬98.26%,잘못된시계선택0/114
+PushImprove23B_28:성공256/256,사전정렬96.09%,밀기정렬98.01%,잘못된시계선택0/114
+
+최종독립확인의 속도/연속성: {"Hysteresis22_25": {"episodes": 256, "moved": 254, "never_moved": 2, "mean_ball_speed": 0.8976176417410726, "slow_fraction": 0.08813620181671676, "near_brake_fraction": 0.17660624754599052, "switches": 1.1299212598425197, "speed_drop_events": 0.3031496062992126, "episodes_10plus_switches": 0, "episodes_no_slow_samples": 195}, "PushImprove23B_28": {"episodes": 256, "moved": 256, "never_moved": 0, "mean_ball_speed": 1.0515770561760291, "slow_fraction": 0.01873424302120523, "near_brake_fraction": 0.022092449213409915, "switches": 0.21484375, "speed_drop_events": 0.0390625, "episodes_10plus_switches": 0, "episodes_no_slow_samples": 245}}
+
+평가 해석: 선택모델1152회모두성공은 이 평가집합에서의 관찰이며 모든 상황100%보장이 아님. 모든 모델 시작좌표 paired확인. 검증된방향은 초기각20~160도대상 첫정렬전누적순회전. 접촉전정렬은공0.1m이동전15도이내및거리1.5. 밀기정렬은공이동후거리1.5내각도30도이하비율의에피소드평균. 속도는공0.1m이동후물리샘플의수평속도;저속은0.15미만시간비율;공미이동회차는속도에서제외하고건수별도표시. 전환횟수는행동변화시점재구성이며동일출력연속결정은구분불가. 초기reset샘플제외모델별3episode행동재계산오차<1e-4확인.
+기존10도모델의 밀기정렬98.67%보다는선택모델98.32%가약0.35%p낮지만, 요청한25도모델94.34%에대해서는개선. 초기접촉전정렬미준수24/768과통로진입6/768은접근정책을보존하여남아있음. 이번완료는전체행동완벽주장이아님.
+
+Unity 확인: Assets/Scenes/Class20PushImprove23B_28Result.unity (현재열림/Play중지). 보수적후보는Class20PushImprove23B_24Result.unity. 원본Class20Split20Gate10Result.unity및Class20Hysteresis22_25Result.unity보존.
+학습/재현: train_push_improve23b.py, split20_train.py, TrainingData/PushImprove23B/manifest.json 및 .npz/.pt, Overnight20/approach20.pt.
+증거: Diagnostics/PushImprove23Comparison,PushImprove23Continuity,PushImprove23EdgeComparison,PushImprove23FreshComparison,PushImprove23FreshContinuity; 원시로그20261125-121923,122103,122311,122426. 초기후보121626은채택통계에서제외.
+보존검사: {"Assets/Models/Class20Split20Gate10.onnx": true, "Assets/Models/Class20Hysteresis22_25.onnx": true, "Assets/Scenes/Class20Hysteresis22_25Result.unity": true, "Overnight20/approach20.pt": true, "export_hysteresis22.py": true}
+요구사항검사: {"success_improved": true, "push_alignment_improved": true, "speed_maintained": true, "slow_fraction_improved": true, "switches_improved": true, "direction_preserved": true, "prealignment_preserved": true, "edge_success": true, "fresh_success": true, "preservation": true, "paired": true}

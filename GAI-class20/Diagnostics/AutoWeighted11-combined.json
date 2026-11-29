@@ -1,0 +1,38 @@
+{
+  "AutoWeighted11": {
+    "n": 768,
+    "success": 579,
+    "aligned": 565,
+    "post": 0.9036988406087079,
+    "timeout": 180,
+    "fell": 9,
+    "ball_not_moved": 113,
+    "large_wrongway": 254,
+    "corridor_entries": 321,
+    "waste": 4.022126462553266
+  },
+  "MixedContinue10": {
+    "n": 768,
+    "success": 680,
+    "aligned": 605,
+    "post": 0.8917658017407067,
+    "timeout": 76,
+    "fell": 12,
+    "ball_not_moved": 45,
+    "large_wrongway": 253,
+    "corridor_entries": 326,
+    "waste": 3.6614241560561145
+  },
+  "MixedDemo09": {
+    "n": 768,
+    "success": 730,
+    "aligned": 595,
+    "post": 0.8628016738912786,
+    "timeout": 23,
+    "fell": 15,
+    "ball_not_moved": 5,
+    "large_wrongway": 259,
+    "corridor_entries": 335,
+    "waste": 3.628203094433465
+  }
+}

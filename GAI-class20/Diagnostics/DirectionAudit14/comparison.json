@@ -1,0 +1,83 @@
+{
+  "steps": 1000025,
+  "exit_code": 0,
+  "run": "PushBall_GAIL_CCW14b",
+  "excluded_run": "PushBall_GAIL_CCW14",
+  "folders": [
+    "20261124-202352",
+    "20261124-202504"
+  ],
+  "summary": {
+    "CCW14": {
+      "n": 768,
+      "success": 750,
+      "timeout": 10,
+      "fell": 8,
+      "unmoved": 5,
+      "prealigned": 593,
+      "post_aligned": 0.8489922120989437,
+      "large_wrong": 257,
+      "corridor": 334,
+      "waste": 3.6101333078084616,
+      "success_seconds": 5.759518021583557,
+      "success_travel": 10.808387312106909
+    },
+    "FailureRecovery12": {
+      "n": 768,
+      "success": 753,
+      "timeout": 7,
+      "fell": 8,
+      "unmoved": 4,
+      "prealigned": 595,
+      "post_aligned": 0.8190848132471594,
+      "large_wrong": 258,
+      "corridor": 334,
+      "waste": 3.555631998292408,
+      "success_seconds": 5.611472151352273,
+      "success_travel": 10.812362741241051
+    }
+  },
+  "backup_verified": {
+    "checkpoint.pt": true,
+    "previous_configuration.yaml": true,
+    "PushBall.onnx": true,
+    "PushBallAgent.cs": true
+  },
+  "mean_logged_ccw_start_fraction": 0.6979096868634224,
+  "direction": {
+    "CCW14": {
+      "eligible": 673,
+      "net_cw": 659,
+      "net_ccw": 7,
+      "net_under15": 7,
+      "wrong_net_direction": 325,
+      "shortest_cw": {
+        "n": 340,
+        "wrong": 1,
+        "success": 333
+      },
+      "shortest_ccw": {
+        "n": 333,
+        "wrong": 324,
+        "success": 324
+      }
+    },
+    "FailureRecovery12": {
+      "eligible": 673,
+      "net_cw": 658,
+      "net_ccw": 7,
+      "net_under15": 8,
+      "wrong_net_direction": 327,
+      "shortest_cw": {
+        "n": 340,
+        "wrong": 2,
+        "success": 332
+      },
+      "shortest_ccw": {
+        "n": 333,
+        "wrong": 325,
+        "success": 328
+      }
+    }
+  }
+}

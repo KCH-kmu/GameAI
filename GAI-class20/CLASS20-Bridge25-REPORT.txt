@@ -1,0 +1,81 @@
+최신 개선 모델 PPO/GAIL 연결 검증 — 2026-11-25
+
+결론
+PushImprove23B_28의 접근/밀기 가중치와10도 진입/25도 유지 상태 전환을 그대로 보존하여 프로젝트 로컬 PPO/GAIL 정책에 연결했다.
+ONNX 768개 및 Python 직접 연결256개 시작 위치에서 각각 기존 모델과 동일한 성공 횟수를 확인했다. 가중치 업데이트0회. 100만 스텝 또는 짧은 학습도 시작하지 않았다.
+따라서 학습 전 연결의 동작 보존을 확인한 상태이지, 최신 모델이 이미 GAIL로 추가 학습됐다는 뜻은 아니다.
+
+보존
+Preserved/BeforeBridge25/: 원본ONNX, 접근/밀기PT 가중치, PushBallAgent.cs 및 SHA256.
+기존 모델/가중치/Unity 동작 소스 파일은 변경하지 않음. Class19/기존 제출물 변경 없음.
+ML-Agents SDK 설치 파일도 변경하지 않았다. 새 파일과 새 씬만 추가했다.
+
+구현
+bridge25.py: BridgeActor / BridgePolicy / BridgeTrainer, 프로세스 내부 trainer 등록.
+- 최신 두 신경망 가중치를 백업에서 그대로 로드. goal-relative 좌표 및 좌우 대칭 신경망 유지.
+- 1비트 상태는 LSTM으로 바꾸지 않음. Python [1,batch,1], Unity ONNX [batch,1,1] 레이아웃 변환.
+- policy.use_recurrent=true, memory_size=1, sequence_length=1. PPO 샘플은 각 결정의 입력 상태를 저장하며 재계산 시 이를 사용.
+- 별도 feedforward critic 및 기본 TorchPPOOptimizer. GAIL은 설치된 표준 GAILRewardProvider 사용.
+- 기존 환경 조작값u를 Gaussian 평균3u로 연결. ML-Agents의 clamp(-3,3)/3 뒤에 기존u를 복원.
+- 학습용 표준편차 초기 raw0.06(환경 스케일 약0.02). 이번 검증의 Unity 조작에서는 deterministic mean만 사용하여 탐색 잡음OFF.
+- export는 표준 ModelSerializer를 통하며 두 continuous 출력 모두 현재 정책의 deterministic mean. 기존 모델과 같은 추론 방식.
+- 내장 action BC/공유critic/표준 LSTM 설정은 이 연결에서 사용하지 않음.
+
+학습 경로 준비
+train_bridge25.py: 명시적 --train-bridge25 옵션 없이는 실행 차단. 이번에는 실행하지 않았다.
+config/bridge25_pilot.yaml: 별도20,000스텝 파일, 작은 학습률1e-5, GAIL0.05, 기존 AutoWeighted11 .demo. 설정 파싱만 검증. 시연 분포/탐색잡음/성능 유지 제약의 적합성은 짧은 학습으로 후속 검증해야 한다.
+GAIL에는 사람/자동 시연 혼합을 정직하게 표시해야 한다. 현재 모델 자기 시연만으로 대체하지 않았다.
+
+1. 연결 단위 검증
+verify_bridge25.py -> Diagnostics/Bridge25/connection.json
+- 원본 관측1,024개 x 입력 메모리0/1, 총2,048 비교.
+- 새 export ONNX와 기존 ONNX의 조작값 최대오차0, 상태 전환 완전 일치.
+- Python 정책 평균 조작값 대 기존 ONNX 최대오차3.5763e-7.
+- 서로 다른 agent ID의 상태 유지, ID 순서 교환, 에피소드 초기화 검증.
+- 표준 PPO optimizer와 GAIL provider 인스턴스 생성. .demo 로더8,525개 버퍼 스텝(로더 유효 레코드 수).
+- GAIL 유래 advantage를 사용한 PPO 손실 역전파에서 접근/밀기 신경망 모두 유한한 비영 기울기 확인.
+- PPO update 및 GAIL discriminator loss/backward 경로는 실행하되 optimizer.step을 검증 과정에서 no-op으로 대체했다. 정책/critic/discriminator 가중치 전후 완전 동일.
+- 정책 체크포인트 저장/복원 동일성 확인.
+- 이는 인공 미니배치 연결 검사이며 실제 on-policy 학습 또는 학습 성능 검증으로 표시하지 않는다.
+
+2. Unity ONNX 비교
+기존23B_28 vs Bridge25, seed20261124의512개 +seed20261127의256개.
+원시 로그 Diagnostics/20261125-134550,20261125-134703.
+집계 Diagnostics/Bridge25Comparison/comparison.json; 시작 위치 일치 확인 true.
+항목                         기존23B_28        연결Bridge25
+성공                         768/768           768/768
+시간초과/경계이탈             0/0               0/0
+공 이동 전 정렬              744/768           744/768
+밀기 중30도 이내 정렬         98.3421%          98.3028%
+잘못된 시계방향 선택          0/333             0/333
+평균 공 속도                 1.05472           1.05514
+저속 샘플 비율               1.51927%          1.51985%
+평균 속도 하락 횟수          0.02995           0.02995
+저속 샘플 없는 에피소드       743/768           743/768
+
+3. Python 정책 -> Unity 직접 연결
+verify_bridge25_live.py: UnityEnvironment를 사용, 학습기 업데이트 없이 BridgePolicy의 get_action이 실제 조작값 전송.
+기존 ONNX는 Unity InferenceOnly로 같은 시작 위치에서 비교. 새 seed20261205의256개.
+Diagnostics/20261125-135006, Diagnostics/Bridge25/live.json, Diagnostics/Bridge25LiveComparison/comparison.json.
+20,728개 결정 검사, 기존ONNX와 최대조작값오차4.7684e-7, 상태전환 불일치0. terminal reset266회에는 먼저 완료한 환경의 추가 에피소드도 포함한다.
+정책 가중치 전후 완전 동일. 시작 위치 일치 true.
+항목                         기존23B_28        Python연결Bridge25Live
+성공                         256/256           256/256
+공 이동 전 정렬              245/256           245/256
+밀기 중 정렬                 97.9090%          97.8840%
+잘못된 시계방향 선택          0/109             0/109
+평균 공 속도                 1.04688           1.04735
+저속 샘플 비율               2.00234%          1.99068%
+평균 속도 하락 횟수          0.03906           0.03906
+저속 샘플 없는 에피소드       244/256           244/256
+첫 라이브 검사는 StatsSideChannel 누락 경고로 중단했고 통계채널을 등록해 재실행했다. 미완료 로그20261125-134829는 평가에서 제외. live-aborted-missing-stats-channel.json은 원인 기록으로 남김. 수정 후 검사는 정상 종료코드0.
+
+해석/범위
+추론 경로와 학습용 Python 정책의 결정적 평균 행동은 보존되었다. 물리 시뮬레이션 비교에서 정렬 비율 차이는0.04%p 이내, 속도 차이는0.05% 이내로 작았고 성공/방향/연속성 주요 횟수는 일치했다. 이 검증 범위에서 성능 저하를 관측하지 않았다.
+향후 Gaussian 탐색을 켜거나 optimizer.step을 실행하면 행동이 바뀔 수 있다. 이번 결과만으로 향후100만 스텝 학습의 성능 유지나 개선을 보장하지 않는다.
+기존과 같은50초 제한/물리/보상 플래그OFF/시연 조작 없음. 공 변위0.1 이후 속도 평균, 저속<0.15. 정렬15도/거리1.5 이전 도달, 밀기 정렬은30도. 방향은 첫 정렬까지 순회전 부호 대리지표이며 전역 최단성 보증 아님.
+다음 단계는 짧은 PPO/GAIL 실제 업데이트 시험과 동일 평가이며, 이번 요청 범위를 넘어 자동 시작하지 않았다.
+
+현재 Unity: Assets/Scenes/Class20Bridge25Result.unity, InferenceOnly, 재생 중지.
+새 모델: Assets/Models/Class20Bridge25.onnx.
+기존 기본 모델은 원래 파일/씬에 보존. Unity 오류 콘솔0개. 제출용 파일 생성 없음.

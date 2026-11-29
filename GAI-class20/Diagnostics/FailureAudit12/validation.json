@@ -1,0 +1,15 @@
+{
+  "config_schema": "passed",
+  "frozen_test": "Diagnostics/20261124-190130",
+  "legacy_timeout_seconds": [
+    49.98,
+    50.0
+  ],
+  "new_stall_timeout_seconds": [
+    8.02,
+    8.02
+  ],
+  "progress_test": "Diagnostics\\20261124-190252",
+  "progress_successes": 6,
+  "training_started": false
+}

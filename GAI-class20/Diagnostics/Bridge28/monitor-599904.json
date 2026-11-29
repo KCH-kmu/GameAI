@@ -1,0 +1,26 @@
+{
+  "checkpoint_step": "599904",
+  "paired": true,
+  "summary": {
+    "Candidate": {
+      "n": 64,
+      "success": 64,
+      "pre": 62,
+      "wrong": 0,
+      "post": 0.9836224834408513,
+      "speed": 1.0516856312101868,
+      "slow": 0.015553689250080464
+    },
+    "Original": {
+      "n": 64,
+      "success": 64,
+      "pre": 62,
+      "wrong": 0,
+      "post": 0.9831292775007099,
+      "speed": 1.0524373535916742,
+      "slow": 0.015602723341725556
+    }
+  },
+  "flags": [],
+  "note": "64 paired inference episodes; screening only, final full evaluation required. Flags require detailed confirmation, not a statistical significance claim."
+}

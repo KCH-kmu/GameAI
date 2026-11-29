@@ -1,0 +1,53 @@
+{
+  "Push04": {
+    "side": {
+      "n": 105,
+      "success": 103,
+      "aligned_first": 66,
+      "post_alignment": 0.7146424584135762
+    },
+    "front": {
+      "n": 64,
+      "success": 62,
+      "aligned_first": 59,
+      "post_alignment": 0.7633616766324187
+    },
+    "new128": {
+      "n": 128,
+      "success": 126,
+      "aligned_first": 94,
+      "post_alignment": 0.7285224733463931
+    }
+  },
+  "SideBaseline": {
+    "side": {
+      "n": 105,
+      "success": 104,
+      "aligned_first": 61,
+      "post_alignment": 0.6357908213095499
+    },
+    "front": {
+      "n": 64,
+      "success": 63,
+      "aligned_first": 56,
+      "post_alignment": 0.6790320978490224
+    },
+    "new128": {
+      "n": 128,
+      "success": 128,
+      "aligned_first": 90,
+      "post_alignment": 0.6448515050654561
+    }
+  },
+  "paired_successes": {
+    "n": 249,
+    "baseline": {
+      "seconds": 5.589395519241272,
+      "travel": 11.241016443019832
+    },
+    "new": {
+      "seconds": 5.7758211342685195,
+      "travel": 11.177817064001594
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "Assets/Models/Class20Split20Gate10.onnx": true,
+  "Assets/Models/Class20Hysteresis22_25.onnx": true,
+  "Assets/Scenes/Class20Hysteresis22_25Result.unity": true,
+  "Overnight20/approach20.pt": true,
+  "export_hysteresis22.py": true
+}

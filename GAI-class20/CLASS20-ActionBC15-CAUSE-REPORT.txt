@@ -1,0 +1,37 @@
+ActionBC15 failure cause audit — 2026-11-24
+Analysis only. No new training, no changes to any model, demonstration, config, Unity scene, SDK or agent source. Audit scripts and evidence reports added. Baseline model/source and preserved backups hashes verified.
+
+Scope: installed local ML-Agents Python1.1.0 + Unity package4.1.0, actual dataset, saved checkpoints, synthetic demonstration traces and final evaluation traces. Findings apply to this installed code path, not a claim about every ML-Agents version.
+
+CONFIRMED ISSUE1 — observation/action timing mismatch.
+Unity Agent.SendInfoToBrain copies m_ActuatorManager.StoredActions into m_Info BEFORE collecting current observations and writing the demo. Agent.DecideAction updates stored actions later. Thus current record holds current observation with previous decision action. Python demo_loader.make_demo_buffer uses current_pair_info.action_info as the BC label; no shift to next record.
+Trace audit of original30 synthetic episodes:2,837nonterminal demo observations match actual trace observations closely (median L2~1.54e-8). Same-row action matches the action executed at that observation only0.176%. Recorded action matches trace5physics steps earlier99.82% of eligible2,808 samples. More decisively, next demo record action matches current observation's executed action100% of2,807 comparable interior transitions. This establishes a one-decision lag in this installed recording/loading path. Do not shift blindly across terminal boundaries or assume final terminal labels valid; exclude/validate boundary transitions separately.
+Evidence: audit_bc15_data.py, audit_bc15_timing.py; Diagnostics/ActionBC15CauseAudit/data_quality.json and action_timing.json. Source: com.unity.ml-agents/Runtime/Agent.cs SendInfoToBrain/DecideAction; ml-agents/mlagents/trainers/demo_loader.py make_demo_buffer.
+
+CONFIRMED ISSUE2 — BC internal-action vs environment-action units.
+Installed BCModule._behavioral_cloning_loss compares selected_actions.continuous_tensor (unclipped internal Gaussian sample) directly to raw recorded continuous_actions. Installed SimpleActor.get_action_and_stats converts environment actions via AgentAction.to_action_tuple(clip=True):clamp(raw,-3,3)/3. ActionModel.get_action_out applies the same scaling for exported ONNX. PPO uses clip_action=True here. Demonstration heuristic writes actual [-1,1] commands, and PushBallAgent multiplies them by MoveForce10 with no inverse3 scaling.
+Therefore an internal action perfectly matching recorded command u executes approximatelyu/3, notu. Both Python training and ONNX inference share this conversion; this is NOT an ONNX-export-only regression.
+Read-only checkpoint replay on4,255nonterminal BC samples: final deterministic raw mean action projection onto expert actions0.8542; after actual environment scaling projection0.2847. Raw mean MSE0.01161 vs executed mean MSE0.01894. Projection is a least-squares aggregate, not every action exactly28.47%. Logged sampled BC loss also includes action noise and cannot be compared directly to deterministic mean MSE.
+Source: torch_entities/components/bc/module.py, torch_entities/agent_action.py, torch_entities/action_model.py, torch_entities/networks.py. Evidence: analyze_bc15_cause.py and offline.json/predictions.npz.
+A correctly defined imitation target must align action units, e.g. compare environment-space policy actions to recorded environment actions or consistently map targets into internal space, with clipping semantics and gradients validated. Do not modify source demos in place or simply increase MoveForce to compensate.
+
+CONFIRMED CONTRIBUTING CONDITIONS — coverage and optimization.
+Only30 unique synthetic episodes were used, despite45 effective episodes after CCW duplication. Demonstrations contain slow central approaches and pushes, no boundary rescue trajectories. Demo maximum agent-ball distance2.325, ball-goal3.091, agent speed0.96. Evaluation starts have median agent-ball distance3.216/max6.859 and goal distance median3.454/max6.899.690/768(89.84%) exceed at least one demo distance maximum.19/78 starts within those two limits succeed vs19/690 outside (these crude range checks are NOT full support/distribution estimates).
+BC strength1.0 means learning-rate multiplier, not1%weight. BC steps0 means constant LR5e-5 throughout1M; PPO LR decays towardzero. BC num_epoch3 * floor4299/256=48 minibatch updates per normal update, while PPO nominal3*8192/512=48 updates. Same update counts/LR do NOT imply equal gradient influence. BC never faded; late-stage optimization continued pushing toward mislabeled/unscaled targets even as PPO LR declined.
+Possible causal interpretation: incorrect direct supervision plus sustained BC and narrow expert state coverage changed the policy away from robust old behavior, while generalization/recovery failed outside demonstration states. Their individual contributions are NOT isolated without controlled corrective experiments. It is not proven that correcting one bug alone will restore success.
+
+MINOR DATA LOADER ISSUE.
+make_demo_buffer processes terminal records as current records unless last; current terminal record -> next episode's start becomes an artificial training transition.45episodes produce44 such rows (~1.02% of4299buffer). Boundary samples should be excluded. This is much smaller than coverage/scale/timing problems; no evidence it alone explains collapse.
+
+OBSERVED FAILURE, NOT HYPOTHETICAL.
+Final768 evaluation:38success,703boundary failures,27timeouts;686never displaced ball>0.1, only65ever reached alignment. Clockwise fraction35.66% is not a successful directional fix because failed traces are truncated. Existing FailureRecovery12 remains753/768success. BC loss10.99->0.17 measures fitting its current target, not correct expert imitation or task success.
+Prior GAIL configuration used use_actions=False, so these action-label timing/units findings specifically invalidate the new direct-action BC objective; they do not by themselves invalidate observation-only GAIL or require replacing preserved original models. Raw recordings still contain useful observations/actions; corrected alignment must be produced as a separate audited derivative.
+
+NEXT STEPS — NOT EXECUTED.
+1. Correct and unit-test episode-local observation/action pairing against recorded execution (handle first/last records explicitly).
+2. Correct BC action-space conversion and verify on same states that executable commands match expert commands. Keep source demos and SDK backups; isolate correction rather than silently patching shared package.
+3. Remove cross-episode terminal transitions. Validate short left/right approach rollouts before another1M run.
+4. Only after objective correctness, pilot lower/time-limited BC (e.g.strength0.1,steps100k..200k are untested starting hypotheses), preferably approach-focused, retaining old success/recovery behavior and broader reset/boundary coverage.
+5. Judge both success and side-conditioned route completion; do not use aggregate turn share or training loss alone.
+
+Responsibility: the initial ActionBC15 preparation checked finite action shapes and file integrity but failed to verify recorder/loader temporal semantics and execution units. Those omissions should have been caught before launching1M steps. This audit corrects the diagnosis; no claim of a repaired model is made.

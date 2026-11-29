@@ -1,0 +1,30 @@
+Recovery05 additional training (2026-11-24)
+600026 additional steps from preserved Push04 checkpoint; PPO + GAIL.
+Config: config/pushball_gail_recovery05.yaml
+Training scene: Assets/Scenes/Class20RecoveryTraining.unity
+Preservation: Preserved/BeforeRecovery05; all manifest hashes verified, original Push04 ONNX unchanged. Class19 untouched.
+Existing alignment/pushing reward retained. New training mix: 40% side, 20% behind, 20% long-distance recovery, 20% broad random. Added recovery-distance potential, time/timeout cost and outward-boundary movement cost. No scripted steering.
+
+Paired inference evaluation: Diagnostics/20261124-155239/rules-evaluation.json
+512 deterministic starts per model, seed 20261124; all training reward/layout flags OFF.
+Push04 baseline -> Recovery05 final:
+Success 494/512 (96.484%) -> 499/512 (97.461%).
+Pre-movement alignment 344/512 (67.188%) -> 349/512 (68.164%).
+Post-contact alignment mean fraction 68.043% -> 66.087%.
+Timeout 14 -> 11; boundary falls 4 -> 2.
+Side-start subgroup n=193: success 189 -> 189; pre-alignment 121 -> 123; post-alignment 70.189% -> 67.260%.
+Additional 256 starts (episode >=32): success 245 -> 247; pre-alignment 171 -> 171; post-alignment 66.311% -> 63.924%.
+493 matched successful starts: time 5.758 -> 5.810 sec; path 11.239 -> 11.360 units. No shortest-path improvement demonstrated.
+Alignment-before-movement: <=15 degrees, agent-ball distance <=1.5, before ball displacement exceeds 0.1.
+Post-contact alignment: <=30 degrees for recorded near-ball samples (distance <=1.5) after first displacement; averaged across episodes. These are proxies, not full proof of the requested rules or continuous collision-free approach.
+
+Checkpoint comparison: Diagnostics/20261124-155425/rules-evaluation.json
+300k: 496/512 successes, 347 pre-aligned, post 66.236%.
+500k: 499/512 successes, 347 pre-aligned, post 66.664%.
+All checkpoints compared on the same 512 starts; checkpoint selection is exploratory, not independent validation.
+Outcome: modest observed success increase but post-contact alignment regressed. The full requested combination was NOT achieved. Keep Push04 as default; candidate stored separately. No claim of statistical significance or guaranteed generalization.
+Candidate: Assets/Models/Class20Recovery05.onnx
+Candidate preview: Assets/Scenes/Class20RecoveryResult.unity
+Default remains: Assets/Scenes/Class20PushResult.unity, stopped.
+Additional demonstration recording was not required to run this experiment. If continuing, targeted long-distance pushing and recovery correction demonstrations would be useful; do not repeat side-approach-only demos.
+No submission packaging/video created by this experiment.

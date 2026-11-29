@@ -1,0 +1,17 @@
+{
+  "buffer_pairs": 4210,
+  "roundtrip_max_error": 5.960464477539063e-08,
+  "correct_target_loss": 0,
+  "uncorrected_target_loss": 0.13967882096767426,
+  "saturated_prediction_gradient": [
+    [
+      4.5,
+      4.5
+    ]
+  ],
+  "bc_batch_integration_loss": 9.518372535705566,
+  "gradients_finite": true,
+  "model_parameters_unchanged": true,
+  "optimizer_steps": 0,
+  "gail_loader_unchanged": true
+}

@@ -1,0 +1,41 @@
+FailureRecovery12 completed — 2026-11-24
+
+Training completed successfully, exit code0, 1,000,033 new ML-Agents steps (target1,000,000; final batch overshoot33). Training elapsed approximately942sec before final export.
+Run: results/PushBall_GAIL_FailureRecovery12
+Configuration: config/pushball_gail_failurerecovery12.yaml
+Seed: preserved ShortRoute08 checkpoint. This is NOT continuation of AutoWeighted11.
+Human32.75% / synthetic67.25% demonstration-step mixture retained. GAIL strength0.05, learning rate0.00005, new opt-in failure recovery rewards and8sec no-progress termination applied.
+All four preserved backup hashes verified unchanged. No Class19 edits. Older model files and scenes retained.
+Final ONNX: Assets/Models/Class20FailureRecovery12.onnx
+Preview: Assets/Scenes/Class20FailureRecovery12Result.unity, stopped, InferenceOnly, training-only options OFF.
+
+Paired evaluation:
+512 starts seed20261124 +256 starts seed20261127,8 layout streams per model. Same starts, physics and50sec timeout for all models. All special reward/training flags including TrainFailureRecovery OFF. No scripted expert component. These are reused benchmark seeds, not a claim of unseen-distribution validation.
+Raw data: Diagnostics/20261124-192652 and Diagnostics/20261124-192849.
+Aggregates and failure details: Diagnostics/Recovery12Evaluation/comparison.json and analysis.json.
+
+Metric                         ShortRoute08     AutoWeighted11    FailureRecovery12
+Success                        749/768(97.53%)  579/768(75.39%)   753/768(98.05%)
+Timeout                        13               180               7
+Boundary failure               6                9                 8
+No ball displacement>0.1        4                113               4
+Aligned before ball movement   536/768(69.79%)  565/768(73.57%)   595/768(77.47%)
+Post-contact aligned fraction  81.86%           90.37%            81.91%
+Large wrong-way episodes        258              254               258
+Corridor-entry episodes         334              321               334
+Mean route waste proxy          3.5872           4.0221            3.5556
+Mean successful duration        5.656sec         7.632sec          5.611sec
+
+Definitions: pre-alignment<=15deg within1.5 distance before ball displacement>0.1; post-contact fraction <=30deg among nearby samples after first movement, averaged by episode with eligible samples. The post-contact statistic excludes episodes without eligible samples and is not a success measure. Alignment can count even when ball never moves, so inspect no-movement and success together.
+Route metrics stop at firstalignment; large wrong-way means cumulative increases in angular error>45deg. Corridor entry excludes initial occupancy. These proxies are NOT proof that each entry was unnecessary or that the path was shortest.
+
+Interpretation:
+The severe stationary regression in AutoWeighted11 is largely recovered. Aligned-gap failures105 ->0. New model still has7 stationary timeout failures (4 contact stalls,3 misaligned stalls) and8 boundary failures. Only1 timeout never moved the ball.
+Against initialization ShortRoute08, success improves by4/768 (0.52percentage points), pre-movement alignment improves59/768 (7.68points); post-contact alignment is essentially unchanged. Large wrong-way and corridor counts unchanged. Mean route waste decreases less than1%. Small success differences are not a statistical robustness claim.
+Against AutoWeighted11, post-contact alignment decreases about8.46points while success recovers22.66points. Thus the new model is a practical recovery candidate, NOT proof that all prior alignment gains were retained.
+Original unnecessary-detour complaint remains unresolved. Do not claim97%success alone solves it. Candidate pre-alignment77.47% remains below previously proposed90% target.
+Bundled changes plus checkpoint reset prevent attributing recovery to a single reward parameter or demonstration weighting.
+
+Recommendation:
+Use the separate FailureRecovery12 preview for user review; preserve both baseline and candidate. Do not launch another training run automatically. If continuing, prioritize remaining contact-stall recovery and route choices, evaluate boundary risk, and isolate one change at a time. No additional demonstrations are required merely to use this model; targeted demonstrations may be useful for remaining failure layouts after inspection.
+Unity error console:0 entries after evaluation. Training and evaluation stopped.

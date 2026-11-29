@@ -1,0 +1,30 @@
+Corrected BC16 — implementation and verification,2026-11-24
+No training run or optimizer step executed. Existing models, original demo, agent/expert source and shared installed ML-Agents files unchanged; SHA256 before/after evidence under Diagnostics/CorrectedBC16. Existing default restored to FailureRecovery12Result.unity, stopped.
+
+Implemented isolated project-local module bc_corrected16/pipeline.py and explicit launcher train_corrected_bc16.py. Launch without --train-corrected-bc refuses to start. Future training requires this launcher; ordinary mlagents-learn still uses original SDK behavior and must NOT be used with the corrected NPZ. Importing adapter does not start learning. No shared package monkeypatch persisted to disk; install() replaces BC-only loader/loss in the launched Python process. GAIL loader unchanged, verified.
+
+Timing fix:
+Within each complete episode, pair observation at recordj with environment action from recordj+1. Exclude every terminal row and final nonterminal decision whose next terminal action has not been validated. Ignore trailing incomplete episode. No next-episode actions ever become labels. Separate corrected BC-only NPZ rather than altered source.demo, with provenance/hash manifest and episode/record IDs. No fake terminal transition, no fabricated rewards, no recurrence support.
+Original30complete synthetic episodes ->2,807unique valid pairs,4,210weighted pairs with CCW2x/CW1x. Still30unique demonstrations, not45. Output TrainingData/CorrectedBC16/CCWEmphasisActions.npz. This is SCRIPTED SYNTHETIC expert material, not human recordings. Shape restricted to10vector observations,2continuous actions,sequence_length1.
+
+Scale fix:
+NPZ keeps original environment actionu in[-1,1]. BC loss uses internal target3u when PPO clip_action=True, so inference clamp(3u,-3,3)/3 returnsu. Internal-space loss deliberately retains gradients for saturated predictions; comparing clamped predictions directly can produce zero gradients outside saturation. No change to MoveForce, inference action scaling, raw demonstrations or existing model outputs. BC strength/LR must be tuned later because loss scale is internal-action space; no claim that previous strength1.0 is safe.
+
+Validation:
+verify_corrected_bc16.py: corrected loader reaches installed BCModule, batch256 forward/backward completed with finite gradients. Optimizer.step explicitly disabled; all model tensors bytewise unchanged. Correct internal targets give zero loss, unscaled targets give nonzero loss0.13968. Gradient remains nonzero for saturated prediction4.5. Environment roundtrip maximum error5.96e-8 acrossall4,210weighted pairs. Process-local GAIL loader identity unchanged. Real optimizer steps0.
+verify_bc16_traces.py: corrected labels and reconstructed executable commands match all2,807unique original-log pairs (4,210weighted) within5.96e-8; observation maxL2 error5.73e-8. Excluded boundaries never enter buffer. Source has30complete episodes; all retained pairs are strictly inside one episode.
+
+Fresh bilateral smoke:
+Separate scene Assets/Scenes/Class20CorrectedBC16Smoke.unity uses existing scripted expert in HeuristicOnly, not a new learned policy. Fresh DemoRecorder output TrainingData/CorrectedBC16/SmokeRaw/BC16Smoke.demo; raw trace Diagnostics/20261124-210114. Six starts:+/-30,+/-60,+/-90 degrees,3counterclockwise and3clockwise. All6success, all6aligned before ball movement, post-contact aligned fraction100%, no timeout/fall, no corridor-entry or large-wrong-way episode. Duration7.36..9.40sec.
+Fresh raw recording passed through same corrected pipeline, producing479unique pairs in SmokeCorrected.npz. All479 executable action roundtrips match fresh execution log within5.96e-8, observations maxL2 error4.57e-8. Episode recorder disabled and scene saved stopped afterward.
+IMPORTANT: smoke validates recording/alignment/action-unit plumbing on expert-controlled movement. It is NOT a trained-model success rate, not proof that learned clockwise bias is fixed, and not a closed-loop replay of a newly trained model. Source expert generated actual movements; reconstructed labels were compared offline to those executions. No new model weights/ONNX created.
+
+Artifacts:
+bc_corrected16/pipeline.py — audited loader, action-unit loss, process-local installer.
+train_corrected_bc16.py — explicit future training launcher, not run for training.
+verify_corrected_bc16.py — no-update integration checks.
+verify_bc16_traces.py — original/fresh execution-log comparison.
+TrainingData/CorrectedBC16/* — separate datasets and manifests.
+Diagnostics/CorrectedBC16/unit_validation.json,trace_validation.json,preservation_before.json,preservation_after.json.
+
+Remaining work is separate: limited-data coverage, BC strength/schedule and task performance still need a short learning pilot before a full1M run. This task did not perform learning, tune those values or promote a model.

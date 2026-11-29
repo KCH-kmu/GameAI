@@ -1,0 +1,73 @@
+{
+  "folders": [
+    "20261125-140208"
+  ],
+  "initial_positions_paired": true,
+  "summary": {
+    "Bridge26": {
+      "episodes": 256,
+      "success": 256,
+      "timeout": 0,
+      "fell": 0,
+      "aligned_before_moving": 244,
+      "post_alignment": 0.9790284116379673,
+      "direction": {
+        "eligible": 216,
+        "net_cw": 102,
+        "net_ccw": 111,
+        "net_under15": 3,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 103,
+          "wrong": 0,
+          "success": 103
+        },
+        "shortest_ccw": {
+          "n": 113,
+          "wrong": 0,
+          "success": 113
+        }
+      },
+      "continuity": {
+        "moved_episodes": 256,
+        "no_slow_episodes": 244,
+        "mean_ball_speed": 1.0467026521967844,
+        "slow_fraction": 0.021804074333051083,
+        "speed_drop_events": 0.03515625
+      }
+    },
+    "PushImprove23B_28": {
+      "episodes": 256,
+      "success": 256,
+      "timeout": 0,
+      "fell": 0,
+      "aligned_before_moving": 247,
+      "post_alignment": 0.9799265950345786,
+      "direction": {
+        "eligible": 216,
+        "net_cw": 102,
+        "net_ccw": 111,
+        "net_under15": 3,
+        "wrong_net_direction": 0,
+        "shortest_cw": {
+          "n": 103,
+          "wrong": 0,
+          "success": 103
+        },
+        "shortest_ccw": {
+          "n": 113,
+          "wrong": 0,
+          "success": 113
+        }
+      },
+      "continuity": {
+        "moved_episodes": 256,
+        "no_slow_episodes": 247,
+        "mean_ball_speed": 1.0529509029301676,
+        "slow_fraction": 0.017195309469467096,
+        "speed_drop_events": 0.03515625
+      }
+    }
+  },
+  "continuity_definition": "Episode means of physics samples after first displacement >0.1; slow speed <0.15; no-movement episodes excluded from speed means and explicitly counted. Gate-switch count is not reconstructed here; speed and slowdown are directly measured in both models."
+}

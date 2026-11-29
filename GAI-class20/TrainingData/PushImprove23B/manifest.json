@@ -1,0 +1,107 @@
+{
+  "source": "OFFLINE_SYNTHETIC_STATE_EXPERT_LABELS, not recorded .demo or human demonstrations",
+  "teacher": "goal-frame stable pushing servo based on existing scripted expert, speed caps2.4/2.8, forward feed2.0/2.4; force vector bounded norm1, mass1 force10",
+  "samples": 24000,
+  "train": 20000,
+  "validation": 4000,
+  "eval_traces_used_as_training": false,
+  "inference": "learned approach and learned push networks; unchanged25deg memory gate; analytic teacher NOT run at inference",
+  "reports": [
+    {
+      "name": "PushImprove23B_24",
+      "teacher_speed": 2.4,
+      "validation_mse": 0.0001806799555197358,
+      "onnx_error": 3.5762786865234375e-07,
+      "history": [
+        {
+          "epoch": 0,
+          "validation_mse": 0.36322546005249023
+        },
+        {
+          "epoch": 20,
+          "validation_mse": 0.001888926257379353
+        },
+        {
+          "epoch": 40,
+          "validation_mse": 0.0007857381133362651
+        },
+        {
+          "epoch": 60,
+          "validation_mse": 0.0004902261425741017
+        },
+        {
+          "epoch": 80,
+          "validation_mse": 0.00034635141491889954
+        },
+        {
+          "epoch": 100,
+          "validation_mse": 0.00029610999627038836
+        },
+        {
+          "epoch": 120,
+          "validation_mse": 0.00024287680571433157
+        },
+        {
+          "epoch": 140,
+          "validation_mse": 0.00022764253662899137
+        },
+        {
+          "epoch": 160,
+          "validation_mse": 0.00024389108875766397
+        },
+        {
+          "epoch": 180,
+          "validation_mse": 0.0001806799555197358
+        }
+      ]
+    },
+    {
+      "name": "PushImprove23B_28",
+      "teacher_speed": 2.8,
+      "validation_mse": 0.00017898132500704378,
+      "onnx_error": 3.5762786865234375e-07,
+      "history": [
+        {
+          "epoch": 0,
+          "validation_mse": 0.41281455755233765
+        },
+        {
+          "epoch": 20,
+          "validation_mse": 0.001856098766438663
+        },
+        {
+          "epoch": 40,
+          "validation_mse": 0.00087976164650172
+        },
+        {
+          "epoch": 60,
+          "validation_mse": 0.000521693320479244
+        },
+        {
+          "epoch": 80,
+          "validation_mse": 0.00037871653330512345
+        },
+        {
+          "epoch": 100,
+          "validation_mse": 0.00029018998611718416
+        },
+        {
+          "epoch": 120,
+          "validation_mse": 0.00026729502133093774
+        },
+        {
+          "epoch": 140,
+          "validation_mse": 0.00021840340923517942
+        },
+        {
+          "epoch": 160,
+          "validation_mse": 0.00018496462143957615
+        },
+        {
+          "epoch": 180,
+          "validation_mse": 0.00017898132500704378
+        }
+      ]
+    }
+  ]
+}

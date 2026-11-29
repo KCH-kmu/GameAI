@@ -1,0 +1,44 @@
+[
+  {
+    "model": "Hysteresis22_25",
+    "onnx_error": 2.384185791015625e-07,
+    "sequence_angles": [
+      5,
+      20,
+      26,
+      31,
+      20,
+      5
+    ],
+    "states": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "reset_passed": true
+  },
+  {
+    "model": "Hysteresis22_30",
+    "onnx_error": 2.384185791015625e-07,
+    "sequence_angles": [
+      5,
+      20,
+      26,
+      31,
+      20,
+      5
+    ],
+    "states": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "reset_passed": true
+  }
+]

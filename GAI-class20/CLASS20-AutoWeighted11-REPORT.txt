@@ -1,0 +1,39 @@
+MixedContinue10 and AutoWeighted11 — 2026-11-24
+Requested sequence completed:
+1. MixedContinue10: 1,000,069 additional steps from MixedDemo09 with existing dataset/settings.
+2. AutoWeighted11: 1,000,023 additional steps from MixedContinue10, changing only demonstration sampling mix (besides init/run paths).
+Both training processes exited0 and exported final ONNX. No automatic expert controllers used in training/evaluation/results. Class19 untouched.
+
+Preserved: Preserved/BeforeMixedContinue10 and Preserved/BeforeAutoWeighted11 contain checkpoint, model, agent script, config and SHA256 manifests. Backups and original model hashes verified.
+Dataset change: TrainingData/AutoWeighted11, intentional oversampling of validated synthetic30 episodes twice; human55 episodes once. Effective serialized samples human2792 / synthetic5734, approximately32.75% / 67.25%; this is NOT60 unique synthetic episodes. Exact sampled minibatch proportions vary. Original human and synthetic sources unchanged and hashes verified.
+Overall GAIL reward strength remains0.2, PPO lr1e-4 and reward code unchanged. Because the second run also adds training steps, results do not isolate weighting alone from longer training.
+Configs: config/pushball_gail_mixedcontinue10.yaml, config/pushball_gail_autoweighted11.yaml
+
+Three-model evaluation without expert components, InferenceOnly, reward/training flags OFF:
+Diagnostics/20261124-184830 —512 paired reused benchmark starts seed20261124.
+Diagnostics/20261124-185107 —256 paired new starts seed20261127.
+24 separated arenas,8 per model; same starts per model; 768 episodes per model total.
+Initial metric extraction was attempted before all benchmark writers finished and failed on a partial JSON line; no partial result used. Reran both analyses only after all1536 terminal records were complete and Unity stopped.
+Summaries: Diagnostics/AutoWeighted11-combined.json
+                         MixedDemo09   MixedContinue10   AutoWeighted11
+Success                  730/76895.1% 680/76888.5%       579/76875.4%
+Pre-movement alignment   595/76877.5% 605/76878.8%       565/76873.6%
+Post-contact alignment   86.3%        89.2%              90.4%
+Timeout                  23           76                 180
+Boundary fall            15           12                 9
+No ball movement>0.1     5            45                 113
+Large wrong-way episodes 259          253                254
+Mean approach waste      3.6282       3.6614             4.0221
+New256 success248 ->228 ->190; timeout3 ->22 ->61. Regressions also reproduced on new evaluation starts.
+
+Interpretation: Requested training/weight change completed, but success decreased substantially and unnecessary approach loops remain. Higher post-contact alignment is not an overall improvement: stationary/slow aligned samples may increase this metric; timeouts and episodes without ball movement rose sharply. Do not promote either new model as a fix. Prefer previously preserved models; do not continue increasing synthetic weight on the assumption it will solve loops.
+Definitions: prealignment<=15deg near<=1.5 before ball displacement>0.1; postalignment<=30deg among near-ball samples after first displacement, averaged across episodes with available samples. Large wrong-way = sum of angular widening before first alignment>45deg, not necessarily a full loop. Corridor entry is a proxy, not proof of unnecessary intrusion. Reused benchmark comparisons and new evaluation do not guarantee generalization or statistical significance.
+
+New model paths:
+Assets/Models/Class20MixedContinue10.onnx
+Assets/Models/Class20AutoWeighted11.onnx
+Comparison-only preview scenes:
+Assets/Scenes/Class20MixedContinue10Result.unity
+Assets/Scenes/Class20AutoWeighted11Result.unity
+Editor restored to Assets/Scenes/Class20ShortRoute08Result.unity, stopped; previous scene/model unchanged.
+Final Unity error console empty. No further run started. No submission video or final ZIP generated.
