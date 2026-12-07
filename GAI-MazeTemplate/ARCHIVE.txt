@@ -1,0 +1,11 @@
+Final project archive (2026-12-07)
+
+Open Assets/AIG-Works/MazeProject/Scenes/FPMainScene.unity.
+Final model: Assets/AIG-Works/MazeProject/Models/GAI_FP_5973377_model.onnx.
+The final submission scripts, PPO configuration, model and instructions are in FinalSubmission/.
+Intermediate models, preview/training scenes, recordings, diagnostics and training results are intentionally excluded at the owner's request.
+Source tools are retained for reference; experimental tools may require the omitted intermediate artifacts.
+Unity-generated Library, Temp, Logs and build output are not archived.
+Local ML-Agents and Unity MCP packages are embedded in Packages/ for restoration without sibling folders.
+ML-Agents source revision: 4cd1badf62d9663fcab12fc278b2dab4d3c9209e
+Unity MCP source revision: aa5fc638d623f56178d50329d9ad8c541a57fe66

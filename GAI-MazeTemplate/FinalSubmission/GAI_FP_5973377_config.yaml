@@ -1,0 +1,48 @@
+# GAI_FP_5973377 - Maze Agent, ML-Agents 4.1.0 (Unity 6000.6), PPO
+# Behavior name must match the Agent's Behavior Parameters (FinalProject_Maze in FPMainScene).
+# Agent: GAI_FP_5973377_Agent.cs + GAI_FP_5973377_RaySensor.cs (360-degree rays; obstacles recognised through their tagged parents)
+#   Vector obs 14 (goal offset, position, velocity, 8 floor probes) + ray sensor (12 rays/side, 180 deg, length 20, 2 stacks,
+#   tags wall/obstacle/goal). 2 continuous actions (planar velocity, no jump). Respawn only at the 8 SpawnPoints.
+# Rewards (Agent script): goal +5, obstacle -3, fall -1, timeout(120 s) -1, time -0.005/s, wall touch -0.005,
+#   +0.1 per maze ring entered in order (4 rings), shortest-path progress per metre (potential based).
+#
+# Training was done in three PPO runs on 32 parallel copies of the unchanged environment (obstacles ON, time_scale 20):
+#   run 1 (this file)         : from scratch, 3,000,000 steps, route progress 0.02/m, uniform spawns
+#   run 2 (--initialize-from) : 1,500,000 steps, route progress 0.05/m, spawns 4/5/6 sampled 50%, beta 0.01 (beta_schedule constant)
+#   run 3 (--initialize-from) : 1,000,000 steps, uniform spawns, learning_rate 0.0001, beta 0.005 constant,
+#                               obstacle animators stepped with physics in the training copies so 20x matches 1x rotation
+# Final model = run 3 (GAI_FP_5973377_model.onnx).
+# Usage: mlagents-learn GAI_FP_5973377_config.yaml --run-id=GAI_FP_5973377
+behaviors:
+  FinalProject_Maze:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 1024
+      buffer_size: 20480
+      learning_rate: 0.0003
+      beta: 0.005
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: linear
+      beta_schedule: linear
+      epsilon_schedule: linear
+    network_settings:
+      normalize: true
+      hidden_units: 256
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+    max_steps: 3000000
+    time_horizon: 128
+    summary_freq: 20000
+    checkpoint_interval: 250000
+    keep_checkpoints: 20
+engine_settings:
+  time_scale: 20
+  target_frame_rate: -1
+  capture_frame_rate: 0
+torch_settings:
+  device: cpu

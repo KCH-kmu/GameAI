@@ -1,0 +1,13 @@
+# Final project archive: intermediate training artifacts intentionally omitted.
+/Captures/
+/Demonstrations/
+/Diagnostics/
+/results/
+/Assets/AIG-Works/MazeProject/Recording/
+/Assets/AIG-Works/MazeProject/Recording.meta
+/Assets/AIG-Works/MazeProject/Models/*
+!/Assets/AIG-Works/MazeProject/Models/GAI_FP_5973377_model.onnx
+!/Assets/AIG-Works/MazeProject/Models/GAI_FP_5973377_model.onnx.meta
+/Assets/AIG-Works/MazeProject/Scenes/*
+!/Assets/AIG-Works/MazeProject/Scenes/FPMainScene.unity
+!/Assets/AIG-Works/MazeProject/Scenes/FPMainScene.unity.meta

@@ -1,0 +1,4 @@
+{
+    "name": "Maze.Runtime",
+    "references": ["Unity.ML-Agents", "Unity.InputSystem"]
+}

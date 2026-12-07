@@ -1,0 +1,5 @@
+import TrainMazeShared
+from MazeJunctionDemonstrations import junction_demo_to_buffer
+TrainMazeShared.REFERENCE_CHECKPOINT='results/MazeFloorShared_01/MazePurePolicy/checkpoint.pt'
+TrainMazeShared.TrainMazeImitation.bc_module.demo_to_buffer=junction_demo_to_buffer
+if __name__=='__main__':TrainMazeShared.TrainMazeImitation.main()

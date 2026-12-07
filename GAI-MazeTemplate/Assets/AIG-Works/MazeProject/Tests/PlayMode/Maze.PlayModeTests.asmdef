@@ -1,0 +1,6 @@
+{
+    "name": "Maze.PlayModeTests",
+    "references": ["Maze.Runtime", "Unity.ML-Agents", "Unity.InputSystem"],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}
