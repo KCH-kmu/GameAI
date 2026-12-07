@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 03f9d74cec8e4b94a29d2dfd177c821b
+timeCreated: 1445416487
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 150956
+  packageName: Karting Microgame | 3D Sample Project
+  packageVersion: 4.1.0
+  assetPath: Assets/TextMesh Pro/Examples & Extras/Scenes/18 - ScrollRect & Masking & Layout.unity
+  uploadId: 990568

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9442cda25baa4a0bb544c4d095b00caa
+timeCreated: 1480388889
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 150956
+  packageName: Karting Microgame | 3D Sample Project
+  packageVersion: 4.1.0
+  assetPath: Assets/TextMesh Pro/Examples & Extras/Scenes/16 - Linked text overflow mode example.unity
+  uploadId: 990568

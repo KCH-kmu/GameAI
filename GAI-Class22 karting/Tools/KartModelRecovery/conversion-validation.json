@@ -1,0 +1,7 @@
+{
+  "source_sha256": "38d65e83421e2823c037e3aecdb2efbeeb2af0f4557a55e2b253fe15f6bc582c",
+  "output_sha256": "f4269a966abf434babcc006ef17e44dfaf986213034bd5daa4332590b81f29b2",
+  "samples": 256,
+  "max_abs_log_probability_error": 3.814697265625e-06,
+  "weights_preserved": true
+}
